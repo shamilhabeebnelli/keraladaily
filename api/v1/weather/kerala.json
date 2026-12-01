@@ -1,7 +1,7 @@
 {
  "endpoint": "weather/kerala",
  "description": "Current weather and 3-day forecast for all 14 Kerala districts",
- "generated_at": "2026-12-01 08:14:27 IST",
+ "generated_at": "2026-12-01 11:49:52 IST",
  "source": "Open-Meteo (open-meteo.com), CC-BY 4.0",
  "count": 14,
  "data": [
@@ -9,28 +9,28 @@
    "district": "Thiruvananthapuram",
    "latitude": 8.5241,
    "longitude": 76.9366,
-   "temperature_c": 25.9,
-   "humidity_pct": 79,
-   "wind_kmh": 5.7,
+   "temperature_c": 31.1,
+   "humidity_pct": 53,
+   "wind_kmh": 5.8,
    "condition": "Overcast",
    "forecast": [
     {
      "date": "2026-12-01",
      "temp_max_c": 31.2,
      "temp_min_c": 22.5,
-     "rain_chance_pct": 0
+     "rain_chance_pct": 6
     },
     {
      "date": "2026-12-02",
      "temp_max_c": 32.6,
      "temp_min_c": 23.9,
-     "rain_chance_pct": 93
+     "rain_chance_pct": 100
     },
     {
      "date": "2026-12-03",
      "temp_max_c": 31.8,
      "temp_min_c": 23.7,
-     "rain_chance_pct": 74
+     "rain_chance_pct": 82
     }
    ]
   },
@@ -38,9 +38,9 @@
    "district": "Kollam",
    "latitude": 8.8932,
    "longitude": 76.6141,
-   "temperature_c": 27.2,
-   "humidity_pct": 64,
-   "wind_kmh": 14.8,
+   "temperature_c": 32.9,
+   "humidity_pct": 44,
+   "wind_kmh": 7.4,
    "condition": "Overcast",
    "forecast": [
     {
@@ -59,7 +59,7 @@
      "date": "2026-12-03",
      "temp_max_c": 31.8,
      "temp_min_c": 25.7,
-     "rain_chance_pct": 88
+     "rain_chance_pct": 82
     }
    ]
   },
@@ -67,9 +67,9 @@
    "district": "Pathanamthitta",
    "latitude": 9.2648,
    "longitude": 76.787,
-   "temperature_c": 24.3,
-   "humidity_pct": 75,
-   "wind_kmh": 6.4,
+   "temperature_c": 30.8,
+   "humidity_pct": 53,
+   "wind_kmh": 1.9,
    "condition": "Overcast",
    "forecast": [
     {
@@ -82,13 +82,13 @@
      "date": "2026-12-02",
      "temp_max_c": 31.0,
      "temp_min_c": 23.0,
-     "rain_chance_pct": 98
+     "rain_chance_pct": 94
     },
     {
      "date": "2026-12-03",
      "temp_max_c": 31.1,
      "temp_min_c": 23.3,
-     "rain_chance_pct": 82
+     "rain_chance_pct": 84
     }
    ]
   },
@@ -96,9 +96,9 @@
    "district": "Alappuzha",
    "latitude": 9.4981,
    "longitude": 76.3388,
-   "temperature_c": 25.7,
-   "humidity_pct": 90,
-   "wind_kmh": 2.4,
+   "temperature_c": 31.0,
+   "humidity_pct": 55,
+   "wind_kmh": 4.2,
    "condition": "Overcast",
    "forecast": [
     {
@@ -111,13 +111,13 @@
      "date": "2026-12-02",
      "temp_max_c": 31.0,
      "temp_min_c": 25.0,
-     "rain_chance_pct": 82
+     "rain_chance_pct": 92
     },
     {
      "date": "2026-12-03",
      "temp_max_c": 30.2,
      "temp_min_c": 25.3,
-     "rain_chance_pct": 75
+     "rain_chance_pct": 76
     }
    ]
   },
@@ -125,10 +125,10 @@
    "district": "Kottayam",
    "latitude": 9.5916,
    "longitude": 76.5222,
-   "temperature_c": 25.6,
-   "humidity_pct": 86,
-   "wind_kmh": 0.6,
-   "condition": "Overcast",
+   "temperature_c": 31.4,
+   "humidity_pct": 62,
+   "wind_kmh": 2.3,
+   "condition": "Partly cloudy",
    "forecast": [
     {
      "date": "2026-12-01",
@@ -140,13 +140,13 @@
      "date": "2026-12-02",
      "temp_max_c": 32.8,
      "temp_min_c": 23.8,
-     "rain_chance_pct": 82
+     "rain_chance_pct": 92
     },
     {
      "date": "2026-12-03",
      "temp_max_c": 33.1,
      "temp_min_c": 24.6,
-     "rain_chance_pct": 75
+     "rain_chance_pct": 76
     }
    ]
   },
@@ -154,28 +154,28 @@
    "district": "Idukki",
    "latitude": 9.8497,
    "longitude": 76.9683,
-   "temperature_c": 22.7,
-   "humidity_pct": 73,
-   "wind_kmh": 12.0,
-   "condition": "Overcast",
+   "temperature_c": 30.9,
+   "humidity_pct": 34,
+   "wind_kmh": 15.9,
+   "condition": "Partly cloudy",
    "forecast": [
     {
      "date": "2026-12-01",
      "temp_max_c": 31.4,
      "temp_min_c": 19.1,
-     "rain_chance_pct": 0
+     "rain_chance_pct": 2
     },
     {
      "date": "2026-12-02",
      "temp_max_c": 30.6,
      "temp_min_c": 19.9,
-     "rain_chance_pct": 91
+     "rain_chance_pct": 97
     },
     {
      "date": "2026-12-03",
      "temp_max_c": 31.1,
      "temp_min_c": 20.9,
-     "rain_chance_pct": 71
+     "rain_chance_pct": 66
     }
    ]
   },
@@ -183,10 +183,10 @@
    "district": "Ernakulam",
    "latitude": 9.9312,
    "longitude": 76.2673,
-   "temperature_c": 25.3,
-   "humidity_pct": 77,
-   "wind_kmh": 8.0,
-   "condition": "Overcast",
+   "temperature_c": 31.4,
+   "humidity_pct": 47,
+   "wind_kmh": 6.0,
+   "condition": "Clear sky",
    "forecast": [
     {
      "date": "2026-12-01",
@@ -198,13 +198,13 @@
      "date": "2026-12-02",
      "temp_max_c": 31.2,
      "temp_min_c": 25.2,
-     "rain_chance_pct": 33
+     "rain_chance_pct": 53
     },
     {
      "date": "2026-12-03",
      "temp_max_c": 30.6,
      "temp_min_c": 25.8,
-     "rain_chance_pct": 25
+     "rain_chance_pct": 30
     }
    ]
   },
@@ -212,9 +212,9 @@
    "district": "Thrissur",
    "latitude": 10.5276,
    "longitude": 76.2144,
-   "temperature_c": 26.8,
-   "humidity_pct": 65,
-   "wind_kmh": 19.0,
+   "temperature_c": 33.2,
+   "humidity_pct": 40,
+   "wind_kmh": 18.4,
    "condition": "Overcast",
    "forecast": [
     {
@@ -227,7 +227,7 @@
      "date": "2026-12-02",
      "temp_max_c": 36.3,
      "temp_min_c": 26.1,
-     "rain_chance_pct": 45
+     "rain_chance_pct": 72
     },
     {
      "date": "2026-12-03",
@@ -241,28 +241,28 @@
    "district": "Palakkad",
    "latitude": 10.7867,
    "longitude": 76.6548,
-   "temperature_c": 25.6,
-   "humidity_pct": 66,
-   "wind_kmh": 14.8,
-   "condition": "Overcast",
+   "temperature_c": 31.8,
+   "humidity_pct": 40,
+   "wind_kmh": 18.2,
+   "condition": "Mainly clear",
    "forecast": [
     {
      "date": "2026-12-01",
      "temp_max_c": 33.0,
      "temp_min_c": 22.7,
-     "rain_chance_pct": 0
+     "rain_chance_pct": 2
     },
     {
      "date": "2026-12-02",
      "temp_max_c": 34.1,
      "temp_min_c": 24.8,
-     "rain_chance_pct": 49
+     "rain_chance_pct": 67
     },
     {
      "date": "2026-12-03",
      "temp_max_c": 33.4,
      "temp_min_c": 24.5,
-     "rain_chance_pct": 44
+     "rain_chance_pct": 42
     }
    ]
   },
@@ -270,10 +270,10 @@
    "district": "Malappuram",
    "latitude": 11.051,
    "longitude": 76.0711,
-   "temperature_c": 24.2,
-   "humidity_pct": 55,
-   "wind_kmh": 8.4,
-   "condition": "Overcast",
+   "temperature_c": 31.3,
+   "humidity_pct": 42,
+   "wind_kmh": 5.7,
+   "condition": "Mainly clear",
    "forecast": [
     {
      "date": "2026-12-01",
@@ -285,7 +285,7 @@
      "date": "2026-12-02",
      "temp_max_c": 34.8,
      "temp_min_c": 23.2,
-     "rain_chance_pct": 6
+     "rain_chance_pct": 8
     },
     {
      "date": "2026-12-03",
@@ -299,10 +299,10 @@
    "district": "Kozhikode",
    "latitude": 11.2588,
    "longitude": 75.7804,
-   "temperature_c": 23.7,
-   "humidity_pct": 82,
-   "wind_kmh": 3.7,
-   "condition": "Overcast",
+   "temperature_c": 32.0,
+   "humidity_pct": 40,
+   "wind_kmh": 4.8,
+   "condition": "Mainly clear",
    "forecast": [
     {
      "date": "2026-12-01",
@@ -314,13 +314,13 @@
      "date": "2026-12-02",
      "temp_max_c": 32.8,
      "temp_min_c": 21.9,
-     "rain_chance_pct": 15
+     "rain_chance_pct": 30
     },
     {
      "date": "2026-12-03",
      "temp_max_c": 32.9,
      "temp_min_c": 24.3,
-     "rain_chance_pct": 45
+     "rain_chance_pct": 43
     }
    ]
   },
@@ -328,10 +328,10 @@
    "district": "Wayanad",
    "latitude": 11.6854,
    "longitude": 76.132,
-   "temperature_c": 18.4,
-   "humidity_pct": 83,
-   "wind_kmh": 4.5,
-   "condition": "Overcast",
+   "temperature_c": 26.3,
+   "humidity_pct": 56,
+   "wind_kmh": 6.2,
+   "condition": "Clear sky",
    "forecast": [
     {
      "date": "2026-12-01",
@@ -343,13 +343,13 @@
      "date": "2026-12-02",
      "temp_max_c": 29.5,
      "temp_min_c": 17.3,
-     "rain_chance_pct": 37
+     "rain_chance_pct": 65
     },
     {
      "date": "2026-12-03",
      "temp_max_c": 29.9,
      "temp_min_c": 20.5,
-     "rain_chance_pct": 16
+     "rain_chance_pct": 24
     }
    ]
   },
@@ -357,10 +357,10 @@
    "district": "Kannur",
    "latitude": 11.8745,
    "longitude": 75.3704,
-   "temperature_c": 24.9,
-   "humidity_pct": 61,
-   "wind_kmh": 21.9,
-   "condition": "Clear sky",
+   "temperature_c": 32.1,
+   "humidity_pct": 40,
+   "wind_kmh": 13.9,
+   "condition": "Mainly clear",
    "forecast": [
     {
      "date": "2026-12-01",
@@ -372,13 +372,13 @@
      "date": "2026-12-02",
      "temp_max_c": 33.0,
      "temp_min_c": 23.2,
-     "rain_chance_pct": 12
+     "rain_chance_pct": 16
     },
     {
      "date": "2026-12-03",
      "temp_max_c": 34.0,
      "temp_min_c": 26.3,
-     "rain_chance_pct": 13
+     "rain_chance_pct": 15
     }
    ]
   },
@@ -386,10 +386,10 @@
    "district": "Kasaragod",
    "latitude": 12.4996,
    "longitude": 74.9869,
-   "temperature_c": 24.1,
-   "humidity_pct": 59,
-   "wind_kmh": 17.1,
-   "condition": "Mainly clear",
+   "temperature_c": 32.5,
+   "humidity_pct": 35,
+   "wind_kmh": 4.2,
+   "condition": "Partly cloudy",
    "forecast": [
     {
      "date": "2026-12-01",
@@ -401,13 +401,13 @@
      "date": "2026-12-02",
      "temp_max_c": 32.3,
      "temp_min_c": 23.2,
-     "rain_chance_pct": 4
+     "rain_chance_pct": 2
     },
     {
      "date": "2026-12-03",
      "temp_max_c": 33.4,
      "temp_min_c": 25.1,
-     "rain_chance_pct": 4
+     "rain_chance_pct": 6
     }
    ]
   }

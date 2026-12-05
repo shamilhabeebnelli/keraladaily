@@ -1,7 +1,7 @@
 {
  "endpoint": "prayer-times/kerala",
  "description": "Daily prayer times for 8 Kerala towns",
- "generated_at": "2026-12-05 02:31:42 IST",
+ "generated_at": "2026-12-05 13:36:44 IST",
  "source": "Aladhan (aladhan.com), method: Univ. of Islamic Sciences, Karachi",
  "count": 8,
  "data": [
@@ -104,7 +104,7 @@
     "Fajr": "05:10",
     "Sunrise": "06:25",
     "Dhuhr": "12:14",
-    "Asr": "15:34",
+    "Asr": "15:35",
     "Maghrib": "18:03",
     "Isha": "19:18"
    }

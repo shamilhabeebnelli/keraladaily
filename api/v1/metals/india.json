@@ -1,29 +1,29 @@
 {
  "endpoint": "metals/india",
  "description": "Indicative gold and silver rates in INR derived from international spot prices, with source timestamps",
- "generated_at": "2026-12-05 02:31:42 IST",
+ "generated_at": "2026-12-05 13:36:44 IST",
  "source": "api.gold-api.com spot (free, no key) + keraladaily currency/inr snapshot",
  "count": 7,
  "data": {
   "unit": "INR",
   "gold": {
-   "per_gram_24k": 11333,
-   "per_gram_22k": 10388,
-   "per_gram_18k": 8500,
-   "per_pavan_22k_8g": 83108
+   "per_gram_24k": 11356,
+   "per_gram_22k": 10409,
+   "per_gram_18k": 8517,
+   "per_pavan_22k_8g": 83275
   },
   "silver": {
-   "per_gram": 138.24,
-   "per_kg": 138238
+   "per_gram": 138.7,
+   "per_kg": 138697
   },
   "spot": {
-   "gold_usd_per_oz": 3786.810059,
-   "gold_source_updated_at": "2026-12-04T21:01:15Z",
-   "silver_usd_per_oz": 46.191502,
-   "silver_source_updated_at": "2026-12-04T21:01:14Z"
+   "gold_usd_per_oz": 3795.149902,
+   "gold_source_updated_at": "2026-12-05T08:06:46Z",
+   "silver_usd_per_oz": 46.3535,
+   "silver_source_updated_at": "2026-12-05T08:06:45Z"
   },
-  "usdinr_used": 93.0839,
-  "usdinr_source_date": "Fri, 04 Dec 2026 00:02:32 +0000",
+  "usdinr_used": 93.0665,
+  "usdinr_source_date": "Sat, 05 Dec 2026 00:02:31 +0000",
   "basis": "Derived from international spot prices converted at the latest INR snapshot. Indicative only, not a live or retail rate: Indian shop rates are higher (premiums, making charges, GST) and vary by shop and city."
  }
 }

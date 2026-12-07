@@ -3,6 +3,8 @@ import datetime
 import json
 import os
 import urllib.request
+import xml.etree.ElementTree as ET
+from email.utils import parsedate_to_datetime
 
 root = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "api", "v1")
 ua = {"User-Agent": "denelli-api builder (github.com/shamilhabeebnelli/keraladaily)"}
@@ -167,6 +169,35 @@ def metals():
     }, "api.gold-api.com spot (free, no key) + keraladaily currency/inr snapshot"
 
 
+feed_url = "https://www.thehindu.com/news/national/kerala/feeder/default.rss"
+
+
+def news():
+    req = urllib.request.Request(feed_url, headers={"User-Agent": "Mozilla/5.0 keraladaily"})
+    with urllib.request.urlopen(req, timeout=25) as res:
+        root = ET.fromstring(res.read())
+    items = []
+    for it in root.iter("item"):
+        title = (it.findtext("title") or "").strip()
+        link = (it.findtext("link") or "").strip()
+        if not title or not link:
+            continue
+        published = None
+        raw = it.findtext("pubDate")
+        if raw:
+            try:
+                published = parsedate_to_datetime(raw.strip()).astimezone(ist).isoformat()
+            except Exception:
+                published = raw.strip()
+        items.append({"title": title, "link": link, "published": published,
+                      "source": "The Hindu"})
+        if len(items) == 20:
+            break
+    if not items:
+        raise ValueError("empty feed")
+    return items, "The Hindu Kerala RSS (thehindu.com), headlines and links only"
+
+
 endpoints = [
     ("weather/kerala", weather,
      "Current weather and 3-day forecast for all 14 Kerala districts"),
@@ -174,6 +205,8 @@ endpoints = [
      "Daily prayer times for 8 Kerala towns"),
     ("currency/inr", currency,
      "Indian Rupee exchange rates for 22 major currencies"),
+    ("news/kerala", news,
+     "Latest 20 Kerala headlines from The Hindu RSS, with links back to the source"),
     ("metals/india", metals,
      "Indicative gold and silver rates in INR derived from international spot prices, with source timestamps"),
 ]

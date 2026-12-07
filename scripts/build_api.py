@@ -2,6 +2,7 @@
 import datetime
 import json
 import os
+import re
 import urllib.request
 import xml.etree.ElementTree as ET
 from email.utils import parsedate_to_datetime
@@ -122,51 +123,46 @@ def currency():
     }, "open.er-api.com (free tier, daily)"
 
 
-oz_g = 31.1034768
+akgsma_url = "https://www.akgsma.com/"
+
+
+def akgsma_rate(html, label):
+    m = re.search(label + r"[^<]*?-\s*(?:&#8377;|\u20b9)\s*(\d+)", html)
+    return int(m.group(1)) if m else None
 
 
 def metals():
-    gold = fetch("https://api.gold-api.com/price/XAU")
-    silver = fetch("https://api.gold-api.com/price/XAG")
-    usdinr = None
-    usdinr_date = None
-    cur_path = os.path.join(root, "currency", "inr.json")
-    try:
-        with open(cur_path, encoding="utf-8") as fh:
-            cur = json.load(fh)
-        usdinr = cur["data"]["rates"]["USD"]["one_unit_in_inr"]
-        usdinr_date = cur["data"].get("source_date")
-    except Exception:
-        cur, _ = currency()
-        usdinr = cur["rates"]["USD"]["one_unit_in_inr"]
-        usdinr_date = cur.get("source_date")
-    g24 = gold["price"] / oz_g * usdinr
-    sg = silver["price"] / oz_g * usdinr
+    req = urllib.request.Request(akgsma_url, headers={"User-Agent": "Mozilla/5.0 keraladaily"})
+    with urllib.request.urlopen(req, timeout=25) as res:
+        html = res.read().decode("utf-8", "ignore")
+    g22 = akgsma_rate(html, r"22K916 \(1gm\)")
+    g18 = akgsma_rate(html, r"18K750 \(1gm\)")
+    silver = akgsma_rate(html, r"Silver \(1gm\)")
+    day = re.search(r"Today's Rate \((\d\d/\d\d/\d{4})\)", html)
+    if not g22 or not g18 or not silver:
+        raise ValueError("akgsma page changed")
+    g24 = g22 * 24 / 22
     return {
         "unit": "INR",
+        "rate_date": day.group(1) if day else None,
         "gold": {
             "per_gram_24k": round(g24),
-            "per_gram_22k": round(g24 * 22 / 24),
-            "per_gram_18k": round(g24 * 18 / 24),
-            "per_pavan_22k_8g": round(g24 * 22 / 24 * 8),
+            "per_gram_22k": g22,
+            "per_gram_18k": g18,
+            "per_pavan_22k_8g": g22 * 8,
+            "per_pavan_18k_8g": g18 * 8,
+            "per_10g_24k": round(g24 * 10),
+            "per_10g_22k": g22 * 10,
+            "per_10g_18k": g18 * 10,
         },
         "silver": {
-            "per_gram": round(sg, 2),
-            "per_kg": round(sg * 1000),
+            "per_gram": silver,
+            "per_kg": silver * 1000,
         },
-        "spot": {
-            "gold_usd_per_oz": gold.get("price"),
-            "gold_source_updated_at": gold.get("updatedAt"),
-            "silver_usd_per_oz": silver.get("price"),
-            "silver_source_updated_at": silver.get("updatedAt"),
-        },
-        "usdinr_used": usdinr,
-        "usdinr_source_date": usdinr_date,
-        "basis": ("Derived from international spot prices converted at the latest "
-                  "INR snapshot. Indicative only, not a live or retail rate: Indian "
-                  "shop rates are higher (premiums, making charges, GST) and vary "
-                  "by shop and city."),
-    }, "api.gold-api.com spot (free, no key) + keraladaily currency/inr snapshot"
+        "basis": ("Kerala board rate from AKGSMA (All Kerala Gold and Silver Merchants "
+                  "Association), same for every district. AKGSMA lists 22K and 18K, "
+                  "24K is worked out from the 22K rate. Rates are before GST and making charges."),
+    }, "AKGSMA (akgsma.com) Kerala board rate"
 
 
 feed_url = "https://www.thehindu.com/news/national/kerala/feeder/default.rss"
@@ -208,7 +204,7 @@ endpoints = [
     ("news/kerala", news,
      "Latest 20 Kerala headlines from The Hindu RSS, with links back to the source"),
     ("metals/india", metals,
-     "Indicative gold and silver rates in INR derived from international spot prices, with source timestamps"),
+     "Kerala gold and silver board rates in INR from AKGSMA, per gram, per pavan and per 10g"),
 ]
 
 

@@ -1,10 +1,40 @@
 {
  "endpoint": "news/kerala",
  "description": "Latest 20 Kerala headlines from The Hindu RSS, with links back to the source",
- "generated_at": "2026-12-07 10:38:12 IST",
+ "generated_at": "2026-12-07 14:08:57 IST",
  "source": "The Hindu Kerala RSS (thehindu.com), headlines and links only",
  "count": 20,
  "data": [
+  {
+   "title": "Centre’s approval for extra borrowing by Keralam sparks debate in Assembly over ‘shift in attitude’ towards State under Congress-led UDF",
+   "link": "https://www.thehindu.com/news/national/kerala/centres-approval-for-extra-borrowing-by-keralam-sparks-debate-in-assembly-over-shift-in-attitude-towards-state-under-congress-led-udf/article71786189.ece",
+   "published": "2026-12-07T13:59:38+05:30",
+   "source": "The Hindu"
+  },
+  {
+   "title": "BJP MP C. Sadanandan alleges security breach at Kannur airport in Keralam over reception for CPI(M), CITU leaders",
+   "link": "https://www.thehindu.com/news/national/kerala/bjp-mp-c-sadanandan-alleges-security-breach-at-kannur-airport-in-keralam-over-reception-for-cpim-citu-leaders/article71786110.ece",
+   "published": "2026-12-07T13:10:58+05:30",
+   "source": "The Hindu"
+  },
+  {
+   "title": "Lorry plunges 200 feet into ravine in Keralam’s Kannur; Driver killed, another injured",
+   "link": "https://www.thehindu.com/news/national/kerala/lorry-plunges-200-feet-into-ravine-in-keralams-kannur-1-killed-another-injured/article71786009.ece",
+   "published": "2026-12-07T12:33:26+05:30",
+   "source": "The Hindu"
+  },
+  {
+   "title": "Keralam mulls mandatory registration for sale of cosmetics; 70 cases filed under ‘Operation Soundarya’",
+   "link": "https://www.thehindu.com/news/national/kerala/keralam-mulls-mandatory-registration-for-sale-of-cosmetics-70-cases-filed-under-operation-soundarya/article71785961.ece",
+   "published": "2026-12-07T11:55:14+05:30",
+   "source": "The Hindu"
+  },
+  {
+   "title": "Cockroach Janta Party to draft charter seeking action on youth unemployment",
+   "link": "https://www.thehindu.com/news/national/kerala/cockroach-janta-party-announces-plans-for-youth-unemployment-charter-at-kochi-event/article71784486.ece",
+   "published": "2026-12-07T11:15:53+05:30",
+   "source": "The Hindu"
+  },
   {
    "title": "Patient who got trapped in a lift at Chirayinkeezhu Taluk Hospital in Keralam dies a day later",
    "link": "https://www.thehindu.com/news/cities/Thiruvananthapuram/patient-who-got-trapped-in-a-lift-at-chirayinkeezhu-taluk-hospital-in-keralam-dies-a-day-later/article71784447.ece",
@@ -21,12 +51,6 @@
    "title": "Careless handling of LPG cylinders raises safety concerns among consumers in Kozhikode",
    "link": "https://www.thehindu.com/news/national/kerala/consumers-in-kozhikode-raise-concerns-over-careless-handling-of-lpg-cylinders/article71783622.ece",
    "published": "2026-12-07T06:57:53+05:30",
-   "source": "The Hindu"
-  },
-  {
-   "title": "Cockroach Janta Party to draft charter seeking action on youth unemployment",
-   "link": "https://www.thehindu.com/news/national/kerala/cockroach-janta-party-announces-plans-for-youth-unemployment-charter-at-kochi-event/article71784486.ece",
-   "published": "2026-12-07T00:57:21+05:30",
    "source": "The Hindu"
   },
   {
@@ -99,30 +123,6 @@
    "title": "Science and maths championship prize distribution held",
    "link": "https://www.thehindu.com/news/national/kerala/science-and-maths-championship-prize-distribution-held/article71783865.ece",
    "published": "2026-12-06T20:40:25+05:30",
-   "source": "The Hindu"
-  },
-  {
-   "title": "Pisharody seeks two new bridges to ease Palakkad traffic",
-   "link": "https://www.thehindu.com/news/national/kerala/pisharody-seeks-two-new-bridges-to-ease-palakkad-traffic/article71784230.ece",
-   "published": "2026-12-06T20:38:11+05:30",
-   "source": "The Hindu"
-  },
-  {
-   "title": "Pinarayi Vijayan condemns orchestrated false propaganda against K. Radhakrishnan and A. Vijayaraghavan",
-   "link": "https://www.thehindu.com/news/national/kerala/pinarayi-vijayan-condemns-orchestrated-false-propaganda-against-k-radhakrishnan-and-a-vijayaraghavan/article71784234.ece",
-   "published": "2026-12-06T20:32:51+05:30",
-   "source": "The Hindu"
-  },
-  {
-   "title": "Apartment blast at Keralam’s Guruvayur: post-mortem examination reports point to burns as cause of deaths",
-   "link": "https://www.thehindu.com/news/national/kerala/apartment-blast-at-keralams-guruvayur-post-mortem-examination-reports-point-to-burns-as-cause-of-deaths/article71783670.ece",
-   "published": "2026-12-06T20:29:43+05:30",
-   "source": "The Hindu"
-  },
-  {
-   "title": "Sabarimala overcrowding ‘one-off,’ steps on to prevent recurrence: Devaswom Minister",
-   "link": "https://www.thehindu.com/news/national/kerala/sabarimala-overcrowding-one-off-steps-on-to-prevent-recurrence-devaswom-minister/article71784070.ece",
-   "published": "2026-12-06T20:21:37+05:30",
    "source": "The Hindu"
   }
  ]

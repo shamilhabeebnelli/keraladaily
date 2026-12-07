@@ -3,124 +3,124 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>keraladaily — free Kerala data API</title>
-<meta name="description" content="Free JSON API: Kerala weather, prayer times and INR rates. No key, no signup, no cost.">
-<link rel="icon" type="image/svg+xml" href="logo.svg?v=2">
-<link rel="stylesheet" href="style.css?v=2">
+<title>keraladaily - free Kerala data API</title>
+<meta name="description" content="Free JSON API for Kerala weather, prayer times, INR rates and gold. No key needed.">
+<link rel="icon" type="image/svg+xml" href="logo.svg?v=3">
+<link rel="stylesheet" href="style.css?v=3">
 </head>
 <body>
-<header class="shn-top">
-  <div class="shn-topin">
-    <img class="shn-logo" src="logo.svg?v=2" alt="keraladaily logo">
+
+<header class="top">
+  <div class="wrap top-row">
+    <img class="logo" src="logo.svg?v=3" alt="keraladaily logo">
     <div>
-      <h1 class="shn-title">keraladaily</h1>
-      <p class="shn-sub">Free Kerala data API &middot; no key &middot; no signup &middot; no cost</p>
+      <h1>keraladaily</h1>
+      <p class="sub">free kerala data api, no key, no signup</p>
     </div>
-    <div class="hbn-live" id="dnl-live"><span class="hbn-dot"></span>checking&hellip;</div>
+    <div class="live" id="live"><span class="dot"></span>checking...</div>
   </div>
 </header>
 
-<main class="shn-main">
+<main class="wrap">
 
-  <section class="dnl-card dnl-hero">
-    <h2>JSON endpoints, refreshed by GitHub Actions every 6 hours</h2>
-    <p>Static JSON served from GitHub Pages with open CORS (<code>Access-Control-Allow-Origin: *</code>).
-       Call it from any website, app or bot. This is static data on a schedule, not a live query service.</p>
-    <div class="dnl-base">
-      <span class="dnl-baselbl">Base URL</span>
-      <code id="dnl-baseurl">https://keralafortune.denelli.in</code>
-      <button class="hbn-btn" data-copy="https://keralafortune.denelli.in">copy</button>
+  <section class="card">
+    <h2>Static JSON, rebuilt every 6 hours by GitHub Actions</h2>
+    <p>Served from GitHub Pages with open CORS, so you can call it from any site, app or bot.
+       It's scheduled static data, not a live query service.</p>
+    <div class="row">
+      <span class="lbl">Base URL</span>
+      <code>https://keralafortune.denelli.in</code>
+      <button class="btn" data-copy="https://keralafortune.denelli.in">copy</button>
     </div>
   </section>
 
-  <section class="dnl-card" id="card-weather">
-    <div class="dnl-cardhead">
-      <h2>Weather &mdash; Kerala districts</h2>
-      <span class="hbn-pill" data-pill="weather/kerala">&hellip;</span>
+  <section class="card">
+    <div class="cardhead">
+      <h2>Weather - Kerala districts</h2>
+      <span class="pill" data-pill="weather/kerala">...</span>
     </div>
-    <p>Current temperature, humidity, wind, condition and 3-day forecast for all 14 districts.</p>
-    <div class="dnl-endpoint">
-      <span class="hbn-get">GET</span>
+    <p>Temperature, humidity, wind, condition and 3 day forecast for all 14 districts.</p>
+    <div class="row">
+      <span class="get">GET</span>
       <code>/api/v1/weather/kerala.json</code>
-      <button class="hbn-btn" data-copy="https://keralafortune.denelli.in/api/v1/weather/kerala.json">copy</button>
-      <a class="hbn-btn hbn-open" href="api/v1/weather/kerala.json" target="_blank" rel="noopener">open</a>
+      <button class="btn" data-copy="https://keralafortune.denelli.in/api/v1/weather/kerala.json">copy</button>
+      <a class="btn" href="api/v1/weather/kerala.json" target="_blank" rel="noopener">open</a>
     </div>
-    <pre class="dnl-sample" data-sample="weather/kerala">loading&hellip;</pre>
+    <pre class="sample" data-sample="weather/kerala">loading...</pre>
   </section>
 
-  <section class="dnl-card" id="card-prayer">
-    <div class="dnl-cardhead">
-      <h2>Prayer times &mdash; Kerala towns</h2>
-      <span class="hbn-pill" data-pill="prayer-times/kerala">&hellip;</span>
+  <section class="card">
+    <div class="cardhead">
+      <h2>Prayer times - Kerala towns</h2>
+      <span class="pill" data-pill="prayer-times/kerala">...</span>
     </div>
     <p>Fajr, Sunrise, Dhuhr, Asr, Maghrib and Isha for 8 towns, with Hijri date.</p>
-    <div class="dnl-endpoint">
-      <span class="hbn-get">GET</span>
+    <div class="row">
+      <span class="get">GET</span>
       <code>/api/v1/prayer-times/kerala.json</code>
-      <button class="hbn-btn" data-copy="https://keralafortune.denelli.in/api/v1/prayer-times/kerala.json">copy</button>
-      <a class="hbn-btn hbn-open" href="api/v1/prayer-times/kerala.json" target="_blank" rel="noopener">open</a>
+      <button class="btn" data-copy="https://keralafortune.denelli.in/api/v1/prayer-times/kerala.json">copy</button>
+      <a class="btn" href="api/v1/prayer-times/kerala.json" target="_blank" rel="noopener">open</a>
     </div>
-    <pre class="dnl-sample" data-sample="prayer-times/kerala">loading&hellip;</pre>
+    <pre class="sample" data-sample="prayer-times/kerala">loading...</pre>
   </section>
 
-  <section class="dnl-card" id="card-currency">
-    <div class="dnl-cardhead">
-      <h2>Currency &mdash; INR rates</h2>
-      <span class="hbn-pill" data-pill="currency/inr">&hellip;</span>
+  <section class="card">
+    <div class="cardhead">
+      <h2>Currency - INR rates</h2>
+      <span class="pill" data-pill="currency/inr">...</span>
     </div>
     <p>What 1 INR buys and what 1 unit costs in INR, for 22 major currencies.</p>
-    <div class="dnl-endpoint">
-      <span class="hbn-get">GET</span>
+    <div class="row">
+      <span class="get">GET</span>
       <code>/api/v1/currency/inr.json</code>
-      <button class="hbn-btn" data-copy="https://keralafortune.denelli.in/api/v1/currency/inr.json">copy</button>
-      <a class="hbn-btn hbn-open" href="api/v1/currency/inr.json" target="_blank" rel="noopener">open</a>
+      <button class="btn" data-copy="https://keralafortune.denelli.in/api/v1/currency/inr.json">copy</button>
+      <a class="btn" href="api/v1/currency/inr.json" target="_blank" rel="noopener">open</a>
     </div>
-    <pre class="dnl-sample" data-sample="currency/inr">loading&hellip;</pre>
+    <pre class="sample" data-sample="currency/inr">loading...</pre>
   </section>
 
-
-  <section class="dnl-card" id="card-metals">
-    <div class="dnl-cardhead">
-      <h2>Gold and silver &mdash; indicative INR rates</h2>
-      <span class="hbn-pill" data-pill="metals/india">&hellip;</span>
+  <section class="card">
+    <div class="cardhead">
+      <h2>Gold and silver - indicative INR rates</h2>
+      <span class="pill" data-pill="metals/india">...</span>
     </div>
-    <p>Gold per gram (24k, 22k, 18k) and per pavan (8g, 22k), silver per gram and per kg. Derived from international spot prices converted at the latest INR snapshot. Indicative only, not a live or retail rate: shop rates add premiums, making charges and GST.</p>
-    <div class="dnl-endpoint">
-      <span class="hbn-get">GET</span>
+    <p>Gold per gram (24k, 22k, 18k) and per pavan, silver per gram and per kg. Worked out from
+       international spot prices at the latest INR snapshot. Indicative only, shop rates add
+       premiums, making charges and GST.</p>
+    <div class="row">
+      <span class="get">GET</span>
       <code>/api/v1/metals/india.json</code>
-      <button class="hbn-btn" data-copy="https://keralafortune.denelli.in/api/v1/metals/india.json">copy</button>
-      <a class="hbn-btn hbn-open" href="api/v1/metals/india.json" target="_blank" rel="noopener">open</a>
+      <button class="btn" data-copy="https://keralafortune.denelli.in/api/v1/metals/india.json">copy</button>
+      <a class="btn" href="api/v1/metals/india.json" target="_blank" rel="noopener">open</a>
     </div>
-    <pre class="dnl-sample" data-sample="metals/india">loading&hellip;</pre>
+    <pre class="sample" data-sample="metals/india">loading...</pre>
   </section>
 
-  <section class="dnl-card" id="card-use">
+  <section class="card">
     <h2>Use it</h2>
-    <p>JavaScript</p>
-    <pre class="dnl-sample">const res = await fetch('https://keralafortune.denelli.in/api/v1/weather/kerala.json');
+    <pre class="sample">const res = await fetch('https://keralafortune.denelli.in/api/v1/weather/kerala.json');
 const { data, generated_at } = await res.json();
 console.log(data[0].district, data[0].temperature_c);</pre>
-    <p>Terminal</p>
-    <pre class="dnl-sample">curl https://keralafortune.denelli.in/api/v1/currency/inr.json</pre>
+    <p style="margin-top:10px">or from the terminal</p>
+    <pre class="sample">curl https://keralafortune.denelli.in/api/v1/currency/inr.json</pre>
   </section>
 
-  <section class="dnl-card dnl-src">
+  <section class="card">
     <h2>Sources and updates</h2>
-    <p>Weather: Open-Meteo (CC-BY 4.0) &middot; Prayer times: Aladhan &middot; Currency: open.er-api.com &middot; Metals: api.gold-api.com spot.
-       All free public sources, no keys. Canonical base is keralafortune.denelli.in; the old github.io/keraladaily URLs keep working as a mirror. A GitHub Actions workflow rebuilds the JSON every 6 hours;
-       if a source is down, the last good data stays live and is marked <code>stale</code> in
-       <a href="api/v1/index.json" target="_blank" rel="noopener">the manifest</a>.</p>
-    <p id="dnl-built">build info loading&hellip;</p>
+    <p>Weather: Open-Meteo (CC-BY 4.0) &middot; Prayer times: Aladhan &middot; Currency: open.er-api.com &middot; Metals: api.gold-api.com.
+       All free public sources, no keys. Canonical base is keralafortune.denelli.in, the old github.io/keraladaily
+       URLs still work as a mirror. If a source is down the last good data stays live and is marked
+       <code>stale</code> in <a href="api/v1/index.json" target="_blank" rel="noopener">the manifest</a>.</p>
+    <p id="built">build info loading...</p>
   </section>
 
 </main>
 
-<footer class="shn-foot">
-  <img class="shn-logo shn-logosm" src="logo.svg?v=2" alt="">
-  <p>keraladaily <p>denelli api &middot;middot; built with GitHub Actions + Pages &middot; &copy; 2026 denelli &middot; copyright strictly prohibited</p>
+<footer class="foot">
+  <img class="logo small" src="logo.svg?v=3" alt="">
+  <p>keraladaily &middot; denelli api &middot; github actions + pages &middot; &copy; 2026 denelli</p>
 </footer>
 
-<script src="docs.js"></script>
+<script src="docs.js?v=3"></script>
 </body>
 </html>
-

@@ -1,0 +1,129 @@
+{
+ "endpoint": "news/kerala",
+ "description": "Latest 20 Kerala headlines from The Hindu RSS, with links back to the source",
+ "generated_at": "2026-12-07 09:49:50 IST",
+ "source": "The Hindu Kerala RSS (thehindu.com), headlines and links only",
+ "count": 20,
+ "data": [
+  {
+   "title": "Careless handling of LPG cylinders raises safety concerns among consumers in Kozhikode",
+   "link": "https://www.thehindu.com/news/national/kerala/consumers-in-kozhikode-raise-concerns-over-careless-handling-of-lpg-cylinders/article71783622.ece",
+   "published": "2026-12-07T06:57:53+05:30",
+   "source": "The Hindu"
+  },
+  {
+   "title": "Cockroach Janta Party to draft charter seeking action on youth unemployment",
+   "link": "https://www.thehindu.com/news/national/kerala/cockroach-janta-party-announces-plans-for-youth-unemployment-charter-at-kochi-event/article71784486.ece",
+   "published": "2026-12-07T00:57:21+05:30",
+   "source": "The Hindu"
+  },
+  {
+   "title": "Excise department maps suspected drug activity zones across Ernakulam",
+   "link": "https://www.thehindu.com/news/national/kerala/excise-identifies-around-160-drug-hotspots-in-ernakulam/article71783444.ece",
+   "published": "2026-12-07T00:46:15+05:30",
+   "source": "The Hindu"
+  },
+  {
+   "title": "Crime Branch seeks detailed probe into alleged fraud over proposed Messi visit",
+   "link": "https://www.thehindu.com/news/national/kerala/crime-branch-seeks-detailed-probe-into-alleged-fraud-over-proposed-messi-visit/article71784141.ece",
+   "published": "2026-12-07T00:41:31+05:30",
+   "source": "The Hindu"
+  },
+  {
+   "title": "Chief Minister moots tourism circuit linking Aroor, Kumbalam",
+   "link": "https://www.thehindu.com/news/national/kerala/chief-minister-moots-tourism-circuit-linking-aroor-kumbalam/article71784566.ece",
+   "published": "2026-12-07T00:36:08+05:30",
+   "source": "The Hindu"
+  },
+  {
+   "title": "Police probe parents’ allegation following student’s death",
+   "link": "https://www.thehindu.com/news/national/kerala/police-probe-parents-allegation-following-students-death/article71784590.ece",
+   "published": "2026-12-07T00:30:03+05:30",
+   "source": "The Hindu"
+  },
+  {
+   "title": "Nileswaram municipality plans three moringa saplings in every courtyard",
+   "link": "https://www.thehindu.com/news/national/kerala/nileswaram-municipality-to-turn-household-courtyards-into-nutrition-gardens/article71783462.ece",
+   "published": "2026-12-07T00:05:58+05:30",
+   "source": "The Hindu"
+  },
+  {
+   "title": "Wayanad township project: beneficiaries inspect houses ahead of second-phase handover",
+   "link": "https://www.thehindu.com/news/national/kerala/wayanad-township-project-cluster-meetings-begin-ahead-of-second-phase-house-handover/article71783956.ece",
+   "published": "2026-12-07T00:04:31+05:30",
+   "source": "The Hindu"
+  },
+  {
+   "title": "Two held as Kozhikode City police recover 30 stolen two-wheelers",
+   "link": "https://www.thehindu.com/news/national/kerala/inter-state-vehicle-theft-two-held-in-kozhikode-30-motorcycles-recovered/article71784099.ece",
+   "published": "2026-12-07T00:04:00+05:30",
+   "source": "The Hindu"
+  },
+  {
+   "title": "Delimitation set to reshape Malappuram’s political landscape",
+   "link": "https://www.thehindu.com/news/national/kerala/delimitation-to-alter-malappurams-political-landscape/article71784213.ece",
+   "published": "2026-12-07T00:03:18+05:30",
+   "source": "The Hindu"
+  },
+  {
+   "title": "Vengara in Malappuram to host Saras Mela from Dec. 22",
+   "link": "https://www.thehindu.com/news/national/kerala/vengara-in-malappuram-to-host-saras-mela-from-dec-22/article71784219.ece",
+   "published": "2026-12-06T21:46:17+05:30",
+   "source": "The Hindu"
+  },
+  {
+   "title": "Two elusive Western Ghats dragonflies rediscovered in Keralam after nearly a century",
+   "link": "https://www.thehindu.com/news/national/kerala/two-elusive-western-ghats-dragonflies-rediscovered-in-keralam-after-nearly-a-century/article71783341.ece",
+   "published": "2026-12-06T21:41:52+05:30",
+   "source": "The Hindu"
+  },
+  {
+   "title": "Patient who got trapped in a lift at Chirayinkeezhu Taluk Hospital in Keralam dies a day later",
+   "link": "https://www.thehindu.com/news/cities/Thiruvananthapuram/patient-who-got-trapped-in-a-lift-at-chirayinkeezhu-taluk-hospital-in-keralam-dies-a-day-later/article71784447.ece",
+   "published": "2026-12-06T21:33:07+05:30",
+   "source": "The Hindu"
+  },
+  {
+   "title": "Tribal woman’s death in Palakkad: family to get house; Minister orders probe into treatment, rehabilitation lapses",
+   "link": "https://www.thehindu.com/news/national/kerala/tribal-womans-death-in-palakkad-family-to-get-house-minister-orders-probe-into-treatment-rehabilitation-lapses/article71781349.ece",
+   "published": "2026-12-06T21:00:44+05:30",
+   "source": "The Hindu"
+  },
+  {
+   "title": "Science and maths championship prize distribution held",
+   "link": "https://www.thehindu.com/news/national/kerala/science-and-maths-championship-prize-distribution-held/article71783865.ece",
+   "published": "2026-12-06T20:40:25+05:30",
+   "source": "The Hindu"
+  },
+  {
+   "title": "Sabarimala pilgrimage season in Keralam sees judicial interventions of unprecedented scale",
+   "link": "https://www.thehindu.com/news/national/kerala/sabarimala-pilgrimage-season-in-keralam-sees-judicial-interventions-of-unprecedented-scale/article71783769.ece",
+   "published": "2026-12-06T20:38:20+05:30",
+   "source": "The Hindu"
+  },
+  {
+   "title": "Pisharody seeks two new bridges to ease Palakkad traffic",
+   "link": "https://www.thehindu.com/news/national/kerala/pisharody-seeks-two-new-bridges-to-ease-palakkad-traffic/article71784230.ece",
+   "published": "2026-12-06T20:38:11+05:30",
+   "source": "The Hindu"
+  },
+  {
+   "title": "Pinarayi Vijayan condemns orchestrated false propaganda against K. Radhakrishnan and A. Vijayaraghavan",
+   "link": "https://www.thehindu.com/news/national/kerala/pinarayi-vijayan-condemns-orchestrated-false-propaganda-against-k-radhakrishnan-and-a-vijayaraghavan/article71784234.ece",
+   "published": "2026-12-06T20:32:51+05:30",
+   "source": "The Hindu"
+  },
+  {
+   "title": "Apartment blast at Keralam’s Guruvayur: post-mortem examination reports point to burns as cause of deaths",
+   "link": "https://www.thehindu.com/news/national/kerala/apartment-blast-at-keralams-guruvayur-post-mortem-examination-reports-point-to-burns-as-cause-of-deaths/article71783670.ece",
+   "published": "2026-12-06T20:29:43+05:30",
+   "source": "The Hindu"
+  },
+  {
+   "title": "Sabarimala overcrowding ‘one-off,’ steps on to prevent recurrence: Devaswom Minister",
+   "link": "https://www.thehindu.com/news/national/kerala/sabarimala-overcrowding-one-off-steps-on-to-prevent-recurrence-devaswom-minister/article71784070.ece",
+   "published": "2026-12-06T20:21:37+05:30",
+   "source": "The Hindu"
+  }
+ ]
+}

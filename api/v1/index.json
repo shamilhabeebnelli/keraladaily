@@ -1,7 +1,7 @@
 {
  "name": "keraladaily",
  "base_url": "https://keralafortune.denelli.in/api/v1/",
- "generated_at": "2026-12-07 09:48:50 IST",
+ "generated_at": "2026-12-07 09:49:50 IST",
  "endpoints": {
   "weather/kerala": {
    "url": "https://keralafortune.denelli.in/api/v1/weather/kerala.json",
@@ -20,6 +20,12 @@
    "description": "Indian Rupee exchange rates for 22 major currencies",
    "status": "ok",
    "count": 22
+  },
+  "news/kerala": {
+   "url": "https://keralafortune.denelli.in/api/v1/news/kerala.json",
+   "description": "Latest 20 Kerala headlines from The Hindu RSS, with links back to the source",
+   "status": "ok",
+   "count": 20
   },
   "metals/india": {
    "url": "https://keralafortune.denelli.in/api/v1/metals/india.json",

@@ -1,38 +1,26 @@
 # keraladaily
 
-<p><a href="https://keralafortune.denelli.in/"><img src="logo.svg" width="96" alt="keraladaily logo"></a></p>
+free json api for kerala data. weather, prayer times, inr rates, gold rate.
+it rebuilds itself every 6 hours using github actions.
 
-Free, auto-updating JSON API for Kerala data. No API key, no signup, no cost.
-CORS is open (`Access-Control-Allow-Origin: *`), so it works from any website or app.
+**live:** https://keralafortune.denelli.in/
 
-**Docs + live demo:** https://keralafortune.denelli.in/
+base url `https://keralafortune.denelli.in`
 
-## Endpoints
+```
+/api/v1/weather/kerala.json       all 14 districts, 3 day forecast
+/api/v1/prayer-times/kerala.json  8 towns
+/api/v1/currency/inr.json         22 currencies
+/api/v1/metals/india.json         gold + silver, indicative
+/api/v1/index.json                manifest, shows if anything went stale
+```
 
-| Endpoint | Data |
-| --- | --- |
-| `GET /api/v1/weather/kerala.json` | Current weather + 3-day forecast, all 14 Kerala districts |
-| `GET /api/v1/prayer-times/kerala.json` | Daily prayer times for 8 Kerala towns |
-| `GET /api/v1/currency/inr.json` | INR exchange rates, 22 major currencies |
-| `GET /api/v1/metals/india.json` | Indicative gold and silver rates in INR, derived from international spot prices with source timestamps |
-| `GET /api/v1/index.json` | Manifest: endpoints, status, last build time |
-
-Base URL: `https://keralafortune.denelli.in`
+no key, no signup, cors is open so you can call it from anywhere.
 
 ```js
 const res = await fetch('https://keralafortune.denelli.in/api/v1/weather/kerala.json');
 const { data } = await res.json();
 ```
 
-## How it works
-
-A GitHub Actions workflow (`build.yml`) runs every 6 hours and on every push.
-It pulls fresh data from free public sources, rewrites the JSON files under
-`api/v1/`, and commits them. GitHub Pages serves the files. If a source is
-down, the last good data stays live and the endpoint is marked `stale` in the
-manifest.
-
-Sources: Open-Meteo (CC-BY 4.0), Aladhan, open.er-api.com, api.gold-api.com.
-All free, no keys.
-
-© 2026 denelli · copyright strictly prohibited
+data comes from open-meteo, aladhan, open.er-api.com and api.gold-api.com. all free.
+if one of them goes down, the last good data stays live and the manifest marks it stale.

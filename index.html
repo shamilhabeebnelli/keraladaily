@@ -97,6 +97,21 @@
   </section>
 
   <section class="card">
+    <div class="cardhead">
+      <h2>News - Kerala headlines</h2>
+      <span class="pill" data-pill="news/kerala">...</span>
+    </div>
+    <p>Latest 20 headlines from The Hindu's Kerala RSS feed. Titles and links only, all credit to The Hindu.</p>
+    <div class="row">
+      <span class="get">GET</span>
+      <code>/api/v1/news/kerala.json</code>
+      <button class="btn" data-copy="https://keralafortune.denelli.in/api/v1/news/kerala.json">copy</button>
+      <a class="btn" href="api/v1/news/kerala.json" target="_blank" rel="noopener">open</a>
+    </div>
+    <pre class="sample" data-sample="news/kerala">loading...</pre>
+  </section>
+
+  <section class="card">
     <h2>Use it</h2>
     <pre class="sample">const res = await fetch('https://keralafortune.denelli.in/api/v1/weather/kerala.json');
 const { data, generated_at } = await res.json();
@@ -107,7 +122,7 @@ console.log(data[0].district, data[0].temperature_c);</pre>
 
   <section class="card">
     <h2>Sources and updates</h2>
-    <p>Weather: Open-Meteo (CC-BY 4.0) &middot; Prayer times: Aladhan &middot; Currency: open.er-api.com &middot; Metals: api.gold-api.com.
+    <p>Weather: Open-Meteo (CC-BY 4.0) &middot; Prayer times: Aladhan &middot; Currency: open.er-api.com &middot; Metals: api.gold-api.com &middot; News: The Hindu RSS.
        All free public sources, no keys. Canonical base is keralafortune.denelli.in, the old github.io/keraladaily
        URLs still work as a mirror. If a source is down the last good data stays live and is marked
        <code>stale</code> in <a href="api/v1/index.json" target="_blank" rel="noopener">the manifest</a>.</p>

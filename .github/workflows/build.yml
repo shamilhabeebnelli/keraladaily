@@ -20,8 +20,8 @@ jobs:
         run: python scripts/build_api.py
       - name: commit updated data
         run: |
-          git config user.name "denelli-api bot"
-          git config user.email "ceo@denelli.in"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add api/
           git diff --cached --quiet && echo "no data change" || git commit -m "chore: refresh api data"
           git push

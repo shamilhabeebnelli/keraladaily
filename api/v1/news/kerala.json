@@ -1,7 +1,7 @@
 {
  "endpoint": "news/kerala",
  "description": "Latest 20 Kerala headlines from The Hindu RSS, with links back to the source",
- "generated_at": "2026-12-07 09:49:50 IST",
+ "generated_at": "2026-12-07 09:50:07 IST",
  "source": "The Hindu Kerala RSS (thehindu.com), headlines and links only",
  "count": 20,
  "data": [

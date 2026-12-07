@@ -12,6 +12,7 @@ base url `https://keralafortune.denelli.in`
 /api/v1/prayer-times/kerala.json  8 towns
 /api/v1/currency/inr.json         22 currencies
 /api/v1/metals/india.json         gold + silver, indicative
+/api/v1/news/kerala.json         latest 20 kerala headlines (the hindu rss)
 /api/v1/index.json                manifest, shows if anything went stale
 ```
 
@@ -22,5 +23,5 @@ const res = await fetch('https://keralafortune.denelli.in/api/v1/weather/kerala.
 const { data } = await res.json();
 ```
 
-data comes from open-meteo, aladhan, open.er-api.com and api.gold-api.com. all free.
+data comes from open-meteo, aladhan, open.er-api.com, api.gold-api.com and the hindu's kerala rss feed (headlines and links only, credit goes to them). all free.
 if one of them goes down, the last good data stays live and the manifest marks it stale.

@@ -1,21 +1,15 @@
 #!/usr/bin/env python3
-"""Builds the keraladaily static JSON endpoints from free public data sources.
-
-No API keys, no paid services. If a source fails, the previous JSON file for
-that endpoint is kept and the endpoint is marked "stale" in the manifest.
-Run by .github/workflows/build.yml every 6 hours and on every push.
-"""
 import datetime
 import json
 import os
 import urllib.request
 
-ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "api", "v1")
-UA = {"User-Agent": "denelli-api builder (github.com/shamilhabeebnelli/keraladaily)"}
-IST = datetime.timezone(datetime.timedelta(hours=5, minutes=30))
-NOW = datetime.datetime.now(IST).strftime("%Y-%m-%d %H:%M:%S IST")
+root = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "api", "v1")
+ua = {"User-Agent": "denelli-api builder (github.com/shamilhabeebnelli/keraladaily)"}
+ist = datetime.timezone(datetime.timedelta(hours=5, minutes=30))
+now = datetime.datetime.now(ist).strftime("%Y-%m-%d %H:%M:%S IST")
 
-DISTRICTS = [
+districts = [
     ("Thiruvananthapuram", 8.5241, 76.9366),
     ("Kollam", 8.8932, 76.6141),
     ("Pathanamthitta", 9.2648, 76.7870),
@@ -32,16 +26,16 @@ DISTRICTS = [
     ("Kasaragod", 12.4996, 74.9869),
 ]
 
-PRAYER_TOWNS = [
+towns = [
     "Kozhikode", "Malappuram", "Kochi", "Thiruvananthapuram",
     "Thrissur", "Kannur", "Palakkad", "Kollam",
 ]
 
-MAJOR_CURRENCIES = ["USD", "EUR", "GBP", "AED", "SAR", "QAR", "KWD", "BHD",
-                    "OMR", "JPY", "CNY", "AUD", "CAD", "SGD", "MYR", "THB",
-                    "CHF", "ZAR", "PKR", "BDT", "LKR", "NPR"]
+currencies = ["USD", "EUR", "GBP", "AED", "SAR", "QAR", "KWD", "BHD",
+              "OMR", "JPY", "CNY", "AUD", "CAD", "SGD", "MYR", "THB",
+              "CHF", "ZAR", "PKR", "BDT", "LKR", "NPR"]
 
-WMO = {0: "Clear sky", 1: "Mainly clear", 2: "Partly cloudy", 3: "Overcast",
+wmo = {0: "Clear sky", 1: "Mainly clear", 2: "Partly cloudy", 3: "Overcast",
        45: "Fog", 48: "Icy fog", 51: "Light drizzle", 53: "Drizzle",
        55: "Heavy drizzle", 61: "Light rain", 63: "Rain", 65: "Heavy rain",
        80: "Light showers", 81: "Showers", 82: "Heavy showers",
@@ -50,14 +44,14 @@ WMO = {0: "Clear sky", 1: "Mainly clear", 2: "Partly cloudy", 3: "Overcast",
 
 
 def fetch(url, timeout=25):
-    req = urllib.request.Request(url, headers=UA)
+    req = urllib.request.Request(url, headers=ua)
     with urllib.request.urlopen(req, timeout=timeout) as res:
         return json.loads(res.read().decode("utf-8"))
 
 
-def build_weather():
-    lats = ",".join(str(d[1]) for d in DISTRICTS)
-    lons = ",".join(str(d[2]) for d in DISTRICTS)
+def weather():
+    lats = ",".join(str(d[1]) for d in districts)
+    lons = ",".join(str(d[2]) for d in districts)
     url = ("https://api.open-meteo.com/v1/forecast?latitude=%s&longitude=%s"
            "&current=temperature_2m,relative_humidity_2m,weather_code,wind_speed_10m"
            "&daily=temperature_2m_max,temperature_2m_min,precipitation_probability_max"
@@ -66,7 +60,7 @@ def build_weather():
     if isinstance(rows, dict):
         rows = [rows]
     data = []
-    for (name, lat, lon), row in zip(DISTRICTS, rows):
+    for (name, lat, lon), row in zip(districts, rows):
         cur = row.get("current", {})
         daily = row.get("daily", {})
         forecast = []
@@ -82,25 +76,24 @@ def build_weather():
             "temperature_c": cur.get("temperature_2m"),
             "humidity_pct": cur.get("relative_humidity_2m"),
             "wind_kmh": cur.get("wind_speed_10m"),
-            "condition": WMO.get(cur.get("weather_code"), "Unknown"),
+            "condition": wmo.get(cur.get("weather_code"), "Unknown"),
             "forecast": forecast,
         })
     return data, "Open-Meteo (open-meteo.com), CC-BY 4.0"
 
 
-def clean_time(val):
-    return val.split(" ")[0] if isinstance(val, str) else val
-
-
-def build_prayer():
+def prayer():
     keep = ["Fajr", "Sunrise", "Dhuhr", "Asr", "Maghrib", "Isha"]
     data = []
-    for town in PRAYER_TOWNS:
+    for town in towns:
         url = ("https://api.aladhan.com/v1/timingsByCity?city=%s&country=India&method=1"
                % urllib.request.quote(town))
         res = fetch(url)
         d = res.get("data", {})
-        timings = {k: clean_time(d.get("timings", {}).get(k)) for k in keep}
+        timings = {}
+        for k in keep:
+            v = d.get("timings", {}).get(k)
+            timings[k] = v.split(" ")[0] if isinstance(v, str) else v
         data.append({
             "town": town,
             "date": d.get("date", {}).get("readable"),
@@ -110,11 +103,11 @@ def build_prayer():
     return data, "Aladhan (aladhan.com), method: Univ. of Islamic Sciences, Karachi"
 
 
-def build_currency():
+def currency():
     res = fetch("https://open.er-api.com/v6/latest/INR")
     rates = res.get("rates", {})
     out = {}
-    for code in MAJOR_CURRENCIES:
+    for code in currencies:
         if code in rates:
             out[code] = {
                 "one_inr_buys": rates[code],
@@ -127,26 +120,26 @@ def build_currency():
     }, "open.er-api.com (free tier, daily)"
 
 
-TROY_OZ_G = 31.1034768
+oz_g = 31.1034768
 
 
-def build_metals():
+def metals():
     gold = fetch("https://api.gold-api.com/price/XAU")
     silver = fetch("https://api.gold-api.com/price/XAG")
     usdinr = None
     usdinr_date = None
-    cur_path = os.path.join(ROOT, "currency", "inr.json")
+    cur_path = os.path.join(root, "currency", "inr.json")
     try:
         with open(cur_path, encoding="utf-8") as fh:
             cur = json.load(fh)
         usdinr = cur["data"]["rates"]["USD"]["one_unit_in_inr"]
         usdinr_date = cur["data"].get("source_date")
     except Exception:
-        cur, _ = build_currency()
+        cur, _ = currency()
         usdinr = cur["rates"]["USD"]["one_unit_in_inr"]
         usdinr_date = cur.get("source_date")
-    g24 = gold["price"] / TROY_OZ_G * usdinr
-    sg = silver["price"] / TROY_OZ_G * usdinr
+    g24 = gold["price"] / oz_g * usdinr
+    sg = silver["price"] / oz_g * usdinr
     return {
         "unit": "INR",
         "gold": {
@@ -174,28 +167,28 @@ def build_metals():
     }, "api.gold-api.com spot (free, no key) + keraladaily currency/inr snapshot"
 
 
-ENDPOINTS = [
-    ("weather/kerala", "weather-kerala", build_weather,
+endpoints = [
+    ("weather/kerala", weather,
      "Current weather and 3-day forecast for all 14 Kerala districts"),
-    ("prayer-times/kerala", "prayer-times-kerala", build_prayer,
+    ("prayer-times/kerala", prayer,
      "Daily prayer times for 8 Kerala towns"),
-    ("currency/inr", "currency-inr", build_currency,
+    ("currency/inr", currency,
      "Indian Rupee exchange rates for 22 major currencies"),
-    ("metals/india", "metals-india", build_metals,
+    ("metals/india", metals,
      "Indicative gold and silver rates in INR derived from international spot prices, with source timestamps"),
 ]
 
 
 def main():
-    os.makedirs(ROOT, exist_ok=True)
+    os.makedirs(root, exist_ok=True)
     manifest = {
         "name": "keraladaily",
         "base_url": "https://keralafortune.denelli.in/api/v1/",
-        "generated_at": NOW,
+        "generated_at": now,
         "endpoints": {},
     }
-    for path, slug, builder, desc in ENDPOINTS:
-        rel = os.path.join(ROOT, *path.split("/")) + ".json"
+    for path, builder, desc in endpoints:
+        rel = os.path.join(root, *path.split("/")) + ".json"
         os.makedirs(os.path.dirname(rel), exist_ok=True)
         status = "ok"
         try:
@@ -204,7 +197,7 @@ def main():
             payload = {
                 "endpoint": path,
                 "description": desc,
-                "generated_at": NOW,
+                "generated_at": now,
                 "source": source,
                 "count": count,
                 "data": data,
@@ -212,7 +205,7 @@ def main():
             with open(rel, "w", encoding="utf-8") as fh:
                 json.dump(payload, fh, ensure_ascii=False, indent=1)
             print("built", path, count)
-        except Exception as exc:  # keep previous file, mark stale
+        except Exception as exc:
             status = "stale"
             count = None
             if os.path.exists(rel):
@@ -228,11 +221,10 @@ def main():
             "status": status,
             "count": count,
         }
-    with open(os.path.join(ROOT, "index.json"), "w", encoding="utf-8") as fh:
+    with open(os.path.join(root, "index.json"), "w", encoding="utf-8") as fh:
         json.dump(manifest, fh, ensure_ascii=False, indent=1)
     print("manifest written")
 
 
 if __name__ == "__main__":
     main()
-

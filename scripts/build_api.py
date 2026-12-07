@@ -3,6 +3,8 @@ import datetime
 import json
 import os
 import re
+import sys
+import time
 import urllib.request
 import xml.etree.ElementTree as ET
 from email.utils import parsedate_to_datetime
@@ -46,10 +48,21 @@ wmo = {0: "Clear sky", 1: "Mainly clear", 2: "Partly cloudy", 3: "Overcast",
        99: "Thunderstorm with heavy hail"}
 
 
+def get(url, headers=None, timeout=25):
+    last = None
+    for wait in (0, 3, 8):
+        time.sleep(wait)
+        try:
+            req = urllib.request.Request(url, headers=headers or ua)
+            with urllib.request.urlopen(req, timeout=timeout) as res:
+                return res.read()
+        except Exception as exc:
+            last = exc
+    raise last
+
+
 def fetch(url, timeout=25):
-    req = urllib.request.Request(url, headers=ua)
-    with urllib.request.urlopen(req, timeout=timeout) as res:
-        return json.loads(res.read().decode("utf-8"))
+    return json.loads(get(url, timeout=timeout).decode("utf-8"))
 
 
 def weather():
@@ -132,9 +145,7 @@ def akgsma_rate(html, label):
 
 
 def metals():
-    req = urllib.request.Request(akgsma_url, headers={"User-Agent": "Mozilla/5.0 keraladaily"})
-    with urllib.request.urlopen(req, timeout=25) as res:
-        html = res.read().decode("utf-8", "ignore")
+    html = get(akgsma_url, {"User-Agent": "Mozilla/5.0 keraladaily"}).decode("utf-8", "ignore")
     g22 = akgsma_rate(html, r"22K916 \(1gm\)")
     g18 = akgsma_rate(html, r"18K750 \(1gm\)")
     silver = akgsma_rate(html, r"Silver \(1gm\)")
@@ -169,9 +180,7 @@ feed_url = "https://www.thehindu.com/news/national/kerala/feeder/default.rss"
 
 
 def news():
-    req = urllib.request.Request(feed_url, headers={"User-Agent": "Mozilla/5.0 keraladaily"})
-    with urllib.request.urlopen(req, timeout=25) as res:
-        root = ET.fromstring(res.read())
+    root = ET.fromstring(get(feed_url, {"User-Agent": "Mozilla/5.0 keraladaily"}))
     items = []
     for it in root.iter("item"):
         title = (it.findtext("title") or "").strip()
@@ -256,4 +265,8 @@ def main():
 
 
 if __name__ == "__main__":
-    main()
+    try:
+        main()
+    except Exception as exc:
+        print("build problem", repr(exc))
+    sys.exit(0)

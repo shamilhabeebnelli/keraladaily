@@ -1,10 +1,22 @@
 {
  "endpoint": "news/kerala",
  "description": "Latest 20 Kerala headlines from The Hindu RSS, with links back to the source",
- "generated_at": "2026-12-07 09:59:15 IST",
+ "generated_at": "2026-12-07 10:36:03 IST",
  "source": "The Hindu Kerala RSS (thehindu.com), headlines and links only",
  "count": 20,
  "data": [
+  {
+   "title": "Patient who got trapped in a lift at Chirayinkeezhu Taluk Hospital in Keralam dies a day later",
+   "link": "https://www.thehindu.com/news/cities/Thiruvananthapuram/patient-who-got-trapped-in-a-lift-at-chirayinkeezhu-taluk-hospital-in-keralam-dies-a-day-later/article71784447.ece",
+   "published": "2026-12-07T10:27:20+05:30",
+   "source": "The Hindu"
+  },
+  {
+   "title": "Sabarimala pilgrimage season in Keralam sees judicial interventions of unprecedented scale",
+   "link": "https://www.thehindu.com/news/national/kerala/sabarimala-pilgrimage-season-in-keralam-sees-judicial-interventions-of-unprecedented-scale/article71783769.ece",
+   "published": "2026-12-07T08:58:51+05:30",
+   "source": "The Hindu"
+  },
   {
    "title": "Careless handling of LPG cylinders raises safety concerns among consumers in Kozhikode",
    "link": "https://www.thehindu.com/news/national/kerala/consumers-in-kozhikode-raise-concerns-over-careless-handling-of-lpg-cylinders/article71783622.ece",
@@ -78,12 +90,6 @@
    "source": "The Hindu"
   },
   {
-   "title": "Patient who got trapped in a lift at Chirayinkeezhu Taluk Hospital in Keralam dies a day later",
-   "link": "https://www.thehindu.com/news/cities/Thiruvananthapuram/patient-who-got-trapped-in-a-lift-at-chirayinkeezhu-taluk-hospital-in-keralam-dies-a-day-later/article71784447.ece",
-   "published": "2026-12-06T21:33:07+05:30",
-   "source": "The Hindu"
-  },
-  {
    "title": "Tribal woman’s death in Palakkad: family to get house; Minister orders probe into treatment, rehabilitation lapses",
    "link": "https://www.thehindu.com/news/national/kerala/tribal-womans-death-in-palakkad-family-to-get-house-minister-orders-probe-into-treatment-rehabilitation-lapses/article71781349.ece",
    "published": "2026-12-06T21:00:44+05:30",
@@ -93,12 +99,6 @@
    "title": "Science and maths championship prize distribution held",
    "link": "https://www.thehindu.com/news/national/kerala/science-and-maths-championship-prize-distribution-held/article71783865.ece",
    "published": "2026-12-06T20:40:25+05:30",
-   "source": "The Hindu"
-  },
-  {
-   "title": "Sabarimala pilgrimage season in Keralam sees judicial interventions of unprecedented scale",
-   "link": "https://www.thehindu.com/news/national/kerala/sabarimala-pilgrimage-season-in-keralam-sees-judicial-interventions-of-unprecedented-scale/article71783769.ece",
-   "published": "2026-12-06T20:38:20+05:30",
    "source": "The Hindu"
   },
   {

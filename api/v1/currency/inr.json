@@ -1,7 +1,7 @@
 {
  "endpoint": "currency/inr",
  "description": "Indian Rupee exchange rates for 22 major currencies",
- "generated_at": "2026-12-08 07:51:57 IST",
+ "generated_at": "2026-12-09 00:20:54 IST",
  "source": "open.er-api.com (free tier, daily)",
  "count": 22,
  "data": {

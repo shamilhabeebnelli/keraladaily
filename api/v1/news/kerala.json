@@ -1,128 +1,128 @@
 {
  "endpoint": "news/kerala",
  "description": "Latest 20 Kerala headlines from The Hindu RSS, with links back to the source",
- "generated_at": "2026-12-08 07:51:57 IST",
+ "generated_at": "2026-12-09 00:20:54 IST",
  "source": "The Hindu Kerala RSS (thehindu.com), headlines and links only",
  "count": 20,
  "data": [
   {
-   "title": "Four arrested for allegedly gang-raping migrant woman in Kochi",
-   "link": "https://www.thehindu.com/news/national/kerala/four-arrested-for-allegedly-gang-raping-migrant-woman-in-kochi/article71788715.ece",
-   "published": "2026-12-08T01:31:06+05:30",
+   "title": "Avoid blacklisted judges for arts festival: Minister",
+   "link": "https://www.thehindu.com/news/national/kerala/avoid-blacklisted-judges-for-arts-festival-minister/article71792768.ece",
+   "published": "2026-12-08T23:37:27+05:30",
    "source": "The Hindu"
   },
   {
-   "title": "Safety audit initiated in Fort Kochi ahead of Christmas-New Year festivities",
-   "link": "https://www.thehindu.com/news/national/kerala/safety-audit-initiated-in-fort-kochi-ahead-of-christmas-new-year-festivities/article71788130.ece",
-   "published": "2026-12-08T01:20:50+05:30",
+   "title": "Kerala private universities Bill will destroy higher education sector’s gains, says CPI(M) State secretariat",
+   "link": "https://www.thehindu.com/news/national/kerala/kerala-private-universities-bill-will-destroy-higher-education-sectors-gains-says-cpim-state-secretariat/article71792869.ece",
+   "published": "2026-12-08T23:32:23+05:30",
    "source": "The Hindu"
   },
   {
-   "title": "Writer T.D. Ramakrishnan accuses makers of two Malayalam films of borrowing from novel Francis Itty Cora",
-   "link": "https://www.thehindu.com/news/national/kerala/writer-td-ramakrishnan-accuses-makers-of-two-malayalam-films-of-using-incidents-from-novel-francis-itty-cora/article71786849.ece",
-   "published": "2026-12-08T01:17:36+05:30",
+   "title": "Kumbalam-Aroor bridge on NH bypass to remain closed to traffic for 15 days",
+   "link": "https://www.thehindu.com/news/national/kerala/kumbalam-aroor-bridge-on-nh-bypass-to-remain-closed-to-traffic-for-15-days/article71792755.ece",
+   "published": "2026-12-08T23:24:45+05:30",
    "source": "The Hindu"
   },
   {
-   "title": "Every Keralite a partner in shaping Keralam’s future",
-   "link": "https://www.thehindu.com/opinion/lead/every-keralite-a-partner-in-shaping-keralams-future/article71788255.ece",
-   "published": "2026-12-08T00:38:50+05:30",
+   "title": "Digital payment facilities to be made available in all Govt. hospitals: Murali",
+   "link": "https://www.thehindu.com/news/national/kerala/digital-payment-facilities-to-be-made-available-in-all-govt-hospitals-murali/article71792603.ece",
+   "published": "2026-12-08T23:12:09+05:30",
    "source": "The Hindu"
   },
   {
-   "title": "Kochi gym owner booked for allegedly cheating customers",
-   "link": "https://www.thehindu.com/news/national/kerala/kochi-gym-owner-booked-for-allegedly-cheating-customers/article71788352.ece",
-   "published": "2026-12-07T23:39:42+05:30",
+   "title": "P.K. Kalan Puraskaram for C.J. Kuttappan",
+   "link": "https://www.thehindu.com/news/national/kerala/pk-kalan-puraskaram-for-cj-kuttappan/article71791593.ece",
+   "published": "2026-12-08T22:53:48+05:30",
    "source": "The Hindu"
   },
   {
-   "title": "U.S. debt crisis could shake the world, warns Paul B. Stephan",
-   "link": "https://www.thehindu.com/news/national/kerala/us-debt-crisis-could-shake-the-world-warns-paul-b-stephan/article71788283.ece",
-   "published": "2026-12-07T23:39:12+05:30",
+   "title": "Domestic help gets two years in jail for stealing gold",
+   "link": "https://www.thehindu.com/news/national/kerala/domestic-help-gets-two-years-in-jail-for-stealing-gold/article71792063.ece",
+   "published": "2026-12-08T22:37:15+05:30",
    "source": "The Hindu"
   },
   {
-   "title": "Cochin Devaswom Board ‘fully in charge’ of Vrishchikolsavam, says Kerala HC",
-   "link": "https://www.thehindu.com/news/national/kerala/cochin-devaswom-board-fully-in-charge-of-vrishchikolsavam-says-kerala-hc/article71788430.ece",
-   "published": "2026-12-07T23:35:13+05:30",
+   "title": "Private Universities, Knowledge Valley Bill passed amid Opposition walkout",
+   "link": "https://www.thehindu.com/news/national/kerala/private-universities-knowledge-valley-bill-passed-amid-opposition-walkout/article71792643.ece",
+   "published": "2026-12-08T22:27:58+05:30",
    "source": "The Hindu"
   },
   {
-   "title": "Unsafe food seized, 3 eateries temporarily shut down at Kozhikode Beach Food Street",
-   "link": "https://www.thehindu.com/news/national/kerala/food-safety-violations-detected-at-eateries-on-kozhikode-beach-food-street/article71787446.ece",
-   "published": "2026-12-07T23:11:46+05:30",
+   "title": "No consensus yet on lifting ‘dry day’ curbs in Keralam; stakeholders say regulations hit tourism industry adversely; UDF panel divided over issue",
+   "link": "https://www.thehindu.com/news/national/kerala/no-consensus-yet-on-lifting-dry-day-curbs-in-keralam/article71792128.ece",
+   "published": "2026-12-08T22:18:01+05:30",
    "source": "The Hindu"
   },
   {
-   "title": "Youth arrested for entering high-security zone near Idukki dam",
-   "link": "https://www.thehindu.com/news/national/kerala/youth-arrested-for-entering-high-security-zone-near-idukki-dam/article71788603.ece",
-   "published": "2026-12-07T23:04:48+05:30",
+   "title": "Two arrested for alleged bid to pledge fake gold in Keralam’s Kannur",
+   "link": "https://www.thehindu.com/news/national/kerala/two-arrested-for-alleged-bid-to-pledge-fake-gold-in-keralams-kannur/article71791986.ece",
+   "published": "2026-12-08T22:17:17+05:30",
    "source": "The Hindu"
   },
   {
-   "title": "Research conference begins at Amal College in Nilambur",
-   "link": "https://www.thehindu.com/news/national/kerala/research-conference-begins-at-amal-college-in-nilambur/article71787973.ece",
-   "published": "2026-12-07T23:04:46+05:30",
+   "title": "YouTuber ‘Shaji Pappan’ reportedly taken into custody in Goa",
+   "link": "https://www.thehindu.com/news/national/kerala/youtuber-shaji-pappan-reportedly-taken-into-custody-in-goa/article71792141.ece",
+   "published": "2026-12-08T22:10:46+05:30",
    "source": "The Hindu"
   },
   {
-   "title": "Keralam Assembly unanimously passes anti-ragging and student welfare Bill named after J.S. Sidharthan",
-   "link": "https://www.thehindu.com/news/national/kerala/keralamassemblyunanimouslypasses-anti-ragging-and-student-welfare-bill-named-after-js-sidharthan/article71788525.ece",
-   "published": "2026-12-07T23:04:00+05:30",
+   "title": "Operation Thunder: 15,450 arrests made in 72,030 cases",
+   "link": "https://www.thehindu.com/news/national/kerala/operation-thunder-15450-arrests-made-in-72030-cases/article71792289.ece",
+   "published": "2026-12-08T22:04:40+05:30",
    "source": "The Hindu"
   },
   {
-   "title": "Kerala High Court seeks report on explosion at Guruvayur apartment complex",
-   "link": "https://www.thehindu.com/news/national/kerala/kerala-high-court-seeks-report-on-explosion-at-guruvayur-apartment-complex/article71788321.ece",
-   "published": "2026-12-07T22:40:51+05:30",
+   "title": "Autorickshaw driver seriously injured in collision with motorcycle ridden by minor",
+   "link": "https://www.thehindu.com/news/national/kerala/autorickshaw-driver-seriously-injured-in-collision-with-motorcycle-ridden-by-minor/article71792358.ece",
+   "published": "2026-12-08T22:01:03+05:30",
    "source": "The Hindu"
   },
   {
-   "title": "Final report filed in a second microfinance scam case: State informs Kerala High Court",
-   "link": "https://www.thehindu.com/news/national/kerala/final-report-filed-in-a-second-microfinance-scam-case-state-informs-kerala-high-court/article71786619.ece",
-   "published": "2026-12-07T22:34:41+05:30",
+   "title": "Temperature to be 2-3 °C above normal in Keralam till Dec 10",
+   "link": "https://www.thehindu.com/news/national/kerala/temperature-to-be-2-3-c-above-normal-in-keralam-till-dec-10/article71792313.ece",
+   "published": "2026-12-08T22:01:00+05:30",
    "source": "The Hindu"
   },
   {
-   "title": "Kottakkal Arya Vaidya Sala, IIT Madras join hands to study cardiovascular ageing",
-   "link": "https://www.thehindu.com/news/national/kerala/kottakkal-arya-vaidya-sala-iit-madras-join-hands-to-study-vascular-ageing/article71787406.ece",
-   "published": "2026-12-07T22:26:19+05:30",
+   "title": "Making food compulsory on Vande Bharat unjustifiable, says rail passenger outfit",
+   "link": "https://www.thehindu.com/news/national/kerala/making-food-compulsory-on-vande-bharat-unjustifiable-says-rail-passenger-outfit/article71792258.ece",
+   "published": "2026-12-08T22:00:11+05:30",
    "source": "The Hindu"
   },
   {
-   "title": "Kerala HC grants interim police protection to E.P. Shyamjith on plea against uncle E.P. Jayarajan",
-   "link": "https://www.thehindu.com/news/national/kerala/kerala-hc-grants-interim-police-protection-to-ep-shyamjith-on-plea-against-uncle-ep-jayarajan/article71787597.ece",
-   "published": "2026-12-07T22:18:05+05:30",
+   "title": "Doctor suspended over alleged medical negligence in tribal woman’s death",
+   "link": "https://www.thehindu.com/news/national/kerala/doctor-suspended-over-alleged-medical-negligence-in-tribal-womans-death/article71792009.ece",
+   "published": "2026-12-08T21:57:50+05:30",
    "source": "The Hindu"
   },
   {
-   "title": "HC seeks Centre’s response on plea by father of man stranded in Ukraine",
-   "link": "https://www.thehindu.com/news/national/kerala/hc-seeks-centres-response-on-plea-by-father-of-man-stranded-in-ukraine/article71787871.ece",
-   "published": "2026-12-07T22:12:12+05:30",
+   "title": "Kerala HC directs TDB, police to restrict Sabarimala pilgrims to 90,000 per day on pilgrimage route",
+   "link": "https://www.thehindu.com/news/national/kerala/kerala-hc-directs-tdb-police-to-restrict-sabarimala-pilgrims-to-90000-per-day-on-pilgrimage-route/article71792273.ece",
+   "published": "2026-12-08T21:55:58+05:30",
    "source": "The Hindu"
   },
   {
-   "title": "Kerala Film Market to be organised as part of IFFK",
-   "link": "https://www.thehindu.com/news/national/kerala/kerala-film-market-to-be-organised-as-part-of-iffk/article71787837.ece",
-   "published": "2026-12-07T22:11:04+05:30",
+   "title": "Anti-tobacco awareness rally held at Nelliampathy",
+   "link": "https://www.thehindu.com/news/national/kerala/anti-tobacco-awareness-rally-held-at-nelliampathy/article71791918.ece",
+   "published": "2026-12-08T21:52:35+05:30",
    "source": "The Hindu"
   },
   {
-   "title": "PNG facility in Thrissur to get stop memo for lack of licence from Factories dept.",
-   "link": "https://www.thehindu.com/news/national/kerala/png-facility-in-thrissur-to-get-stop-memo-for-lack-of-licence-from-factories-dept/article71787864.ece",
-   "published": "2026-12-07T22:08:46+05:30",
+   "title": "Defamation case over book on M.T. Vasudevan Nair: Keralam court directs authors, publisher to face trial",
+   "link": "https://www.thehindu.com/news/national/kerala/defamation-case-over-book-on-mt-vasudevan-nair-keralam-court-directs-authors-publisher-to-face-trial/article71792081.ece",
+   "published": "2026-12-08T21:43:41+05:30",
    "source": "The Hindu"
   },
   {
-   "title": "Two injured after car driven by 17-year-old hits motorbike in Kollam; one critical",
-   "link": "https://www.thehindu.com/news/national/kerala/two-injured-after-car-driven-by-17-year-old-hits-motorbike-in-kollam-one-critical/article71787951.ece",
-   "published": "2026-12-07T22:01:51+05:30",
+   "title": "Railways to consider Tirur stop for Rajdhani, Vande Bharat, says MP",
+   "link": "https://www.thehindu.com/news/national/kerala/railways-to-consider-tirur-stop-for-rajdhani-vande-bharat-says-samadani/article71792272.ece",
+   "published": "2026-12-08T21:39:27+05:30",
    "source": "The Hindu"
   },
   {
-   "title": "Will secure maximum projects due to State: CM V.D. Satheesan",
-   "link": "https://www.thehindu.com/news/national/kerala/will-secure-maximum-projects-due-to-state-cm-vd-satheesan/article71787927.ece",
-   "published": "2026-12-07T22:01:41+05:30",
+   "title": "Man gets jail for obstructing Kerala High Court Chief Justice’s pilot vehicle in 2022",
+   "link": "https://www.thehindu.com/news/national/kerala/man-gets-jail-for-obstructing-kerala-high-court-chief-justices-pilot-vehicle-in-2022/article71791952.ece",
+   "published": "2026-12-08T21:26:53+05:30",
    "source": "The Hindu"
   }
  ]

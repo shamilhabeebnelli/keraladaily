@@ -1,12 +1,12 @@
 {
  "endpoint": "metals/india",
  "description": "Kerala gold and silver board rates in INR from AKGSMA, per gram, per pavan and per 10g",
- "generated_at": "2026-12-09 00:20:54 IST",
+ "generated_at": "2026-12-09 17:14:25 IST",
  "source": "AKGSMA (akgsma.com) Kerala board rate",
  "count": 5,
  "data": {
   "unit": "INR",
-  "rate_date": "08/12/2026",
+  "rate_date": "09/12/2026",
   "gold": {
    "per_gram_24k": 13102,
    "per_gram_22k": 12010,
@@ -18,8 +18,8 @@
    "per_10g_18k": 98250
   },
   "silver": {
-   "per_gram": 175,
-   "per_kg": 175000
+   "per_gram": 170,
+   "per_kg": 170000
   },
   "basis": "Kerala board rate from AKGSMA (All Kerala Gold and Silver Merchants Association), same for every district. AKGSMA lists 22K and 18K, 24K is worked out from the 22K rate. Rates are before GST and making charges."
  }

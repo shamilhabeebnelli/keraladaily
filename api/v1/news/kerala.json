@@ -1,128 +1,128 @@
 {
  "endpoint": "news/kerala",
  "description": "Latest 20 Kerala headlines from The Hindu RSS, with links back to the source",
- "generated_at": "2026-12-17 19:01:58 IST",
+ "generated_at": "2026-12-18 03:48:04 IST",
  "source": "The Hindu Kerala RSS (thehindu.com), headlines and links only",
  "count": 20,
  "data": [
   {
-   "title": "Strengthen virology research in Kerala, says NITI Ayog member",
-   "link": "https://www.thehindu.com/news/national/kerala/strengthen-virology-research-in-kerala-says-niti-ayog-member/article66820589.ece",
-   "published": "2026-12-17T18:46:38+05:30",
+   "title": "Pinarayi flays State move to hold a fresh feasibility study for West Coast waterway",
+   "link": "https://www.thehindu.com/news/national/kerala/pinarayi-flays-state-move-to-hold-a-fresh-feasibility-study-for-west-coast-waterway/article71827394.ece",
+   "published": "2026-12-17T23:35:17+05:30",
    "source": "The Hindu"
   },
   {
-   "title": "No steps launched for Thiruvananthapuram zoo relocation: Minister O.J. Janeesh",
-   "link": "https://www.thehindu.com/news/national/kerala/no-steps-launched-for-thiruvananthapuram-zoo-relocation-minister-oj-janeesh/article71827065.ece",
-   "published": "2026-12-17T18:44:54+05:30",
+   "title": "GST taxpayer outreach programme in Thrissur",
+   "link": "https://www.thehindu.com/news/national/kerala/gst-taxpayer-outreach-programme-in-thrissur/article71827402.ece",
+   "published": "2026-12-17T23:29:55+05:30",
    "source": "The Hindu"
   },
   {
-   "title": "SEIAA grants environmental clearance for Thiruvananthapuram airport development",
-   "link": "https://www.thehindu.com/news/national/kerala/seiaa-grants-environmental-clearance-for-thiruvananthapuram-airport-development/article71826897.ece",
-   "published": "2026-12-17T18:32:24+05:30",
+   "title": "Pallium India to hosts Christmas and New Year celebrations",
+   "link": "https://www.thehindu.com/news/national/kerala/pallium-india-to-hosts-christmas-and-new-year-celebrations/article71827535.ece",
+   "published": "2026-12-17T21:58:39+05:30",
    "source": "The Hindu"
   },
   {
-   "title": "Water Resources dept. plans Operation Toofan-model campaign to check contamination of waterbodies",
-   "link": "https://www.thehindu.com/news/national/kerala/water-resources-dept-plans-operation-toofan-model-campaign-to-check-contamination-of-waterbodies/article71826945.ece",
-   "published": "2026-12-17T18:17:16+05:30",
+   "title": "Keralam gets ₹43.62 crore as grant for establishing 236 EV chargers under PM E-DRIVE Phase-II",
+   "link": "https://www.thehindu.com/news/national/kerala/keralam-gets-4362-crore-as-grant-for-establishing-236-ev-chargers-under-pm-e-drive-phase-ii/article71827323.ece",
+   "published": "2026-12-17T21:55:39+05:30",
    "source": "The Hindu"
   },
   {
-   "title": "How popular non-Malayalam films have brought relief to cinema halls in Keralam amid box-office dry spells",
-   "link": "https://www.thehindu.com/news/national/kerala/how-popular-non-malayalam-films-have-brought-relief-to-cinema-halls-in-keralam-amid-box-office-dry-spells/article71826337.ece",
-   "published": "2026-12-17T15:56:33+05:30",
+   "title": "Update curriculum in higher education sector: KSHEC V-C",
+   "link": "https://www.thehindu.com/news/national/kerala/update-curriculum-in-higher-education-sector-kshec-v-c/article71828032.ece",
+   "published": "2026-12-17T21:50:16+05:30",
    "source": "The Hindu"
   },
   {
-   "title": "What have environmentalists done to resolve human-animal conflicts, asks Keralam Forest Minister Shibu Baby John",
-   "link": "https://www.thehindu.com/news/national/kerala/what-have-environmentalists-done-to-resolve-human-animal-conflicts-asks-keralam-forest-minister-shibu-baby-john/article71823020.ece",
-   "published": "2026-12-17T15:27:56+05:30",
+   "title": "Rights panel directs Kazhakuttam ACP to take over pet dog-bite case involving minor girl",
+   "link": "https://www.thehindu.com/news/national/kerala/rights-panel-directs-kazhakuttam-acp-to-take-over-pet-dog-bite-case-involving-minor-girl/article71828207.ece",
+   "published": "2026-12-17T21:48:16+05:30",
    "source": "The Hindu"
   },
   {
-   "title": "Kerala HC seeks report on steps preventing electrocution, enforcement of safety standards from KSEB",
-   "link": "https://www.thehindu.com/news/national/kerala/kerala-hc-seeks-report-on-steps-preventing-electrocution-enforcement-of-safety-standards-from-kseb/article71824532.ece",
-   "published": "2026-12-17T15:08:29+05:30",
+   "title": "Brahmapuram land debt takes a toll on Kochi Corporation’s Plan fund",
+   "link": "https://www.thehindu.com/news/national/kerala/brahmapuram-land-debt-takes-a-toll-on-kochi-corporations-plan-fund/article71826555.ece",
+   "published": "2026-12-17T21:44:59+05:30",
    "source": "The Hindu"
   },
   {
-   "title": "Another foetal death in Keralam’s Attappady puts maternal health concerns in tribal region in focus",
+   "title": "Satheesan, Sudheeran lock horns over Keralam govt.’s liquor policy at Congress PAC meeting",
+   "link": "https://www.thehindu.com/news/national/kerala/satheesan-sudheeran-lock-horns-over-keralam-govts-liquor-policy-at-congress-pac-meeting/article71828185.ece",
+   "published": "2026-12-17T21:38:40+05:30",
+   "source": "The Hindu"
+  },
+  {
+   "title": "Five arrested over alleged abduction of Aluva businessman",
+   "link": "https://www.thehindu.com/news/national/kerala/five-arrested-over-alleged-abduction-of-aluva-businessman/article71827142.ece",
+   "published": "2026-12-17T21:37:40+05:30",
+   "source": "The Hindu"
+  },
+  {
+   "title": "Boy dies in accident on eve of 12th birthday at Kalady",
+   "link": "https://www.thehindu.com/news/national/kerala/boy-dies-in-accident-on-eve-of-12th-birthday-at-kalady/article71827234.ece",
+   "published": "2026-12-17T21:34:30+05:30",
+   "source": "The Hindu"
+  },
+  {
+   "title": "Five-year-old girl who was poisoned by mother’s partner in Palakkad recovers",
+   "link": "https://www.thehindu.com/news/national/kerala/five-year-old-girl-who-was-poisoned-by-mothers-partner-in-palakkad-recovers/article71827614.ece",
+   "published": "2026-12-17T21:16:33+05:30",
+   "source": "The Hindu"
+  },
+  {
+   "title": "Case against gym trainer in Kozhikode for stocking steroid drugs",
+   "link": "https://www.thehindu.com/news/national/kerala/case-against-gym-trainer-in-kozhikode-for-stocking-steroid-drugs/article71827903.ece",
+   "published": "2026-12-17T21:15:48+05:30",
+   "source": "The Hindu"
+  },
+  {
+   "title": "SEIAA to hear stakeholders before deciding on Anakkampoyil-Kalladi-Meppadi tunnel road project’s environmental clearance",
+   "link": "https://www.thehindu.com/news/national/kerala/seiaa-to-hear-stakeholders-before-deciding-on-anakkampoyil-kalladi-meppadi-tunnel-road-projects-environmental-clearance/article71826822.ece",
+   "published": "2026-12-17T21:13:29+05:30",
+   "source": "The Hindu"
+  },
+  {
+   "title": "Greens call for end to tranquilising, radio-collaring of wild elephants",
+   "link": "https://www.thehindu.com/news/national/kerala/greens-call-for-end-to-tranquilising-radio-collaring-of-wild-elephants/article71826420.ece",
+   "published": "2026-12-17T21:05:43+05:30",
+   "source": "The Hindu"
+  },
+  {
+   "title": "Foetal death in Keralam’s Attappady puts maternal health concerns in tribal region in focus",
    "link": "https://www.thehindu.com/news/national/kerala/unborn-baby-dies-at-attappady-hospital-in-keralam/article71825865.ece",
-   "published": "2026-12-17T14:28:26+05:30",
+   "published": "2026-12-17T21:02:28+05:30",
    "source": "The Hindu"
   },
   {
-   "title": "VDS in spotlight amid UDF’s decisive win, Congress’ internal strife",
-   "link": "https://www.thehindu.com/news/national/kerala/vds-in-spotlight-amid-udfs-decisive-win-congress-internal-strife/article71826336.ece",
-   "published": "2026-12-17T14:28:03+05:30",
+   "title": "IFFK 2026 | ‘La Bola Negra’ movie review: Powerful queer drama that pulses with life, poetry and the voices of the silenced across generations",
+   "link": "https://www.thehindu.com/news/national/kerala/iffk-2026-la-bola-negra-movie-review-powerful-queer-drama-that-pulses-with-life-poetry-and-the-voices-of-the-silenced-across-generations/article71827341.ece",
+   "published": "2026-12-17T20:54:29+05:30",
    "source": "The Hindu"
   },
   {
-   "title": "CPI(M) rallies behind Guruvayur MLA Akbar over Vande Mataram protest",
-   "link": "https://www.thehindu.com/news/national/kerala/cpim-rallies-behind-guruvayur-mla-akbar-over-vande-mataram-protest/article71826142.ece",
-   "published": "2026-12-17T13:54:41+05:30",
+   "title": "Transwomen cannot be excluded from the protection given to women against rape under BNS: Kerala High Court",
+   "link": "https://www.thehindu.com/news/national/kerala/transwomen-cannot-be-excluded-from-the-protection-given-to-women-against-rape-under-bns-kerala-high-court/article71827853.ece",
+   "published": "2026-12-17T20:52:41+05:30",
    "source": "The Hindu"
   },
   {
-   "title": "SFI student leader’s hostel facility to remain revoked at CUK as Kerala HC sets aside order reinstating it",
-   "link": "https://www.thehindu.com/news/national/kerala/sfi-student-leaders-hostel-facility-to-remain-revoked-at-cuk-as-kerala-hc-sets-aside-order-reinstating-it/article71826067.ece",
-   "published": "2026-12-17T13:20:19+05:30",
+   "title": "IFFK 2026 | Late arrival of jury member kicks up controversy",
+   "link": "https://www.thehindu.com/news/national/kerala/iffk-2026-late-arrival-of-jury-member-kicks-up-controversy/article71827689.ece",
+   "published": "2026-12-17T20:52:21+05:30",
    "source": "The Hindu"
   },
   {
-   "title": "Kerala HC says man can be prosecuted for rape of transperson recognised as woman, rejects police officer’s bail plea",
-   "link": "https://www.thehindu.com/news/national/kerala/kerala-hc-says-man-can-be-prosecuted-for-rape-of-transperson-recognised-as-woman-rejects-police-officers-bail-plea/article71826096.ece",
-   "published": "2026-12-17T12:43:21+05:30",
+   "title": "Palakkad gears up for 11 days of music and dance",
+   "link": "https://www.thehindu.com/news/national/kerala/palakkad-gears-up-for-11-days-of-music-and-dance/article71827466.ece",
+   "published": "2026-12-17T20:48:56+05:30",
    "source": "The Hindu"
   },
   {
-   "title": "Messi visit row: ED raids nine locations in Keralam in money-laundering case",
-   "link": "https://www.thehindu.com/news/national/kerala/messi-visit-row-ed-raids-nine-locations-in-keralam-in-money-laundering-case/article71825648.ece",
-   "published": "2026-12-17T11:59:36+05:30",
-   "source": "The Hindu"
-  },
-  {
-   "title": "IFFK 2026 | ‘About An Intimate Matter’  is an acutely observed drama on privacy violation",
-   "link": "https://www.thehindu.com/news/national/kerala/iffk-2026-about-an-intimate-matter-is-an-acutely-observed-drama-on-privacy-violation/article71822671.ece",
-   "published": "2026-12-17T11:28:11+05:30",
-   "source": "The Hindu"
-  },
-  {
-   "title": "Keralam CPI(M) leader Mohamed Riyas questions Islamophobia charge levelled by IUML, Jamaat",
-   "link": "https://www.thehindu.com/news/national/kerala/keralam-cpim-leader-mohamed-riyas-questions-islamophobia-charge-against-critics-of-iuml-jamaat/article71825729.ece",
-   "published": "2026-12-17T11:16:26+05:30",
-   "source": "The Hindu"
-  },
-  {
-   "title": "Acid attack survivors and those with dwarfism, cerebral palsy can now aspire to become civil judges in Keralam",
-   "link": "https://www.thehindu.com/news/national/kerala/persons-with-benchmark-disabilities-can-now-become-civil-judges-in-keralam/article71821253.ece",
-   "published": "2026-12-17T09:27:12+05:30",
-   "source": "The Hindu"
-  },
-  {
-   "title": "Cath lab at Sabarimala should be a permanent facility, not a seasonal arrangement, DMO informs Kerala High Court",
-   "link": "https://www.thehindu.com/news/national/kerala/cath-lab-at-sabarimala-should-be-a-permanent-facility-not-a-seasonal-arrangement-dmo-informs-kerala-high-court/article71822230.ece",
-   "published": "2026-12-17T02:00:50+05:30",
-   "source": "The Hindu"
-  },
-  {
-   "title": "Kerala High Court allows Jio Hotstar to proceed with release of ‘Anali’ web series",
-   "link": "https://www.thehindu.com/news/national/kerala/kerala-high-court-allows-jio-hotstar-to-proceed-with-release-of-anali-web-series/article71824087.ece",
-   "published": "2026-12-17T01:48:17+05:30",
-   "source": "The Hindu"
-  },
-  {
-   "title": "LDF steps up criticism against Keralam govt. over alleged lapses in handling Cheranalloor accident case",
-   "link": "https://www.thehindu.com/news/national/kerala/ldf-steps-up-criticism-against-keralam-govt-over-alleged-lapses-in-handling-cheranalloor-accident-case/article71822667.ece",
-   "published": "2026-12-17T00:57:09+05:30",
-   "source": "The Hindu"
-  },
-  {
-   "title": "Keep tulsi, mint, lemongrass indoors to ward off mosquitoes, say experts",
-   "link": "https://www.thehindu.com/news/national/kerala/keep-tulsi-mint-lemongrass-indoors-to-ward-off-mosquitoes-say-experts/article71823826.ece",
-   "published": "2026-12-17T00:56:01+05:30",
+   "title": "Special Bengaluru-Mangaluru train on December 21, 2026",
+   "link": "https://www.thehindu.com/news/national/kerala/special-bengaluru-mangaluru-train-on-december-21-2026/article71827538.ece",
+   "published": "2026-12-17T20:41:34+05:30",
    "source": "The Hindu"
   }
  ]

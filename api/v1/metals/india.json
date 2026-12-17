@@ -1,7 +1,7 @@
 {
  "endpoint": "metals/india",
  "description": "Kerala gold and silver board rates in INR from AKGSMA, per gram, per pavan and per 10g",
- "generated_at": "2026-12-17 19:01:58 IST",
+ "generated_at": "2026-12-18 03:48:04 IST",
  "source": "AKGSMA (akgsma.com) Kerala board rate",
  "count": 5,
  "data": {

@@ -1,20 +1,98 @@
 {
  "endpoint": "news/kerala",
  "description": "Latest 20 Kerala headlines from The Hindu RSS, with links back to the source",
- "generated_at": "2026-12-17 11:43:35 IST",
+ "generated_at": "2026-12-17 19:01:58 IST",
  "source": "The Hindu Kerala RSS (thehindu.com), headlines and links only",
  "count": 20,
  "data": [
   {
-   "title": "Keralam CPI(M) leader Mohamed Riyas questions Islamophobia charge levelled by IUML, Jamaat",
-   "link": "https://www.thehindu.com/news/national/kerala/keralam-cpim-leader-mohamed-riyas-questions-islamophobia-charge-against-critics-of-iuml-jamaat/article71825729.ece",
-   "published": "2026-12-17T11:16:26+05:30",
+   "title": "Strengthen virology research in Kerala, says NITI Ayog member",
+   "link": "https://www.thehindu.com/news/national/kerala/strengthen-virology-research-in-kerala-says-niti-ayog-member/article66820589.ece",
+   "published": "2026-12-17T18:46:38+05:30",
+   "source": "The Hindu"
+  },
+  {
+   "title": "No steps launched for Thiruvananthapuram zoo relocation: Minister O.J. Janeesh",
+   "link": "https://www.thehindu.com/news/national/kerala/no-steps-launched-for-thiruvananthapuram-zoo-relocation-minister-oj-janeesh/article71827065.ece",
+   "published": "2026-12-17T18:44:54+05:30",
+   "source": "The Hindu"
+  },
+  {
+   "title": "SEIAA grants environmental clearance for Thiruvananthapuram airport development",
+   "link": "https://www.thehindu.com/news/national/kerala/seiaa-grants-environmental-clearance-for-thiruvananthapuram-airport-development/article71826897.ece",
+   "published": "2026-12-17T18:32:24+05:30",
+   "source": "The Hindu"
+  },
+  {
+   "title": "Water Resources dept. plans Operation Toofan-model campaign to check contamination of waterbodies",
+   "link": "https://www.thehindu.com/news/national/kerala/water-resources-dept-plans-operation-toofan-model-campaign-to-check-contamination-of-waterbodies/article71826945.ece",
+   "published": "2026-12-17T18:17:16+05:30",
+   "source": "The Hindu"
+  },
+  {
+   "title": "How popular non-Malayalam films have brought relief to cinema halls in Keralam amid box-office dry spells",
+   "link": "https://www.thehindu.com/news/national/kerala/how-popular-non-malayalam-films-have-brought-relief-to-cinema-halls-in-keralam-amid-box-office-dry-spells/article71826337.ece",
+   "published": "2026-12-17T15:56:33+05:30",
+   "source": "The Hindu"
+  },
+  {
+   "title": "What have environmentalists done to resolve human-animal conflicts, asks Keralam Forest Minister Shibu Baby John",
+   "link": "https://www.thehindu.com/news/national/kerala/what-have-environmentalists-done-to-resolve-human-animal-conflicts-asks-keralam-forest-minister-shibu-baby-john/article71823020.ece",
+   "published": "2026-12-17T15:27:56+05:30",
+   "source": "The Hindu"
+  },
+  {
+   "title": "Kerala HC seeks report on steps preventing electrocution, enforcement of safety standards from KSEB",
+   "link": "https://www.thehindu.com/news/national/kerala/kerala-hc-seeks-report-on-steps-preventing-electrocution-enforcement-of-safety-standards-from-kseb/article71824532.ece",
+   "published": "2026-12-17T15:08:29+05:30",
+   "source": "The Hindu"
+  },
+  {
+   "title": "Another foetal death in Keralam’s Attappady puts maternal health concerns in tribal region in focus",
+   "link": "https://www.thehindu.com/news/national/kerala/unborn-baby-dies-at-attappady-hospital-in-keralam/article71825865.ece",
+   "published": "2026-12-17T14:28:26+05:30",
+   "source": "The Hindu"
+  },
+  {
+   "title": "VDS in spotlight amid UDF’s decisive win, Congress’ internal strife",
+   "link": "https://www.thehindu.com/news/national/kerala/vds-in-spotlight-amid-udfs-decisive-win-congress-internal-strife/article71826336.ece",
+   "published": "2026-12-17T14:28:03+05:30",
+   "source": "The Hindu"
+  },
+  {
+   "title": "CPI(M) rallies behind Guruvayur MLA Akbar over Vande Mataram protest",
+   "link": "https://www.thehindu.com/news/national/kerala/cpim-rallies-behind-guruvayur-mla-akbar-over-vande-mataram-protest/article71826142.ece",
+   "published": "2026-12-17T13:54:41+05:30",
+   "source": "The Hindu"
+  },
+  {
+   "title": "SFI student leader’s hostel facility to remain revoked at CUK as Kerala HC sets aside order reinstating it",
+   "link": "https://www.thehindu.com/news/national/kerala/sfi-student-leaders-hostel-facility-to-remain-revoked-at-cuk-as-kerala-hc-sets-aside-order-reinstating-it/article71826067.ece",
+   "published": "2026-12-17T13:20:19+05:30",
+   "source": "The Hindu"
+  },
+  {
+   "title": "Kerala HC says man can be prosecuted for rape of transperson recognised as woman, rejects police officer’s bail plea",
+   "link": "https://www.thehindu.com/news/national/kerala/kerala-hc-says-man-can-be-prosecuted-for-rape-of-transperson-recognised-as-woman-rejects-police-officers-bail-plea/article71826096.ece",
+   "published": "2026-12-17T12:43:21+05:30",
    "source": "The Hindu"
   },
   {
    "title": "Messi visit row: ED raids nine locations in Keralam in money-laundering case",
    "link": "https://www.thehindu.com/news/national/kerala/messi-visit-row-ed-raids-nine-locations-in-keralam-in-money-laundering-case/article71825648.ece",
-   "published": "2026-12-17T10:21:21+05:30",
+   "published": "2026-12-17T11:59:36+05:30",
+   "source": "The Hindu"
+  },
+  {
+   "title": "IFFK 2026 | ‘About An Intimate Matter’  is an acutely observed drama on privacy violation",
+   "link": "https://www.thehindu.com/news/national/kerala/iffk-2026-about-an-intimate-matter-is-an-acutely-observed-drama-on-privacy-violation/article71822671.ece",
+   "published": "2026-12-17T11:28:11+05:30",
+   "source": "The Hindu"
+  },
+  {
+   "title": "Keralam CPI(M) leader Mohamed Riyas questions Islamophobia charge levelled by IUML, Jamaat",
+   "link": "https://www.thehindu.com/news/national/kerala/keralam-cpim-leader-mohamed-riyas-questions-islamophobia-charge-against-critics-of-iuml-jamaat/article71825729.ece",
+   "published": "2026-12-17T11:16:26+05:30",
    "source": "The Hindu"
   },
   {
@@ -45,84 +123,6 @@
    "title": "Keep tulsi, mint, lemongrass indoors to ward off mosquitoes, say experts",
    "link": "https://www.thehindu.com/news/national/kerala/keep-tulsi-mint-lemongrass-indoors-to-ward-off-mosquitoes-say-experts/article71823826.ece",
    "published": "2026-12-17T00:56:01+05:30",
-   "source": "The Hindu"
-  },
-  {
-   "title": "What have environmentalists done to resolve human-animal conflicts, asks Keralam Forest Minister Shibu Baby John",
-   "link": "https://www.thehindu.com/news/national/kerala/what-have-environmentalists-done-to-resolve-human-animal-conflicts-asks-keralam-forest-minister-shibu-baby-john/article71823020.ece",
-   "published": "2026-12-17T00:40:33+05:30",
-   "source": "The Hindu"
-  },
-  {
-   "title": "IFFK 2026 | Ottanjaavalmaram movie review : A moving drama that effectively moves beyond its dementia theme",
-   "link": "https://www.thehindu.com/entertainment/movies/iffk-2026-ottanjaavalmaram-movie-review-a-moving-drama-that-effectively-moves-beyond-its-dementia-theme/article71818695.ece",
-   "published": "2026-12-16T23:40:43+05:30",
-   "source": "The Hindu"
-  },
-  {
-   "title": "IFFK 2026 | ‘No Paradise If You Are Killed by a Woman’ movie review: A war drama with a human core",
-   "link": "https://www.thehindu.com/entertainment/movies/iffk-2026-no-paradise-if-you-are-killed-by-a-woman-movie-review/article71823012.ece",
-   "published": "2026-12-16T23:25:22+05:30",
-   "source": "The Hindu"
-  },
-  {
-   "title": "CLICK conclave focuses on building a cyber-resilient Keralam",
-   "link": "https://www.thehindu.com/news/national/kerala/click-conclave-focuses-on-building-a-cyber-resilient-keralam/article71822297.ece",
-   "published": "2026-12-16T23:16:41+05:30",
-   "source": "The Hindu"
-  },
-  {
-   "title": "Excise steps up vigil against liquor, drug smuggling ahead of festive season in Kozhikode",
-   "link": "https://www.thehindu.com/news/national/kerala/excise-steps-up-vigil-against-liquor-drug-smuggling-ahead-of-festive-season-in-kozhikode/article71822402.ece",
-   "published": "2026-12-16T23:08:36+05:30",
-   "source": "The Hindu"
-  },
-  {
-   "title": "Thrissur kole farmers watch 90-day-old paddy crop wither as water fails to reach fields",
-   "link": "https://www.thehindu.com/news/national/kerala/thrissur-kole-farmers-watch-90-day-old-paddy-crop-wither-as-water-fails-to-reach-fields/article71823186.ece",
-   "published": "2026-12-16T23:05:45+05:30",
-   "source": "The Hindu"
-  },
-  {
-   "title": "KSTA stages protest seeking cancellation of KER amendment",
-   "link": "https://www.thehindu.com/news/national/kerala/ksta-stages-protest-seeking-cancellation-of-ker-amendment/article71823652.ece",
-   "published": "2026-12-16T21:52:31+05:30",
-   "source": "The Hindu"
-  },
-  {
-   "title": "No links to Keralam Nalanda Dialogue 2026, repeats Satheesan",
-   "link": "https://www.thehindu.com/news/national/kerala/no-links-to-keralam-nalanda-dialogue-2026-repeats-satheesan/article71823864.ece",
-   "published": "2026-12-16T21:49:24+05:30",
-   "source": "The Hindu"
-  },
-  {
-   "title": "Kerala Medical Council urges members to adhere to ethical  standards",
-   "link": "https://www.thehindu.com/news/national/kerala/kerala-medical-council-urges-members-to-adhere-to-ethical-standards/article71823854.ece",
-   "published": "2026-12-16T21:45:32+05:30",
-   "source": "The Hindu"
-  },
-  {
-   "title": "IISR holds interface on emerging viral threats, One Health approach",
-   "link": "https://www.thehindu.com/news/national/kerala/iisr-holds-interface-on-emerging-viral-threats-one-health-approach/article71822515.ece",
-   "published": "2026-12-16T21:43:59+05:30",
-   "source": "The Hindu"
-  },
-  {
-   "title": "Nedumangad Special Court to consider framing of charges in 18-month-old infant’s death, DLSA informs  HC",
-   "link": "https://www.thehindu.com/news/national/kerala/nedumangad-special-court-to-consider-framing-of-charges-in-18-month-old-infants-death-dlsa-informs-hc/article71823323.ece",
-   "published": "2026-12-16T21:39:44+05:30",
-   "source": "The Hindu"
-  },
-  {
-   "title": "Pappanji to be set ablaze at Fort Kochi’s Veli Ground too as Corporation steps in to organise event",
-   "link": "https://www.thehindu.com/news/national/kerala/pappanji-to-be-set-ablaze-at-fort-kochis-veli-ground-too-as-corporation-steps-in-to-organise-event/article71823835.ece",
-   "published": "2026-12-16T21:27:24+05:30",
-   "source": "The Hindu"
-  },
-  {
-   "title": "VEH power deal row: KSEB asked to explain why it purchased wind power at ₹11 a unit when there was no crisis",
-   "link": "https://www.thehindu.com/news/national/kerala/veh-power-deal-row-kseb-asked-to-explain-why-it-purchased-wind-power-at-11-a-unit-when-there-was-no-crisis/article71823576.ece",
-   "published": "2026-12-16T21:12:49+05:30",
    "source": "The Hindu"
   }
  ]

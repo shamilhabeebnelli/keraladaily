@@ -1,10 +1,64 @@
 {
  "endpoint": "news/kerala",
  "description": "Latest 20 Kerala headlines from The Hindu RSS, with links back to the source",
- "generated_at": "2026-12-17 02:46:03 IST",
+ "generated_at": "2026-12-17 11:43:35 IST",
  "source": "The Hindu Kerala RSS (thehindu.com), headlines and links only",
  "count": 20,
  "data": [
+  {
+   "title": "Keralam CPI(M) leader Mohamed Riyas questions Islamophobia charge levelled by IUML, Jamaat",
+   "link": "https://www.thehindu.com/news/national/kerala/keralam-cpim-leader-mohamed-riyas-questions-islamophobia-charge-against-critics-of-iuml-jamaat/article71825729.ece",
+   "published": "2026-12-17T11:16:26+05:30",
+   "source": "The Hindu"
+  },
+  {
+   "title": "Messi visit row: ED raids nine locations in Keralam in money-laundering case",
+   "link": "https://www.thehindu.com/news/national/kerala/messi-visit-row-ed-raids-nine-locations-in-keralam-in-money-laundering-case/article71825648.ece",
+   "published": "2026-12-17T10:21:21+05:30",
+   "source": "The Hindu"
+  },
+  {
+   "title": "Acid attack survivors and those with dwarfism, cerebral palsy can now aspire to become civil judges in Keralam",
+   "link": "https://www.thehindu.com/news/national/kerala/persons-with-benchmark-disabilities-can-now-become-civil-judges-in-keralam/article71821253.ece",
+   "published": "2026-12-17T09:27:12+05:30",
+   "source": "The Hindu"
+  },
+  {
+   "title": "Cath lab at Sabarimala should be a permanent facility, not a seasonal arrangement, DMO informs Kerala High Court",
+   "link": "https://www.thehindu.com/news/national/kerala/cath-lab-at-sabarimala-should-be-a-permanent-facility-not-a-seasonal-arrangement-dmo-informs-kerala-high-court/article71822230.ece",
+   "published": "2026-12-17T02:00:50+05:30",
+   "source": "The Hindu"
+  },
+  {
+   "title": "Kerala High Court allows Jio Hotstar to proceed with release of ‘Anali’ web series",
+   "link": "https://www.thehindu.com/news/national/kerala/kerala-high-court-allows-jio-hotstar-to-proceed-with-release-of-anali-web-series/article71824087.ece",
+   "published": "2026-12-17T01:48:17+05:30",
+   "source": "The Hindu"
+  },
+  {
+   "title": "LDF steps up criticism against Keralam govt. over alleged lapses in handling Cheranalloor accident case",
+   "link": "https://www.thehindu.com/news/national/kerala/ldf-steps-up-criticism-against-keralam-govt-over-alleged-lapses-in-handling-cheranalloor-accident-case/article71822667.ece",
+   "published": "2026-12-17T00:57:09+05:30",
+   "source": "The Hindu"
+  },
+  {
+   "title": "Keep tulsi, mint, lemongrass indoors to ward off mosquitoes, say experts",
+   "link": "https://www.thehindu.com/news/national/kerala/keep-tulsi-mint-lemongrass-indoors-to-ward-off-mosquitoes-say-experts/article71823826.ece",
+   "published": "2026-12-17T00:56:01+05:30",
+   "source": "The Hindu"
+  },
+  {
+   "title": "What have environmentalists done to resolve human-animal conflicts, asks Keralam Forest Minister Shibu Baby John",
+   "link": "https://www.thehindu.com/news/national/kerala/what-have-environmentalists-done-to-resolve-human-animal-conflicts-asks-keralam-forest-minister-shibu-baby-john/article71823020.ece",
+   "published": "2026-12-17T00:40:33+05:30",
+   "source": "The Hindu"
+  },
+  {
+   "title": "IFFK 2026 | Ottanjaavalmaram movie review : A moving drama that effectively moves beyond its dementia theme",
+   "link": "https://www.thehindu.com/entertainment/movies/iffk-2026-ottanjaavalmaram-movie-review-a-moving-drama-that-effectively-moves-beyond-its-dementia-theme/article71818695.ece",
+   "published": "2026-12-16T23:40:43+05:30",
+   "source": "The Hindu"
+  },
   {
    "title": "IFFK 2026 | ‘No Paradise If You Are Killed by a Woman’ movie review: A war drama with a human core",
    "link": "https://www.thehindu.com/entertainment/movies/iffk-2026-no-paradise-if-you-are-killed-by-a-woman-movie-review/article71823012.ece",
@@ -15,6 +69,18 @@
    "title": "CLICK conclave focuses on building a cyber-resilient Keralam",
    "link": "https://www.thehindu.com/news/national/kerala/click-conclave-focuses-on-building-a-cyber-resilient-keralam/article71822297.ece",
    "published": "2026-12-16T23:16:41+05:30",
+   "source": "The Hindu"
+  },
+  {
+   "title": "Excise steps up vigil against liquor, drug smuggling ahead of festive season in Kozhikode",
+   "link": "https://www.thehindu.com/news/national/kerala/excise-steps-up-vigil-against-liquor-drug-smuggling-ahead-of-festive-season-in-kozhikode/article71822402.ece",
+   "published": "2026-12-16T23:08:36+05:30",
+   "source": "The Hindu"
+  },
+  {
+   "title": "Thrissur kole farmers watch 90-day-old paddy crop wither as water fails to reach fields",
+   "link": "https://www.thehindu.com/news/national/kerala/thrissur-kole-farmers-watch-90-day-old-paddy-crop-wither-as-water-fails-to-reach-fields/article71823186.ece",
+   "published": "2026-12-16T23:05:45+05:30",
    "source": "The Hindu"
   },
   {
@@ -57,72 +123,6 @@
    "title": "VEH power deal row: KSEB asked to explain why it purchased wind power at ₹11 a unit when there was no crisis",
    "link": "https://www.thehindu.com/news/national/kerala/veh-power-deal-row-kseb-asked-to-explain-why-it-purchased-wind-power-at-11-a-unit-when-there-was-no-crisis/article71823576.ece",
    "published": "2026-12-16T21:12:49+05:30",
-   "source": "The Hindu"
-  },
-  {
-   "title": "IFFK 2026 | The mother-daughter duo behind the dark mother-daughter drama Ouroboros",
-   "link": "https://www.thehindu.com/news/national/kerala/iffk-2026-the-mother-daughter-duo-behind-the-dark-mother-daughter-drama-ouroboros/article71823638.ece",
-   "published": "2026-12-16T21:05:20+05:30",
-   "source": "The Hindu"
-  },
-  {
-   "title": "DYFI to give ₹1 lakh each to families that lost infants in Attappady this year",
-   "link": "https://www.thehindu.com/news/national/kerala/dyfi-to-give-1-lakh-each-to-families-that-lost-infants-in-attappady-this-year/article71823457.ece",
-   "published": "2026-12-16T21:00:56+05:30",
-   "source": "The Hindu"
-  },
-  {
-   "title": "Keralam man held for giving poisoned food to 5-year-old at school",
-   "link": "https://www.thehindu.com/news/national/kerala/keralam-man-held-for-giving-poisoned-food-to-5-year-old-at-school/article71823368.ece",
-   "published": "2026-12-16T20:55:14+05:30",
-   "source": "The Hindu"
-  },
-  {
-   "title": "KPCC apology row: CPI(M) says Sunny Joseph has no right to remain in office",
-   "link": "https://www.thehindu.com/news/national/kerala/kpcc-apology-row-cpim-says-sunny-joseph-has-no-right-to-remain-in-office/article71823504.ece",
-   "published": "2026-12-16T20:53:25+05:30",
-   "source": "The Hindu"
-  },
-  {
-   "title": "LSGD orders closure of illegal structures across Idukki panchayats",
-   "link": "https://www.thehindu.com/news/national/kerala/lsgd-orders-closure-of-illegal-structures-across-idukki-panchayats/article71823731.ece",
-   "published": "2026-12-16T20:49:57+05:30",
-   "source": "The Hindu"
-  },
-  {
-   "title": "Tribal collective seeks IAS-rank officer to lead Attappady package",
-   "link": "https://www.thehindu.com/news/national/kerala/tribal-collective-seeks-ias-rank-officer-to-lead-attappady-package/article71823534.ece",
-   "published": "2026-12-16T20:48:53+05:30",
-   "source": "The Hindu"
-  },
-  {
-   "title": "Police list safety requirements for Christmas, New Year revelry in Fort Kochi",
-   "link": "https://www.thehindu.com/news/national/kerala/police-list-safety-requirements-for-christmas-new-year-revelry-in-fort-kochi/article71823385.ece",
-   "published": "2026-12-16T20:46:53+05:30",
-   "source": "The Hindu"
-  },
-  {
-   "title": "Search continues to trace missing two-year-old boy in Peerumade",
-   "link": "https://www.thehindu.com/news/national/kerala/search-continues-to-trace-missing-two-year-old-boy-in-peerumade/article71823688.ece",
-   "published": "2026-12-16T20:43:19+05:30",
-   "source": "The Hindu"
-  },
-  {
-   "title": "LDF steps up criticism against Keralam govt. over alleged lapses in handling Cheranalloor accident case",
-   "link": "https://www.thehindu.com/news/national/kerala/ldf-steps-up-criticism-against-keralam-govt-over-alleged-lapses-in-handling-cheranalloor-accident-case/article71822667.ece",
-   "published": "2026-12-16T20:37:13+05:30",
-   "source": "The Hindu"
-  },
-  {
-   "title": "Farmers, traders form front to tackle land, wildlife issues in hilly regions of Keralam",
-   "link": "https://www.thehindu.com/news/national/kerala/farmers-traders-form-front-to-tackle-land-wildlife-issues-in-hilly-regions-of-keralam/article71823618.ece",
-   "published": "2026-12-16T20:36:41+05:30",
-   "source": "The Hindu"
-  },
-  {
-   "title": "Individual interventions should be widened to address children’s issues: Minister",
-   "link": "https://www.thehindu.com/news/national/kerala/individual-interventions-should-be-widened-to-address-childrens-issues-minister/article71823418.ece",
-   "published": "2026-12-16T20:30:57+05:30",
    "source": "The Hindu"
   }
  ]

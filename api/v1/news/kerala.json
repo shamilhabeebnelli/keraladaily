@@ -1,128 +1,128 @@
 {
  "endpoint": "news/kerala",
  "description": "Latest 20 Kerala headlines from The Hindu RSS, with links back to the source",
- "generated_at": "2026-12-18 18:34:41 IST",
+ "generated_at": "2026-12-19 03:43:41 IST",
  "source": "The Hindu Kerala RSS (thehindu.com), headlines and links only",
  "count": 20,
  "data": [
   {
+   "title": "Kerala HC grants bail to doctor accused of sexual assault in Kochi",
+   "link": "https://www.thehindu.com/news/national/kerala/kerala-hc-grants-bail-to-doctor-accused-of-sexual-assault-in-kochi/article71832323.ece",
+   "published": "2026-12-19T00:44:57+05:30",
+   "source": "The Hindu"
+  },
+  {
+   "title": "S.N. Raghuchandran Nair elected Kerala Olympic Association honorary CEO",
+   "link": "https://www.thehindu.com/news/national/kerala/sn-raghuchandran-nair-elected-kerala-olympic-association-honorary-ceo/article71832474.ece",
+   "published": "2026-12-18T23:39:37+05:30",
+   "source": "The Hindu"
+  },
+  {
+   "title": "Juvenile fishing costs Keralam ₹360 crore annually: CMFRI study",
+   "link": "https://www.thehindu.com/news/national/kerala/juvenile-fishing-costs-keralam-360-crore-annually-cmfri-study/article71831379.ece",
+   "published": "2026-12-18T22:28:14+05:30",
+   "source": "The Hindu"
+  },
+  {
+   "title": "Padmaja Venugopal’s possible return roils Congress in Keralam",
+   "link": "https://www.thehindu.com/news/national/kerala/padmaja-venugopals-possible-return-roils-congress-in-keralam/article71832437.ece",
+   "published": "2026-12-18T21:54:09+05:30",
+   "source": "The Hindu"
+  },
+  {
+   "title": "New NDPS courts will be operational within four weeks, State govt. assures Kerala HC",
+   "link": "https://www.thehindu.com/news/national/kerala/new-ndps-courts-will-be-operational-within-four-weeks-state-govt-assures-kerala-hc/article71832210.ece",
+   "published": "2026-12-18T21:41:18+05:30",
+   "source": "The Hindu"
+  },
+  {
+   "title": "Additional measures implemented to manage crowd at Sabarimala, TDB informs Kerala HC",
+   "link": "https://www.thehindu.com/news/national/kerala/additional-measures-implemented-to-manage-crowd-at-sabarimala-tdb-informs-kerala-hc/article71832085.ece",
+   "published": "2026-12-18T21:29:49+05:30",
+   "source": "The Hindu"
+  },
+  {
+   "title": "Brazilian film Gugu’s World adjudged best film of 31st IFFK",
+   "link": "https://www.thehindu.com/news/national/kerala/brazilian-film-gugus-world-adjudged-best-film-of-31st-iffk/article71831693.ece",
+   "published": "2026-12-18T21:21:00+05:30",
+   "source": "The Hindu"
+  },
+  {
+   "title": "Abey George appointed as director of social audit society",
+   "link": "https://www.thehindu.com/news/national/kerala/abey-george-appointed-as-director-of-social-audit-society/article71831566.ece",
+   "published": "2026-12-18T21:08:24+05:30",
+   "source": "The Hindu"
+  },
+  {
+   "title": "‘VD rolls out red carpet to ED’, alleges Keralam CPI(M) leader M.V. Jayarajan",
+   "link": "https://www.thehindu.com/news/national/kerala/vd-rolls-out-red-carpet-to-ed-alleges-keralam-cpim-leader-mv-jayarajan/article71832145.ece",
+   "published": "2026-12-18T21:06:51+05:30",
+   "source": "The Hindu"
+  },
+  {
+   "title": "Muttikomban cannot be released into the wild for now, says report before Kerala HC",
+   "link": "https://www.thehindu.com/news/national/kerala/muttikomban-cannot-be-released-into-the-wild-for-now-says-report-before-kerala-hc/article71831915.ece",
+   "published": "2026-12-18T21:04:15+05:30",
+   "source": "The Hindu"
+  },
+  {
+   "title": "20 years’ RI for man who sexually assaulted minor after threatening to release her visuals",
+   "link": "https://www.thehindu.com/news/national/kerala/20-years-ri-for-man-who-sexually-assaulted-minor-after-threatening-to-release-her-visuals/article71831904.ece",
+   "published": "2026-12-18T20:51:04+05:30",
+   "source": "The Hindu"
+  },
+  {
+   "title": "KSHEC to organise subject-wise online consultations with teachers",
+   "link": "https://www.thehindu.com/news/national/kerala/kshec-to-organise-subject-wise-online-consultations-with-teachers/article71831992.ece",
+   "published": "2026-12-18T20:49:03+05:30",
+   "source": "The Hindu"
+  },
+  {
+   "title": "Idukki unit of Congress calls for transfer of Collector over ‘controversial’ orders",
+   "link": "https://www.thehindu.com/news/national/kerala/idukki-unit-of-congress-calls-for-transfer-of-collector-over-controversial-orders/article71831370.ece",
+   "published": "2026-12-18T20:45:46+05:30",
+   "source": "The Hindu"
+  },
+  {
+   "title": "Experts call for sustainable, multimodal transport planning in Keralam",
+   "link": "https://www.thehindu.com/news/national/kerala/experts-call-for-sustainable-multimodal-transport-planning-in-keralam/article71831757.ece",
+   "published": "2026-12-18T20:35:34+05:30",
+   "source": "The Hindu"
+  },
+  {
+   "title": "Heavy pilgrim rush prompts Keralam to tighten crowd management at Sabarimala",
+   "link": "https://www.thehindu.com/news/national/kerala/heavy-pilgrim-rush-prompts-keralam-to-tighten-crowd-management-at-sabarimala/article71831965.ece",
+   "published": "2026-12-18T20:33:20+05:30",
+   "source": "The Hindu"
+  },
+  {
+   "title": "Keralam Home department sanctions prosecution of former TDB president A. Padmakumar in Sabarimala gold theft case",
+   "link": "https://www.thehindu.com/news/national/kerala/keralam-home-department-sanctions-prosecution-of-former-tdb-president-a-padmakumar-in-sabarimala-gold-theft-case/article71831840.ece",
+   "published": "2026-12-18T20:24:28+05:30",
+   "source": "The Hindu"
+  },
+  {
+   "title": "SCTIMST develops reconstituted collagen sheet for quick and effective healing",
+   "link": "https://www.thehindu.com/news/national/kerala/sctimst-develops-reconstituted-collagen-sheet-for-quick-and-effective-healing/article71831784.ece",
+   "published": "2026-12-18T20:09:30+05:30",
+   "source": "The Hindu"
+  },
+  {
    "title": "Integrated transport plan key to easing traffic woes, says Keralam Chief Minister",
    "link": "https://www.thehindu.com/news/national/kerala/integrated-transport-plan-key-to-easing-traffic-woes-says-keralam-chief-minister/article71830660.ece",
-   "published": "2026-12-18T17:14:43+05:30",
+   "published": "2026-12-18T20:03:37+05:30",
    "source": "The Hindu"
   },
   {
-   "title": "Keralam men’s rights group president arrested for allegedly sexually harassing woman aboard train",
-   "link": "https://www.thehindu.com/news/national/kerala/keralam-mens-rights-group-president-arrested-for-allegedly-sexually-harassing-woman-aboard-train/article71830571.ece",
-   "published": "2026-12-18T15:29:23+05:30",
+   "title": "Keralam Chief Minister V.D. Satheesan launches Adithya Varma’s Himalayan travelogue ‘A Pilgrim’s Odyssey’",
+   "link": "https://www.thehindu.com/news/national/kerala/keralam-chief-minister-vd-satheesan-launches-adithya-varmas-himalayan-travelogue-a-pilgrims-odyssey/article71830559.ece",
+   "published": "2026-12-18T20:02:49+05:30",
    "source": "The Hindu"
   },
   {
-   "title": "Kerala Police flag phishing scam targeting OTT subscribers",
-   "link": "https://www.thehindu.com/news/national/kerala/kerala-police-flag-phishing-scam-targeting-ott-subscribers/article71830384.ece",
-   "published": "2026-12-18T14:02:23+05:30",
-   "source": "The Hindu"
-  },
-  {
-   "title": "Nine BJP/RSS workers acquitted in 2015 Panoor murder case in Keralam",
-   "link": "https://www.thehindu.com/news/national/kerala/nine-bjprss-workers-acquitted-in-2015-panoor-murder-case-in-keralam/article71830302.ece",
-   "published": "2026-12-18T13:33:32+05:30",
-   "source": "The Hindu"
-  },
-  {
-   "title": "Three fishers escape unhurt as fibre boat catches fire off Marad coast in Kozhikode",
-   "link": "https://www.thehindu.com/news/national/kerala/three-fishers-escape-unhurt-as-fibre-boat-catches-fire-off-marad-coast-in-kozhikode/article71830086.ece",
-   "published": "2026-12-18T12:28:11+05:30",
-   "source": "The Hindu"
-  },
-  {
-   "title": "Survey completed for Keralam’s first pumped storage project at Kakkayam; KSEB moves ahead with DPR",
-   "link": "https://www.thehindu.com/news/national/kerala/survey-completed-for-keralams-first-pumped-storage-project-at-kakkayam-kseb-moves-ahead-with-dpr/article71830063.ece",
-   "published": "2026-12-18T12:04:53+05:30",
-   "source": "The Hindu"
-  },
-  {
-   "title": "Messi visit row: Ex-Keralam Sports Minister Abdurahiman calls ED search ‘wedding gift for daughter’ from CM Satheesan",
-   "link": "https://www.thehindu.com/news/national/kerala/messi-visit-row-ex-keralam-sports-minister-abdurahimancalls-ed-search-wedding-gift-for-daughter-from-cm-satheesan/article71829928.ece",
-   "published": "2026-12-18T10:55:49+05:30",
-   "source": "The Hindu"
-  },
-  {
-   "title": "Government to explore options to make public spaces in Kozhikode disabled-friendly",
-   "link": "https://www.thehindu.com/news/national/kerala/government-to-explore-options-to-make-public-spaces-in-kozhikode-disabled-friendly/article71818317.ece",
-   "published": "2026-12-18T10:52:55+05:30",
-   "source": "The Hindu"
-  },
-  {
-   "title": "IFFK 2026 | ‘La Bola Negra’ movie review: Powerful queer drama that pulses with life, poetry and the voices of the silenced across generations",
-   "link": "https://www.thehindu.com/entertainment/movies/iffk-2026-la-bola-negra-movie-review-powerful-queer-drama-that-pulses-with-life-poetry-and-the-voices-of-the-silenced-across-generations/article71827341.ece",
-   "published": "2026-12-18T10:51:23+05:30",
-   "source": "The Hindu"
-  },
-  {
-   "title": "Centre abolishes 32 Fast Track Courts trying rape and POCSO cases in Keralam",
-   "link": "https://www.thehindu.com/news/national/kerala/centre-abolishes-32-fast-track-courts-trying-rape-and-pocso-cases-in-keralam/article71827099.ece",
-   "published": "2026-12-18T10:42:27+05:30",
-   "source": "The Hindu"
-  },
-  {
-   "title": "Foetal death in Keralam’s Attappady puts maternal health concerns in tribal region in focus",
-   "link": "https://www.thehindu.com/news/national/kerala/unborn-baby-dies-at-attappady-hospital-in-keralam/article71825865.ece",
-   "published": "2026-12-18T10:10:18+05:30",
-   "source": "The Hindu"
-  },
-  {
-   "title": "IFFK 2026 | ‘Leftover’ movie review: Salim Ahamed’s social drama is a harrowing critique of systemic imbalances",
-   "link": "https://www.thehindu.com/entertainment/movies/iffk-2026-leftover-movie-review-salim-ahameds-social-drama-is-a-harrowing-critique-of-systemic-imbalances/article71818436.ece",
-   "published": "2026-12-18T09:57:12+05:30",
-   "source": "The Hindu"
-  },
-  {
-   "title": "No steps launched for Thiruvananthapuram zoo relocation: Minister O.J. Janeesh",
-   "link": "https://www.thehindu.com/news/national/kerala/no-steps-launched-for-thiruvananthapuram-zoo-relocation-minister-oj-janeesh/article71827065.ece",
-   "published": "2026-12-18T08:28:16+05:30",
-   "source": "The Hindu"
-  },
-  {
-   "title": "Trapped in a Promise: With no clarity on AIIMS for Keralam, Kinalur landowners in a bind",
-   "link": "https://www.thehindu.com/news/national/kerala/trapped-in-a-promise-with-no-clarity-on-aiims-for-keralam-kinalur-landowners-in-a-bind/article71822728.ece",
-   "published": "2026-12-18T07:44:30+05:30",
-   "source": "The Hindu"
-  },
-  {
-   "title": "Kerala High Court seeks explanation from State Police Chief, Transport Commissioner on lapses in issuing challans",
-   "link": "https://www.thehindu.com/news/national/kerala/kerala-high-court-seeks-explanation-from-state-police-chief-transport-commissioner-on-lapses-in-issuing-challans/article71828316.ece",
-   "published": "2026-12-18T01:45:51+05:30",
-   "source": "The Hindu"
-  },
-  {
-   "title": "New inpatient and radiology block proposed at Ernakulam General Hospital",
-   "link": "https://www.thehindu.com/news/national/kerala/new-inpatient-and-radiology-block-proposed-at-ernakulam-general-hospital/article71828210.ece",
-   "published": "2026-12-18T01:44:24+05:30",
-   "source": "The Hindu"
-  },
-  {
-   "title": "Kochi youngster builds a bike for Dr. Doom",
-   "link": "https://www.thehindu.com/news/national/kerala/kochi-youngster-builds-a-bike-for-dr-doom/article71827067.ece",
-   "published": "2026-12-18T01:42:46+05:30",
-   "source": "The Hindu"
-  },
-  {
-   "title": "Kerala High Court orders inspection of pedestrian crossings on key Kochi roads",
-   "link": "https://www.thehindu.com/news/national/kerala/kerala-high-court-orders-inspection-of-pedestrian-crossings-on-key-kochi-roads/article71828269.ece",
-   "published": "2026-12-18T01:35:03+05:30",
-   "source": "The Hindu"
-  },
-  {
-   "title": "Pallium India to hosts Christmas and New Year celebrations",
-   "link": "https://www.thehindu.com/news/national/kerala/pallium-india-to-hosts-christmas-and-new-year-celebrations/article71827535.ece",
-   "published": "2026-12-17T23:45:31+05:30",
-   "source": "The Hindu"
-  },
-  {
-   "title": "Pinarayi flays State move to hold a fresh feasibility study for West Coast waterway",
-   "link": "https://www.thehindu.com/news/national/kerala/pinarayi-flays-state-move-to-hold-a-fresh-feasibility-study-for-west-coast-waterway/article71827394.ece",
-   "published": "2026-12-17T23:35:17+05:30",
+   "title": "Quarrying halted at Chittaari in Kozhikode amid protests",
+   "link": "https://www.thehindu.com/news/national/kerala/quarrying-halted-at-chittaari-in-kozhikode-amid-protests/article71831478.ece",
+   "published": "2026-12-18T19:56:32+05:30",
    "source": "The Hindu"
   }
  ]

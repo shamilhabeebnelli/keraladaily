@@ -1,10 +1,46 @@
 {
  "endpoint": "news/kerala",
  "description": "Latest 20 Kerala headlines from The Hindu RSS, with links back to the source",
- "generated_at": "2026-12-18 11:09:38 IST",
+ "generated_at": "2026-12-18 18:34:41 IST",
  "source": "The Hindu Kerala RSS (thehindu.com), headlines and links only",
  "count": 20,
  "data": [
+  {
+   "title": "Integrated transport plan key to easing traffic woes, says Keralam Chief Minister",
+   "link": "https://www.thehindu.com/news/national/kerala/integrated-transport-plan-key-to-easing-traffic-woes-says-keralam-chief-minister/article71830660.ece",
+   "published": "2026-12-18T17:14:43+05:30",
+   "source": "The Hindu"
+  },
+  {
+   "title": "Keralam men’s rights group president arrested for allegedly sexually harassing woman aboard train",
+   "link": "https://www.thehindu.com/news/national/kerala/keralam-mens-rights-group-president-arrested-for-allegedly-sexually-harassing-woman-aboard-train/article71830571.ece",
+   "published": "2026-12-18T15:29:23+05:30",
+   "source": "The Hindu"
+  },
+  {
+   "title": "Kerala Police flag phishing scam targeting OTT subscribers",
+   "link": "https://www.thehindu.com/news/national/kerala/kerala-police-flag-phishing-scam-targeting-ott-subscribers/article71830384.ece",
+   "published": "2026-12-18T14:02:23+05:30",
+   "source": "The Hindu"
+  },
+  {
+   "title": "Nine BJP/RSS workers acquitted in 2015 Panoor murder case in Keralam",
+   "link": "https://www.thehindu.com/news/national/kerala/nine-bjprss-workers-acquitted-in-2015-panoor-murder-case-in-keralam/article71830302.ece",
+   "published": "2026-12-18T13:33:32+05:30",
+   "source": "The Hindu"
+  },
+  {
+   "title": "Three fishers escape unhurt as fibre boat catches fire off Marad coast in Kozhikode",
+   "link": "https://www.thehindu.com/news/national/kerala/three-fishers-escape-unhurt-as-fibre-boat-catches-fire-off-marad-coast-in-kozhikode/article71830086.ece",
+   "published": "2026-12-18T12:28:11+05:30",
+   "source": "The Hindu"
+  },
+  {
+   "title": "Survey completed for Keralam’s first pumped storage project at Kakkayam; KSEB moves ahead with DPR",
+   "link": "https://www.thehindu.com/news/national/kerala/survey-completed-for-keralams-first-pumped-storage-project-at-kakkayam-kseb-moves-ahead-with-dpr/article71830063.ece",
+   "published": "2026-12-18T12:04:53+05:30",
+   "source": "The Hindu"
+  },
   {
    "title": "Messi visit row: Ex-Keralam Sports Minister Abdurahiman calls ED search ‘wedding gift for daughter’ from CM Satheesan",
    "link": "https://www.thehindu.com/news/national/kerala/messi-visit-row-ex-keralam-sports-minister-abdurahimancalls-ed-search-wedding-gift-for-daughter-from-cm-satheesan/article71829928.ece",
@@ -87,42 +123,6 @@
    "title": "Pinarayi flays State move to hold a fresh feasibility study for West Coast waterway",
    "link": "https://www.thehindu.com/news/national/kerala/pinarayi-flays-state-move-to-hold-a-fresh-feasibility-study-for-west-coast-waterway/article71827394.ece",
    "published": "2026-12-17T23:35:17+05:30",
-   "source": "The Hindu"
-  },
-  {
-   "title": "GST taxpayer outreach programme in Thrissur",
-   "link": "https://www.thehindu.com/news/national/kerala/gst-taxpayer-outreach-programme-in-thrissur/article71827402.ece",
-   "published": "2026-12-17T23:29:55+05:30",
-   "source": "The Hindu"
-  },
-  {
-   "title": "CPO booked on charge of threatening to kill fellow officer, vandalising vehicle in Keralam’s Kochi",
-   "link": "https://www.thehindu.com/news/national/kerala/cpo-booked-on-charge-of-threatening-to-kill-fellow-officer-vandalising-vehicle-in-keralams-kochi/article71827433.ece",
-   "published": "2026-12-17T23:04:19+05:30",
-   "source": "The Hindu"
-  },
-  {
-   "title": "VACB arrests village officer, assistant for alleged bribery in Keralam’s Ernakulam",
-   "link": "https://www.thehindu.com/news/national/kerala/vacb-arrests-village-officer-assistant-for-alleged-bribery-in-keralams-ernakulam/article71827952.ece",
-   "published": "2026-12-17T22:56:27+05:30",
-   "source": "The Hindu"
-  },
-  {
-   "title": "Witness protection scheme in effect, State informs Kerala High Court",
-   "link": "https://www.thehindu.com/news/national/kerala/witness-protection-scheme-in-effect-state-informs-kerala-high-court/article71827971.ece",
-   "published": "2026-12-17T22:39:34+05:30",
-   "source": "The Hindu"
-  },
-  {
-   "title": "Keralam gets ₹43.62 crore as grant for establishing 236 EV chargers under PM E-DRIVE Phase-II",
-   "link": "https://www.thehindu.com/news/national/kerala/keralam-gets-4362-crore-as-grant-for-establishing-236-ev-chargers-under-pm-e-drive-phase-ii/article71827323.ece",
-   "published": "2026-12-17T21:55:39+05:30",
-   "source": "The Hindu"
-  },
-  {
-   "title": "Update curriculum in higher education sector: KSHEC V-C",
-   "link": "https://www.thehindu.com/news/national/kerala/update-curriculum-in-higher-education-sector-kshec-v-c/article71828032.ece",
-   "published": "2026-12-17T21:50:16+05:30",
    "source": "The Hindu"
   }
  ]

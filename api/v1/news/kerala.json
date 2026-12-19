@@ -1,14 +1,62 @@
 {
  "endpoint": "news/kerala",
  "description": "Latest 20 Kerala headlines from The Hindu RSS, with links back to the source",
- "generated_at": "2026-12-19 03:43:41 IST",
+ "generated_at": "2026-12-19 10:59:35 IST",
  "source": "The Hindu Kerala RSS (thehindu.com), headlines and links only",
  "count": 20,
  "data": [
   {
+   "title": "How RSP is riding electoral comeback and Left discontent in a bid to broaden its base in Keralam",
+   "link": "https://www.thehindu.com/news/national/kerala/how-rsp-is-riding-electoral-comeback-and-left-discontent-in-a-bid-to-broaden-its-base-in-keralam/article71830382.ece",
+   "published": "2026-12-19T10:26:03+05:30",
+   "source": "The Hindu"
+  },
+  {
+   "title": "IFFK 2026 | Director Leo Thaddeus on ‘Chevittorma’: My politics is humanist and my characters reflect that",
+   "link": "https://www.thehindu.com/entertainment/movies/iffk-2026-director-leo-thaddeus-on-chevittorma-dileesh-pothan/article71810440.ece",
+   "published": "2026-12-19T09:49:16+05:30",
+   "source": "The Hindu"
+  },
+  {
+   "title": "Kochi Mayor’s diktat on mandatory attendance for inauguration of Kochi Fiesta sparks employee resentment",
+   "link": "https://www.thehindu.com/news/cities/Kochi/kochi-mayors-diktat-on-mandatory-attendance-for-inauguration-of-kochi-fiesta-sparks-employee-resentment/article71832676.ece",
+   "published": "2026-12-19T01:03:02+05:30",
+   "source": "The Hindu"
+  },
+  {
+   "title": "Muttikompan cannot be released into the wild for now, says report before Kerala HC",
+   "link": "https://www.thehindu.com/news/national/kerala/muttikomban-cannot-be-released-into-the-wild-for-now-says-report-before-kerala-hc/article71831915.ece",
+   "published": "2026-12-19T00:58:46+05:30",
+   "source": "The Hindu"
+  },
+  {
+   "title": "FCI workers’ body to stage protest against closure of godowns, digital food currency project",
+   "link": "https://www.thehindu.com/news/national/kerala/fci-workers-body-to-stage-protest-against-closure-of-godowns-digital-food-currency-project/article71831998.ece",
+   "published": "2026-12-19T00:57:45+05:30",
+   "source": "The Hindu"
+  },
+  {
+   "title": "Human-elephant conflicts have affected 9.9% of Wayanad, says study",
+   "link": "https://www.thehindu.com/news/national/kerala/human-elephant-conflicts-have-affected-99-of-wayanad-says-study/article71831789.ece",
+   "published": "2026-12-19T00:55:25+05:30",
+   "source": "The Hindu"
+  },
+  {
+   "title": "Soaring meat prices in Keralam likely to hit Christmas-New Year budget",
+   "link": "https://www.thehindu.com/news/national/kerala/soaring-meat-prices-in-keralam-likely-to-hit-christmas-new-year-budget/article71831775.ece",
+   "published": "2026-12-19T00:51:34+05:30",
+   "source": "The Hindu"
+  },
+  {
    "title": "Kerala HC grants bail to doctor accused of sexual assault in Kochi",
    "link": "https://www.thehindu.com/news/national/kerala/kerala-hc-grants-bail-to-doctor-accused-of-sexual-assault-in-kochi/article71832323.ece",
    "published": "2026-12-19T00:44:57+05:30",
+   "source": "The Hindu"
+  },
+  {
+   "title": "Kolkali to strike a national chord with mega folk arts festival",
+   "link": "https://www.thehindu.com/news/national/kerala/kolkali-to-strike-a-national-chord-with-mega-folk-arts-festival/article71830182.ece",
+   "published": "2026-12-19T00:07:20+05:30",
    "source": "The Hindu"
   },
   {
@@ -60,12 +108,6 @@
    "source": "The Hindu"
   },
   {
-   "title": "Muttikomban cannot be released into the wild for now, says report before Kerala HC",
-   "link": "https://www.thehindu.com/news/national/kerala/muttikomban-cannot-be-released-into-the-wild-for-now-says-report-before-kerala-hc/article71831915.ece",
-   "published": "2026-12-18T21:04:15+05:30",
-   "source": "The Hindu"
-  },
-  {
    "title": "20 years’ RI for man who sexually assaulted minor after threatening to release her visuals",
    "link": "https://www.thehindu.com/news/national/kerala/20-years-ri-for-man-who-sexually-assaulted-minor-after-threatening-to-release-her-visuals/article71831904.ece",
    "published": "2026-12-18T20:51:04+05:30",
@@ -81,48 +123,6 @@
    "title": "Idukki unit of Congress calls for transfer of Collector over ‘controversial’ orders",
    "link": "https://www.thehindu.com/news/national/kerala/idukki-unit-of-congress-calls-for-transfer-of-collector-over-controversial-orders/article71831370.ece",
    "published": "2026-12-18T20:45:46+05:30",
-   "source": "The Hindu"
-  },
-  {
-   "title": "Experts call for sustainable, multimodal transport planning in Keralam",
-   "link": "https://www.thehindu.com/news/national/kerala/experts-call-for-sustainable-multimodal-transport-planning-in-keralam/article71831757.ece",
-   "published": "2026-12-18T20:35:34+05:30",
-   "source": "The Hindu"
-  },
-  {
-   "title": "Heavy pilgrim rush prompts Keralam to tighten crowd management at Sabarimala",
-   "link": "https://www.thehindu.com/news/national/kerala/heavy-pilgrim-rush-prompts-keralam-to-tighten-crowd-management-at-sabarimala/article71831965.ece",
-   "published": "2026-12-18T20:33:20+05:30",
-   "source": "The Hindu"
-  },
-  {
-   "title": "Keralam Home department sanctions prosecution of former TDB president A. Padmakumar in Sabarimala gold theft case",
-   "link": "https://www.thehindu.com/news/national/kerala/keralam-home-department-sanctions-prosecution-of-former-tdb-president-a-padmakumar-in-sabarimala-gold-theft-case/article71831840.ece",
-   "published": "2026-12-18T20:24:28+05:30",
-   "source": "The Hindu"
-  },
-  {
-   "title": "SCTIMST develops reconstituted collagen sheet for quick and effective healing",
-   "link": "https://www.thehindu.com/news/national/kerala/sctimst-develops-reconstituted-collagen-sheet-for-quick-and-effective-healing/article71831784.ece",
-   "published": "2026-12-18T20:09:30+05:30",
-   "source": "The Hindu"
-  },
-  {
-   "title": "Integrated transport plan key to easing traffic woes, says Keralam Chief Minister",
-   "link": "https://www.thehindu.com/news/national/kerala/integrated-transport-plan-key-to-easing-traffic-woes-says-keralam-chief-minister/article71830660.ece",
-   "published": "2026-12-18T20:03:37+05:30",
-   "source": "The Hindu"
-  },
-  {
-   "title": "Keralam Chief Minister V.D. Satheesan launches Adithya Varma’s Himalayan travelogue ‘A Pilgrim’s Odyssey’",
-   "link": "https://www.thehindu.com/news/national/kerala/keralam-chief-minister-vd-satheesan-launches-adithya-varmas-himalayan-travelogue-a-pilgrims-odyssey/article71830559.ece",
-   "published": "2026-12-18T20:02:49+05:30",
-   "source": "The Hindu"
-  },
-  {
-   "title": "Quarrying halted at Chittaari in Kozhikode amid protests",
-   "link": "https://www.thehindu.com/news/national/kerala/quarrying-halted-at-chittaari-in-kozhikode-amid-protests/article71831478.ece",
-   "published": "2026-12-18T19:56:32+05:30",
    "source": "The Hindu"
   }
  ]

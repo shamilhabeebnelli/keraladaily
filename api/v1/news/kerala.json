@@ -1,14 +1,110 @@
 {
  "endpoint": "news/kerala",
  "description": "Latest 20 Kerala headlines from The Hindu RSS, with links back to the source",
- "generated_at": "2026-12-19 10:59:35 IST",
+ "generated_at": "2026-12-19 18:05:10 IST",
  "source": "The Hindu Kerala RSS (thehindu.com), headlines and links only",
  "count": 20,
  "data": [
   {
+   "title": "Panel constituted for formulating Keralam’s new water policy",
+   "link": "https://www.thehindu.com/news/national/kerala/panel-constituted-for-formulating-keralams-new-water-policy/article71834239.ece",
+   "published": "2026-12-19T17:35:33+05:30",
+   "source": "The Hindu"
+  },
+  {
+   "title": "Additional flights from Thiruvananthapuram during Xmas-New Year festive season",
+   "link": "https://www.thehindu.com/news/national/kerala/additional-flights-from-thiruvananthapuram-during-xmas-new-year-festive-season/article71834903.ece",
+   "published": "2026-12-19T17:25:57+05:30",
+   "source": "The Hindu"
+  },
+  {
+   "title": "Keralam to convene Toofan Grama Sabhas across all wards",
+   "link": "https://www.thehindu.com/news/national/kerala/keralam-to-convene-toofan-grama-sabhas-across-all-wards-in-december/article71834889.ece",
+   "published": "2026-12-19T17:23:05+05:30",
+   "source": "The Hindu"
+  },
+  {
+   "title": "Jeeva-Suyathra Mission: Keralam targets zero road fatalities by 2047",
+   "link": "https://www.thehindu.com/news/national/kerala/jeeva-suyathra-mission-keralam-targets-zero-road-fatalities-by-2047/article71834868.ece",
+   "published": "2026-12-19T17:09:22+05:30",
+   "source": "The Hindu"
+  },
+  {
+   "title": "Kerala HC chauffeurs move plea against ’inhumane' working conditions",
+   "link": "https://www.thehindu.com/news/national/kerala/kerala-hc-chauffeurs-move-plea-against-inhumane-working-conditions/article71834784.ece",
+   "published": "2026-12-19T16:54:58+05:30",
+   "source": "The Hindu"
+  },
+  {
+   "title": "Amrita School of Medicine finds ‘no ragging’ in its inquiry report, but police to proceed with charges against 9 accused students",
+   "link": "https://www.thehindu.com/news/national/kerala/kochi-college-finds-no-ragging-in-its-inquiry-report-but-police-to-proceed-with-charges-against-9-accused-students/article71834522.ece",
+   "published": "2026-12-19T16:32:46+05:30",
+   "source": "The Hindu"
+  },
+  {
+   "title": "Petroglyphs unearthed in Keralam’s Attappady, offer clues to prehistoric life in the tribal hills",
+   "link": "https://www.thehindu.com/news/national/kerala/petroglyphs-unearthed-in-keralams-attappady-offer-clues-to-prehistoric-life-in-the-tribal-hills/article71834437.ece",
+   "published": "2026-12-19T16:20:01+05:30",
+   "source": "The Hindu"
+  },
+  {
+   "title": "SIR, Constitution Amendment Bill exposed PM Modi, BJP, says CJP leader Saurav Das",
+   "link": "https://www.thehindu.com/news/national/kerala/sir-constitution-amendment-bill-exposed-pm-modi-bjp-says-cjp-leader-saurav-das/article71834721.ece",
+   "published": "2026-12-19T16:03:16+05:30",
+   "source": "The Hindu"
+  },
+  {
+   "title": "Amid controversies, Kerala State Electricity Board turns to influencers to boost PR, fight ‘disinformation’",
+   "link": "https://www.thehindu.com/news/national/kerala/amid-controversies-kerala-state-electricity-board-turns-to-influencers-to-boost-pr-fight-disinformation/article71834236.ece",
+   "published": "2026-12-19T15:28:36+05:30",
+   "source": "The Hindu"
+  },
+  {
+   "title": "CMRL-Exalogic payoff case: Three friends of ex-Minister Mohamed Riyas seek protection from ED ‘intimidation’ in Kerala HC",
+   "link": "https://www.thehindu.com/news/national/kerala/cmrl-exalogic-payoff-case-three-friends-of-ex-minister-mohamed-riyas-seek-protection-from-ed-intimidation-in-kerala-hc/article71834431.ece",
+   "published": "2026-12-19T14:56:28+05:30",
+   "source": "The Hindu"
+  },
+  {
+   "title": "Why monsoon deficit in parts of northwestern India is driving more migratory birds to Keralam this season",
+   "link": "https://www.thehindu.com/news/national/kerala/why-monsoon-deficit-in-parts-of-northwestern-india-is-driving-more-migratory-birds-to-keralam-this-season/article71834340.ece",
+   "published": "2026-12-19T14:34:08+05:30",
+   "source": "The Hindu"
+  },
+  {
+   "title": "Keralam judge’s luxury car RC cancelled for a year after fatal Cheranalloor accident involving minor son",
+   "link": "https://www.thehindu.com/news/national/kerala/keralam-judges-luxury-car-registration-cancelled-for-a-year-after-fatal-cheranalloor-accident-involving-minor-son/article71834241.ece",
+   "published": "2026-12-19T13:19:22+05:30",
+   "source": "The Hindu"
+  },
+  {
+   "title": "Keralam CM Satheesan flags impact of fake news on media credibility",
+   "link": "https://www.thehindu.com/news/national/kerala/keralam-cm-satheesan-flags-impact-of-fake-news-on-media-credibility/article71834296.ece",
+   "published": "2026-12-19T12:41:24+05:30",
+   "source": "The Hindu"
+  },
+  {
    "title": "How RSP is riding electoral comeback and Left discontent in a bid to broaden its base in Keralam",
    "link": "https://www.thehindu.com/news/national/kerala/how-rsp-is-riding-electoral-comeback-and-left-discontent-in-a-bid-to-broaden-its-base-in-keralam/article71830382.ece",
-   "published": "2026-12-19T10:26:03+05:30",
+   "published": "2026-12-19T11:51:50+05:30",
+   "source": "The Hindu"
+  },
+  {
+   "title": "Soaring meat prices in Keralam likely to hit Christmas-New Year budget",
+   "link": "https://www.thehindu.com/news/national/kerala/soaring-meat-prices-in-keralam-likely-to-hit-christmas-new-year-budget/article71831775.ece",
+   "published": "2026-12-19T11:37:34+05:30",
+   "source": "The Hindu"
+  },
+  {
+   "title": "Puthukkad flyover in Keralam: Action committee to intensify protest over public hardship",
+   "link": "https://www.thehindu.com/news/national/kerala/puthukkad-flyover-in-keralam-action-committee-to-intensify-protest-over-public-hardship/article71834194.ece",
+   "published": "2026-12-19T11:24:01+05:30",
+   "source": "The Hindu"
+  },
+  {
+   "title": "Human-elephant conflicts have affected 9.9% of Wayanad, says study",
+   "link": "https://www.thehindu.com/news/national/kerala/human-elephant-conflicts-have-affected-99-of-wayanad-says-study/article71831789.ece",
+   "published": "2026-12-19T10:43:31+05:30",
    "source": "The Hindu"
   },
   {
@@ -27,102 +123,6 @@
    "title": "Muttikompan cannot be released into the wild for now, says report before Kerala HC",
    "link": "https://www.thehindu.com/news/national/kerala/muttikomban-cannot-be-released-into-the-wild-for-now-says-report-before-kerala-hc/article71831915.ece",
    "published": "2026-12-19T00:58:46+05:30",
-   "source": "The Hindu"
-  },
-  {
-   "title": "FCI workers’ body to stage protest against closure of godowns, digital food currency project",
-   "link": "https://www.thehindu.com/news/national/kerala/fci-workers-body-to-stage-protest-against-closure-of-godowns-digital-food-currency-project/article71831998.ece",
-   "published": "2026-12-19T00:57:45+05:30",
-   "source": "The Hindu"
-  },
-  {
-   "title": "Human-elephant conflicts have affected 9.9% of Wayanad, says study",
-   "link": "https://www.thehindu.com/news/national/kerala/human-elephant-conflicts-have-affected-99-of-wayanad-says-study/article71831789.ece",
-   "published": "2026-12-19T00:55:25+05:30",
-   "source": "The Hindu"
-  },
-  {
-   "title": "Soaring meat prices in Keralam likely to hit Christmas-New Year budget",
-   "link": "https://www.thehindu.com/news/national/kerala/soaring-meat-prices-in-keralam-likely-to-hit-christmas-new-year-budget/article71831775.ece",
-   "published": "2026-12-19T00:51:34+05:30",
-   "source": "The Hindu"
-  },
-  {
-   "title": "Kerala HC grants bail to doctor accused of sexual assault in Kochi",
-   "link": "https://www.thehindu.com/news/national/kerala/kerala-hc-grants-bail-to-doctor-accused-of-sexual-assault-in-kochi/article71832323.ece",
-   "published": "2026-12-19T00:44:57+05:30",
-   "source": "The Hindu"
-  },
-  {
-   "title": "Kolkali to strike a national chord with mega folk arts festival",
-   "link": "https://www.thehindu.com/news/national/kerala/kolkali-to-strike-a-national-chord-with-mega-folk-arts-festival/article71830182.ece",
-   "published": "2026-12-19T00:07:20+05:30",
-   "source": "The Hindu"
-  },
-  {
-   "title": "S.N. Raghuchandran Nair elected Kerala Olympic Association honorary CEO",
-   "link": "https://www.thehindu.com/news/national/kerala/sn-raghuchandran-nair-elected-kerala-olympic-association-honorary-ceo/article71832474.ece",
-   "published": "2026-12-18T23:39:37+05:30",
-   "source": "The Hindu"
-  },
-  {
-   "title": "Juvenile fishing costs Keralam ₹360 crore annually: CMFRI study",
-   "link": "https://www.thehindu.com/news/national/kerala/juvenile-fishing-costs-keralam-360-crore-annually-cmfri-study/article71831379.ece",
-   "published": "2026-12-18T22:28:14+05:30",
-   "source": "The Hindu"
-  },
-  {
-   "title": "Padmaja Venugopal’s possible return roils Congress in Keralam",
-   "link": "https://www.thehindu.com/news/national/kerala/padmaja-venugopals-possible-return-roils-congress-in-keralam/article71832437.ece",
-   "published": "2026-12-18T21:54:09+05:30",
-   "source": "The Hindu"
-  },
-  {
-   "title": "New NDPS courts will be operational within four weeks, State govt. assures Kerala HC",
-   "link": "https://www.thehindu.com/news/national/kerala/new-ndps-courts-will-be-operational-within-four-weeks-state-govt-assures-kerala-hc/article71832210.ece",
-   "published": "2026-12-18T21:41:18+05:30",
-   "source": "The Hindu"
-  },
-  {
-   "title": "Additional measures implemented to manage crowd at Sabarimala, TDB informs Kerala HC",
-   "link": "https://www.thehindu.com/news/national/kerala/additional-measures-implemented-to-manage-crowd-at-sabarimala-tdb-informs-kerala-hc/article71832085.ece",
-   "published": "2026-12-18T21:29:49+05:30",
-   "source": "The Hindu"
-  },
-  {
-   "title": "Brazilian film Gugu’s World adjudged best film of 31st IFFK",
-   "link": "https://www.thehindu.com/news/national/kerala/brazilian-film-gugus-world-adjudged-best-film-of-31st-iffk/article71831693.ece",
-   "published": "2026-12-18T21:21:00+05:30",
-   "source": "The Hindu"
-  },
-  {
-   "title": "Abey George appointed as director of social audit society",
-   "link": "https://www.thehindu.com/news/national/kerala/abey-george-appointed-as-director-of-social-audit-society/article71831566.ece",
-   "published": "2026-12-18T21:08:24+05:30",
-   "source": "The Hindu"
-  },
-  {
-   "title": "‘VD rolls out red carpet to ED’, alleges Keralam CPI(M) leader M.V. Jayarajan",
-   "link": "https://www.thehindu.com/news/national/kerala/vd-rolls-out-red-carpet-to-ed-alleges-keralam-cpim-leader-mv-jayarajan/article71832145.ece",
-   "published": "2026-12-18T21:06:51+05:30",
-   "source": "The Hindu"
-  },
-  {
-   "title": "20 years’ RI for man who sexually assaulted minor after threatening to release her visuals",
-   "link": "https://www.thehindu.com/news/national/kerala/20-years-ri-for-man-who-sexually-assaulted-minor-after-threatening-to-release-her-visuals/article71831904.ece",
-   "published": "2026-12-18T20:51:04+05:30",
-   "source": "The Hindu"
-  },
-  {
-   "title": "KSHEC to organise subject-wise online consultations with teachers",
-   "link": "https://www.thehindu.com/news/national/kerala/kshec-to-organise-subject-wise-online-consultations-with-teachers/article71831992.ece",
-   "published": "2026-12-18T20:49:03+05:30",
-   "source": "The Hindu"
-  },
-  {
-   "title": "Idukki unit of Congress calls for transfer of Collector over ‘controversial’ orders",
-   "link": "https://www.thehindu.com/news/national/kerala/idukki-unit-of-congress-calls-for-transfer-of-collector-over-controversial-orders/article71831370.ece",
-   "published": "2026-12-18T20:45:46+05:30",
    "source": "The Hindu"
   }
  ]

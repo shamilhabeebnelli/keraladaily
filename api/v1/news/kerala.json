@@ -1,10 +1,58 @@
 {
  "endpoint": "news/kerala",
  "description": "Latest 20 Kerala headlines from The Hindu RSS, with links back to the source",
- "generated_at": "2026-12-20 10:52:38 IST",
+ "generated_at": "2026-12-20 18:10:57 IST",
  "source": "The Hindu Kerala RSS (thehindu.com), headlines and links only",
  "count": 20,
  "data": [
+  {
+   "title": "Food safety raids in Keralam’s Thrissur; penalty recommended against 12 establishments",
+   "link": "https://www.thehindu.com/news/national/kerala/food-safety-raids-in-keralams-thrissur-penalty-recommended-against-12-establishments/article71837887.ece",
+   "published": "2026-12-20T17:42:50+05:30",
+   "source": "The Hindu"
+  },
+  {
+   "title": "FIR against Sonia Gandhi on electoral roll issue ‘ridiculous’: Priyanka Gandhi Vadra",
+   "link": "https://www.thehindu.com/news/national/fir-against-sonia-gandhi-on-electoral-roll-issue-ridiculous-priyanka-gandhi-vadra/article71837952.ece",
+   "published": "2026-12-20T17:43:36+05:30",
+   "source": "The Hindu"
+  },
+  {
+   "title": "Pinarayi accuses RSS chief of seeking to redefine India as a ‘Hindu nation’",
+   "link": "https://www.thehindu.com/news/national/kerala/pinarayi-accuses-rss-chief-of-seeking-to-redefine-india-as-a-hindu-nation/article71837709.ece",
+   "published": "2026-12-20T15:36:44+05:30",
+   "source": "The Hindu"
+  },
+  {
+   "title": "Environmental organisations demand social monitoring for Kerala river sand mining plan",
+   "link": "https://www.thehindu.com/news/national/kerala/environmental-organisations-demand-social-monitoring-for-kerala-river-sand-mining-plan/article71837695.ece",
+   "published": "2026-12-20T15:31:13+05:30",
+   "source": "The Hindu"
+  },
+  {
+   "title": "Government faces flak as thousands of Sabarimala pilgrims stranded in traffic gridlock",
+   "link": "https://www.thehindu.com/news/national/kerala/tdb-scrambles-to-clear-massive-traffic-jams-and-queues-at-sabarimala/article71837522.ece",
+   "published": "2026-12-20T15:27:25+05:30",
+   "source": "The Hindu"
+  },
+  {
+   "title": "ED approaches Kerala Hight Court to seek CBI probe over attack on personnel",
+   "link": "https://www.thehindu.com/news/national/kerala/ed-approaches-kerala-hight-court-to-seek-cbi-probe-over-attack-on-personnel/article71837684.ece",
+   "published": "2026-12-20T14:27:26+05:30",
+   "source": "The Hindu"
+  },
+  {
+   "title": "Calicut varsity to liberalise conditions for issuing equivalency certificates",
+   "link": "https://www.thehindu.com/news/national/kerala/calicut-varsity-to-liberalise-conditions-for-issuing-equivalency-certificates/article71837587.ece",
+   "published": "2026-12-20T13:04:48+05:30",
+   "source": "The Hindu"
+  },
+  {
+   "title": "Body parts found in Perumbavoor of missing Odisha worker, couple from State arrested, say police",
+   "link": "https://www.thehindu.com/news/national/kerala/body-parts-found-in-perumbavoor-of-missing-odisha-worker-couple-from-state-arrested-say-police/article71837491.ece",
+   "published": "2026-12-20T11:24:39+05:30",
+   "source": "The Hindu"
+  },
   {
    "title": "Relaying of pipelines in two Karuvelipady zones likely to begin in January",
    "link": "https://www.thehindu.com/news/national/kerala/relaying-of-pipelines-in-two-karuvelipady-zones-likely-to-begin-in-january/article71835203.ece",
@@ -75,54 +123,6 @@
    "title": "‘Keralam government will take over land in Kinalur marked for AIIMS’",
    "link": "https://www.thehindu.com/news/national/kerala/keralam-government-will-take-over-land-in-kinalur-marked-for-aiims/article71835711.ece",
    "published": "2026-12-19T21:06:10+05:30",
-   "source": "The Hindu"
-  },
-  {
-   "title": "Winter bird survey records 180 species in Peppara Wildlife Sanctuary",
-   "link": "https://www.thehindu.com/news/national/kerala/winter-bird-survey-records-180-species-in-peppara-wildlife-sanctuary/article71835466.ece",
-   "published": "2026-12-19T21:05:07+05:30",
-   "source": "The Hindu"
-  },
-  {
-   "title": "Jewellery owner, family identify robbery suspect at Malampuzha jail",
-   "link": "https://www.thehindu.com/news/national/kerala/jewellery-owner-family-identify-robbery-suspect-at-malampuzha-jail/article71835776.ece",
-   "published": "2026-12-19T20:57:57+05:30",
-   "source": "The Hindu"
-  },
-  {
-   "title": "Safety audit to be conducted at Keralam’s Guruvayur soon; Collector convenes multi-agency meeting",
-   "link": "https://www.thehindu.com/news/national/kerala/safety-audit-to-be-conducted-at-keralams-guruvayur-soon-collector-convenes-multi-agency-meeting/article71835607.ece",
-   "published": "2026-12-19T20:52:19+05:30",
-   "source": "The Hindu"
-  },
-  {
-   "title": "Attappady tribal hospital gets two new ambulances",
-   "link": "https://www.thehindu.com/news/national/kerala/attappady-tribal-hospital-gets-two-new-ambulances/article71835663.ece",
-   "published": "2026-12-19T20:50:05+05:30",
-   "source": "The Hindu"
-  },
-  {
-   "title": "Social security, welfare fund board pension distribution from December 21",
-   "link": "https://www.thehindu.com/news/national/kerala/social-security-welfare-fund-board-pension-distribution-from-december-21/article71835709.ece",
-   "published": "2026-12-19T20:48:01+05:30",
-   "source": "The Hindu"
-  },
-  {
-   "title": "From tribal recipes to traditional healing, Keralam’s heritage festival offers a glimpse of indigenous life",
-   "link": "https://www.thehindu.com/news/national/kerala/from-tribal-recipes-to-traditional-healing-keralams-heritage-festival-offers-a-glimpse-of-indigenous-life/article71835546.ece",
-   "published": "2026-12-19T20:41:23+05:30",
-   "source": "The Hindu"
-  },
-  {
-   "title": "Punalur bypass Phase I alignment cleared, to feature pilgrim footpath",
-   "link": "https://www.thehindu.com/news/national/kerala/punalur-bypass-phase-i-alignment-cleared-to-feature-pilgrim-footpath/article71834972.ece",
-   "published": "2026-12-19T20:41:01+05:30",
-   "source": "The Hindu"
-  },
-  {
-   "title": "CMRL-Exalogic pay-off case: three friends of ex-Minister Mohamed Riyas seek protection from ED ‘intimidation’ in Kerala HC",
-   "link": "https://www.thehindu.com/news/national/kerala/cmrl-exalogic-payoff-case-three-friends-of-ex-minister-mohamed-riyas-seek-protection-from-ed-intimidation-in-kerala-hc/article71834431.ece",
-   "published": "2026-12-19T20:39:39+05:30",
    "source": "The Hindu"
   }
  ]

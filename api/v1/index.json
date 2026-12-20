@@ -1,7 +1,7 @@
 {
  "name": "keraladaily",
  "base_url": "https://keralafortune.denelli.in/api/v1/",
- "generated_at": "2026-12-20 18:10:57 IST",
+ "generated_at": "2026-12-21 03:18:20 IST",
  "endpoints": {
   "weather/kerala": {
    "url": "https://keralafortune.denelli.in/api/v1/weather/kerala.json",
@@ -30,7 +30,7 @@
   "metals/india": {
    "url": "https://keralafortune.denelli.in/api/v1/metals/india.json",
    "description": "Kerala gold and silver board rates in INR from AKGSMA, per gram, per pavan and per 10g",
-   "status": "ok",
+   "status": "stale",
    "count": 5
   }
  }

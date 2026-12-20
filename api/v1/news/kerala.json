@@ -1,14 +1,32 @@
 {
  "endpoint": "news/kerala",
  "description": "Latest 20 Kerala headlines from The Hindu RSS, with links back to the source",
- "generated_at": "2026-12-20 03:01:12 IST",
+ "generated_at": "2026-12-20 10:52:38 IST",
  "source": "The Hindu Kerala RSS (thehindu.com), headlines and links only",
  "count": 20,
  "data": [
   {
-   "title": "Attempted harassment of boy: Congress leader held in Keralam’s Thiruvananthapuram",
+   "title": "Relaying of pipelines in two Karuvelipady zones likely to begin in January",
+   "link": "https://www.thehindu.com/news/national/kerala/relaying-of-pipelines-in-two-karuvelipady-zones-likely-to-begin-in-january/article71835203.ece",
+   "published": "2026-12-20T00:58:24+05:30",
+   "source": "The Hindu"
+  },
+  {
+   "title": "Man moves Kerala High Court to trace intellectually challenged son who went missing during Sabarimala pilgrimage",
+   "link": "https://www.thehindu.com/news/national/kerala/man-moves-kerala-high-court-to-trace-intellectually-challenged-son-who-went-missing-during-sabarimala-pilgrimage/article71835996.ece",
+   "published": "2026-12-20T00:57:21+05:30",
+   "source": "The Hindu"
+  },
+  {
+   "title": "HC asks State govt. to rename mental health centres in Keralam as ‘regional institutes of mind and behavioural sciences’",
+   "link": "https://www.thehindu.com/news/national/kerala/hc-asks-state-govt-to-rename-mental-health-centres-in-keralam-as-regional-institutes-of-mind-and-behavioural-sciences/article71835838.ece",
+   "published": "2026-12-20T00:41:08+05:30",
+   "source": "The Hindu"
+  },
+  {
+   "title": "Harassment attempt on boy: Congress leader held in Keralam’s Thiruvananthapuram",
    "link": "https://www.thehindu.com/news/national/kerala/attempted-harassment-of-boy-congress-leader-held-in-keralams-thiruvananthapuram/article71835736.ece",
-   "published": "2026-12-19T22:28:40+05:30",
+   "published": "2026-12-20T00:06:29+05:30",
    "source": "The Hindu"
   },
   {
@@ -105,24 +123,6 @@
    "title": "CMRL-Exalogic pay-off case: three friends of ex-Minister Mohamed Riyas seek protection from ED ‘intimidation’ in Kerala HC",
    "link": "https://www.thehindu.com/news/national/kerala/cmrl-exalogic-payoff-case-three-friends-of-ex-minister-mohamed-riyas-seek-protection-from-ed-intimidation-in-kerala-hc/article71834431.ece",
    "published": "2026-12-19T20:39:39+05:30",
-   "source": "The Hindu"
-  },
-  {
-   "title": "Expedite Thamarassery Ghat road-widening works: Priyanka Gandhi",
-   "link": "https://www.thehindu.com/news/national/kerala/expedite-thamarassery-ghat-road-widening-works-priyanka-gandhi/article71835541.ece",
-   "published": "2026-12-19T20:26:23+05:30",
-   "source": "The Hindu"
-  },
-  {
-   "title": "Police recommend fine, licence suspension over filming of video from escort vehicle of Keralam CM",
-   "link": "https://www.thehindu.com/news/national/kerala/police-recommend-fine-licence-suspension-over-filming-of-video-from-escort-vehicle-of-keralam-cm/article71835356.ece",
-   "published": "2026-12-19T20:12:27+05:30",
-   "source": "The Hindu"
-  },
-  {
-   "title": "Temperature in Keralam’s Munnar dips to -2°C",
-   "link": "https://www.thehindu.com/news/national/kerala/temperature-in-munnar-dips-to-2c/article71835195.ece",
-   "published": "2026-12-19T19:56:52+05:30",
    "source": "The Hindu"
   }
  ]

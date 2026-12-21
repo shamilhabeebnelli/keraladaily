@@ -1,10 +1,22 @@
 {
  "endpoint": "news/kerala",
  "description": "Latest 20 Kerala headlines from The Hindu RSS, with links back to the source",
- "generated_at": "2026-12-21 03:18:20 IST",
+ "generated_at": "2026-12-21 11:26:25 IST",
  "source": "The Hindu Kerala RSS (thehindu.com), headlines and links only",
  "count": 20,
  "data": [
+  {
+   "title": "Lakshadweep cargo row: Administration denies restrictions on uru movement",
+   "link": "https://www.thehindu.com/news/national/kerala/lakshadweep-cargo-row-administration-denies-restrictions-on-uru-movement/article71838929.ece",
+   "published": "2026-12-21T11:05:45+05:30",
+   "source": "The Hindu"
+  },
+  {
+   "title": "Kochi Water Metro steps up services for Christmas–New Year rush",
+   "link": "https://www.thehindu.com/news/national/kerala/kochi-water-metro-steps-up-services-for-christmasnew-year-rush/article71839121.ece",
+   "published": "2026-12-21T01:25:40+05:30",
+   "source": "The Hindu"
+  },
   {
    "title": "AMPRS develops plant-based mosquito-repellent cream",
    "link": "https://www.thehindu.com/news/national/kerala/amprs-develops-plant-based-mosquito-repellent-cream/article71838684.ece",
@@ -14,6 +26,12 @@
   {
    "title": "Cochin Carnival celebrations kick off",
    "link": "https://www.thehindu.com/news/national/kerala/cochin-carnival-celebrations-kick-off/article71838883.ece",
+   "published": "2026-12-21T01:05:37+05:30",
+   "source": "The Hindu"
+  },
+  {
+   "title": "Tourism stakeholders flag delay in renovating Chinese fishing nets on Fort Kochi beachfront",
+   "link": "https://www.thehindu.com/news/national/kerala/tourism-stakeholders-flag-delay-in-renovating-chinese-fishing-nets-on-fort-kochi-beachfront/article71838638.ece",
    "published": "2026-12-21T01:05:37+05:30",
    "source": "The Hindu"
   },
@@ -96,33 +114,15 @@
    "source": "The Hindu"
   },
   {
+   "title": "A legacy of showing the way: descendant of  the man who helped realise Idukki dam is a buggy driver at the site",
+   "link": "https://www.thehindu.com/news/national/kerala/a-legacy-of-showing-the-way-descendant-of-the-man-who-helped-realise-idukki-dam-is-a-buggy-driver-at-the-site/article71838368.ece",
+   "published": "2026-12-20T19:59:51+05:30",
+   "source": "The Hindu"
+  },
+  {
    "title": "Calicut varsity to liberalise conditions for issuing equivalency certificates",
    "link": "https://www.thehindu.com/news/national/kerala/calicut-varsity-to-liberalise-conditions-for-issuing-equivalency-certificates/article71837587.ece",
    "published": "2026-12-20T19:55:16+05:30",
-   "source": "The Hindu"
-  },
-  {
-   "title": "Man arrested in Chennai for alleged Sabarimala virtual queue booking fraud",
-   "link": "https://www.thehindu.com/news/national/kerala/man-arrested-in-chennai-for-alleged-sabarimala-virtual-queue-booking-fraud/article71838194.ece",
-   "published": "2026-12-20T19:54:37+05:30",
-   "source": "The Hindu"
-  },
-  {
-   "title": "Dynamic pricing pushes up travel fares to Keralam for Christmas-New Year season",
-   "link": "https://www.thehindu.com/news/national/kerala/dynamic-pricing-pushes-up-travel-fares-to-keralam-for-christmas-new-year-season/article71835568.ece",
-   "published": "2026-12-20T19:43:55+05:30",
-   "source": "The Hindu"
-  },
-  {
-   "title": "In a first, IIST plans sessions on space economy for Indian Economic Service officer trainees",
-   "link": "https://www.thehindu.com/news/national/kerala/in-a-first-iist-plans-sessions-on-space-economy-for-indian-economic-service-officer-trainees/article71838055.ece",
-   "published": "2026-12-20T19:37:37+05:30",
-   "source": "The Hindu"
-  },
-  {
-   "title": "Hridayaragam to take preventive healthcare to people’s doorsteps",
-   "link": "https://www.thehindu.com/news/national/kerala/hridayaragam-to-take-preventive-healthcare-to-peoples-doorsteps/article71838276.ece",
-   "published": "2026-12-20T19:35:14+05:30",
    "source": "The Hindu"
   }
  ]

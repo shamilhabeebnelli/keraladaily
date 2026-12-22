@@ -1,12 +1,12 @@
 {
  "name": "keraladaily",
  "base_url": "https://keralafortune.denelli.in/api/v1/",
- "generated_at": "2026-12-22 06:21:26 IST",
+ "generated_at": "2026-12-22 19:55:06 IST",
  "endpoints": {
   "weather/kerala": {
    "url": "https://keralafortune.denelli.in/api/v1/weather/kerala.json",
    "description": "Current weather and 3-day forecast for all 14 Kerala districts",
-   "status": "ok",
+   "status": "stale",
    "count": 14
   },
   "prayer-times/kerala": {

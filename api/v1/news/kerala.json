@@ -1,128 +1,128 @@
 {
  "endpoint": "news/kerala",
  "description": "Latest 20 Kerala headlines from The Hindu RSS, with links back to the source",
- "generated_at": "2026-12-22 19:55:06 IST",
+ "generated_at": "2026-12-23 04:52:16 IST",
  "source": "The Hindu Kerala RSS (thehindu.com), headlines and links only",
  "count": 20,
  "data": [
   {
-   "title": "Survivor discharged as police intensify probe into Chirayinkeezhu rape case",
-   "link": "https://www.thehindu.com/news/national/kerala/survivor-discharged-as-police-intensify-probe-into-chirayinkeezhu-rape-case/article71845543.ece",
-   "published": "2026-12-22T19:45:43+05:30",
+   "title": "Kerala High Court asks government to report whether car involved in Mangalapuram rape case used unauthorised sun control film",
+   "link": "https://www.thehindu.com/news/national/kerala/kerala-high-court-asks-government-to-report-whether-car-involved-in-mangalapuram-rape-case-used-unauthorised-sun-control-film/article71845832.ece",
+   "published": "2026-12-23T01:19:21+05:30",
    "source": "The Hindu"
   },
   {
-   "title": "Consumer panel pulls up Apple, dealer and service centre for deficiency in service",
-   "link": "https://www.thehindu.com/news/national/kerala/consumer-panel-pulls-up-apple-dealer-and-service-centre-for-deficiency-in-service/article71845095.ece",
-   "published": "2026-12-22T19:44:44+05:30",
+   "title": "Custodian cannot take over ‘enemy’ land bought by another person in good faith",
+   "link": "https://www.thehindu.com/news/national/kerala/custodian-cannot-take-over-enemy-land-bought-by-another-person-in-good-faith/article71846174.ece",
+   "published": "2026-12-23T00:39:16+05:30",
    "source": "The Hindu"
   },
   {
-   "title": "Keralam Minister announces measures to ease pilgrim rush in Sabarimala",
-   "link": "https://www.thehindu.com/news/national/kerala/keralam-minister-announces-measures-to-ease-pilgrim-rush-in-sabarimala/article71845217.ece",
-   "published": "2026-12-22T19:43:26+05:30",
+   "title": "BPCL flags off first consignment of organic manure from Brahmapuram plant to FACT",
+   "link": "https://www.thehindu.com/news/national/kerala/bpcl-flags-off-first-consignment-of-organic-manure-from-brahmapuram-plant-to-fact/article71846383.ece",
+   "published": "2026-12-22T23:39:03+05:30",
    "source": "The Hindu"
   },
   {
-   "title": "CITU demands urgent intervention to revive Vechoor Modern Rice Mill",
-   "link": "https://www.thehindu.com/news/national/kerala/citu-demands-urgent-intervention-to-revive-vechoor-modern-rice-mill/article71845013.ece",
-   "published": "2026-12-22T19:41:03+05:30",
+   "title": "Death of Odisha native: accused remanded in 10 days’ police custody",
+   "link": "https://www.thehindu.com/news/national/kerala/death-of-odisha-native-accused-remanded-in-10-days-police-custody/article71846421.ece",
+   "published": "2026-12-22T23:34:45+05:30",
    "source": "The Hindu"
   },
   {
-   "title": "Family sustainability mapping to be tested at community level before Statewide expansion",
-   "link": "https://www.thehindu.com/news/national/kerala/family-sustainability-mapping-to-be-tested-at-community-level-before-statewide-expansion/article71845186.ece",
-   "published": "2026-12-22T19:37:12+05:30",
+   "title": "Swaralaya festival opens on a musical note with Mohan Sithara’s songs",
+   "link": "https://www.thehindu.com/news/national/kerala/swaralaya-festival-opens-on-a-musical-note-with-mohan-sitharas-songs/article71845231.ece",
+   "published": "2026-12-22T23:33:09+05:30",
    "source": "The Hindu"
   },
   {
-   "title": "Avian influenza confirmed in Chadayamangalam, ban on meat, eggs across 13 local bodies as culling begins",
-   "link": "https://www.thehindu.com/news/national/kerala/avian-influenza-confirmed-in-chadayamangalam-ban-on-meat-eggs-across-13-local-bodies-as-culling-begins/article71845091.ece",
-   "published": "2026-12-22T19:36:38+05:30",
+   "title": "93 new excise officers join the force after training in Thrissur",
+   "link": "https://www.thehindu.com/news/national/kerala/93-new-excise-officers-join-the-force-after-training-in-thrissur/article71845104.ece",
+   "published": "2026-12-22T23:15:21+05:30",
    "source": "The Hindu"
   },
   {
-   "title": "RTO proposes closing 8 border check posts in Palakkad",
-   "link": "https://www.thehindu.com/news/national/kerala/rto-proposes-closing-8-border-check-posts-in-palakkad/article71845244.ece",
-   "published": "2026-12-22T19:29:59+05:30",
+   "title": "Under-16 national pickleball winners feted",
+   "link": "https://www.thehindu.com/news/national/kerala/under-16-national-pickleball-winners-feted/article71845717.ece",
+   "published": "2026-12-22T23:10:58+05:30",
    "source": "The Hindu"
   },
   {
-   "title": "Muraleedharan blames ‘remnants of 10 years of LDF government’ for Sabarimala situation",
-   "link": "https://www.thehindu.com/news/national/kerala/muraleedharan-blames-remnants-of-10-years-of-ldf-government-for-sabarimala-situation/article71845241.ece",
-   "published": "2026-12-22T19:18:13+05:30",
+   "title": "Keralam headmasters’ union seeks daily-wage posts to replace Census duty absences",
+   "link": "https://www.thehindu.com/news/national/kerala/keralam-headmasters-union-seeks-daily-wage-posts-to-replace-census-duty-absences/article71845765.ece",
+   "published": "2026-12-22T23:07:41+05:30",
    "source": "The Hindu"
   },
   {
-   "title": "State to screen all adults for lifestyle diseases through door-to-door survey",
-   "link": "https://www.thehindu.com/news/national/kerala/state-to-screen-all-adults-for-lifestyle-diseases-through-door-to-door-survey/article71845303.ece",
-   "published": "2026-12-22T19:07:42+05:30",
+   "title": "Gen Z’s sense of justice should not become devoid of roots, says Binoy Viswam",
+   "link": "https://www.thehindu.com/news/national/kerala/gen-zs-sense-of-justice-should-not-become-devoid-of-roots-says-binoy-viswam/article71845503.ece",
+   "published": "2026-12-22T22:41:33+05:30",
    "source": "The Hindu"
   },
   {
-   "title": "Man arrested for attempting to kill wife and son in acid attack",
-   "link": "https://www.thehindu.com/news/national/kerala/man-arrested-for-attempting-to-kill-wife-and-son-in-acid-attack/article71845152.ece",
-   "published": "2026-12-22T19:04:53+05:30",
+   "title": "Cancer care centre at Thengilakkadavu in Kozhikode in a state of neglect",
+   "link": "https://www.thehindu.com/news/national/kerala/cancer-care-centre-at-thengilakkadavu-in-kozhikode-in-a-state-of-neglect/article71845647.ece",
+   "published": "2026-12-22T21:28:33+05:30",
    "source": "The Hindu"
   },
   {
-   "title": "Kerala HC directs Principal Secretary, Finance department to submit affidavit on creating 229 posts in Consumer Dispute Redressal Commissions",
-   "link": "https://www.thehindu.com/news/national/kerala/kerala-hc-directs-principal-secretary-finance-department-to-submit-affidavit-on-creating-229-posts-in-consumer-dispute-redressal-commissions/article71842439.ece",
-   "published": "2026-12-22T18:38:02+05:30",
+   "title": "Muraleedharan announces expansion plans for Nilambur District Hospital",
+   "link": "https://www.thehindu.com/news/national/kerala/muraleedharan-announces-expansion-plans-for-nilambur-district-hospital/article71845386.ece",
+   "published": "2026-12-22T21:24:02+05:30",
    "source": "The Hindu"
   },
   {
-   "title": "Kochi metro timings extended for New Year",
-   "link": "https://www.thehindu.com/news/national/kerala/kochi-metro-timings-extended-for-new-year/article71844761.ece",
-   "published": "2026-12-22T17:27:56+05:30",
+   "title": "Forest dept. opposes Kumily panchayat move to give facilities for Sabarimala pilgrims",
+   "link": "https://www.thehindu.com/news/national/kerala/forest-dept-opposes-kumily-panchayat-move-to-give-facilities-for-sabarimala-pilgrims/article71845294.ece",
+   "published": "2026-12-22T21:13:16+05:30",
    "source": "The Hindu"
   },
   {
-   "title": "KWA gears up for summer preparedness in Kochi",
-   "link": "https://www.thehindu.com/news/national/kerala/kwa-gears-up-for-summer-preparedness-in-kochi/article71844376.ece",
-   "published": "2026-12-22T17:11:11+05:30",
+   "title": "KWA repairs leak in 60-year-old pipeline near Cochin Shipyard",
+   "link": "https://www.thehindu.com/news/national/kerala/kwa-repairs-leak-in-60-year-old-pipeline-near-cochin-shipyard/article71844746.ece",
+   "published": "2026-12-22T21:06:01+05:30",
    "source": "The Hindu"
   },
   {
-   "title": "BJP announces Sabarimala protest march in Pandalam amid heavy pilgrim rush",
-   "link": "https://www.thehindu.com/news/national/kerala/bjp-announces-sabarimala-protest-march-in-pandalam-amid-heavy-pilgrim-rush/article71844631.ece",
-   "published": "2026-12-22T16:13:35+05:30",
+   "title": "Robbery accused taken to jewellery shop for evidence collection",
+   "link": "https://www.thehindu.com/news/national/kerala/robbery-accused-taken-to-jewellery-shop-for-evidence-collection/article71845855.ece",
+   "published": "2026-12-22T20:54:25+05:30",
    "source": "The Hindu"
   },
   {
-   "title": "Former KSHEC member secretary takes exception to Principal Secretary B. Ashok’s assessment of Keralam’s higher education",
-   "link": "https://www.thehindu.com/news/national/kerala/former-kshec-member-secretary-takes-exception-to-principal-secretary-b-ashoks-assessment-of-keralams-higher-education/article71844487.ece",
-   "published": "2026-12-22T15:47:36+05:30",
+   "title": "M.K. Raghavan flags ₹450-crore Kozhikode railway station redevelopment delay in Lok Sabha",
+   "link": "https://www.thehindu.com/news/national/kerala/mk-raghavan-flags-450-crore-kozhikode-railway-station-redevelopment-delay-in-lok-sabha/article71845308.ece",
+   "published": "2026-12-22T20:32:42+05:30",
    "source": "The Hindu"
   },
   {
-   "title": "Keralam Cabinet clears new liquor policy; retains dry days, opens Attappady to toddy tapping",
-   "link": "https://www.thehindu.com/news/national/kerala/keralam-cabinet-clears-new-liquor-policy-retains-dry-days-opens-attappady-to-toddy-tapping/article71844412.ece",
-   "published": "2026-12-22T15:28:32+05:30",
+   "title": "UDF’s liquor policy caters to liquor lobby, including other State distilleries, by disallowing liquor manufacturing units in Keralam: CPI(M)",
+   "link": "https://www.thehindu.com/news/national/kerala/udfs-liquor-policy-caters-to-liquor-lobby-including-other-state-distilleries-by-disallowing-liquor-manufacturing-units-in-keralam-cpim/article71845658.ece",
+   "published": "2026-12-22T20:25:35+05:30",
    "source": "The Hindu"
   },
   {
-   "title": "CPI(M)’s M.A. Baby takes veiled dig at A. Vijayaraghavan, says party ‘must win people’s trust’ in Keralam",
-   "link": "https://www.thehindu.com/news/national/kerala/cpims-ma-baby-takes-veiled-dig-at-a-vijayaraghavan-says-party-must-win-peoples-trust-in-keralam/article71844335.ece",
-   "published": "2026-12-22T14:35:12+05:30",
+   "title": "Special unreserved MEMU between Ernakulam Junction and Thiruvananthapuram North on December 30, 31",
+   "link": "https://www.thehindu.com/news/national/kerala/special-unreserved-memu-between-ernakulam-junction-and-thiruvananthapuram-north-on-december-30-31/article71845776.ece",
+   "published": "2026-12-22T20:14:33+05:30",
    "source": "The Hindu"
   },
   {
-   "title": "Sanskrit varsity Syndicate calls for judicial probe into alleged exam irregularities, admission of ineligible candidates",
-   "link": "https://www.thehindu.com/news/national/kerala/sanskrit-varsity-syndicate-calls-for-judicial-probe-into-alleged-exam-irregularities-admission-of-ineligible-candidates/article71844167.ece",
-   "published": "2026-12-22T13:29:35+05:30",
+   "title": "Centre must not starve the people of Lakshadweep: Chennithala",
+   "link": "https://www.thehindu.com/news/national/kerala/centre-must-not-starvethe-people-oflakshadweep-chennithala/article71845695.ece",
+   "published": "2026-12-22T20:12:10+05:30",
    "source": "The Hindu"
   },
   {
-   "title": "As Kerala Administrative Service turns five, a call to tap its full potential",
-   "link": "https://www.thehindu.com/news/national/kerala/as-kerala-administrative-service-turns-five-a-call-to-tap-its-full-potential/article71841540.ece",
-   "published": "2026-12-22T13:05:19+05:30",
+   "title": "Cardamom auctions resume after 3-day boycott",
+   "link": "https://www.thehindu.com/news/national/kerala/cardamom-auctions-resume-after-3-day-boycott/article71845302.ece",
+   "published": "2026-12-22T20:01:09+05:30",
    "source": "The Hindu"
   },
   {
-   "title": "Pipeline leak reported near Cochin Shipyard amid water shortage in Kochi",
-   "link": "https://www.thehindu.com/news/national/kerala/pipeline-leak-reported-near-cochin-shipyard-amid-water-shortage-in-kochi/article71844048.ece",
-   "published": "2026-12-22T12:26:44+05:30",
+   "title": "CMRL-Exalogic pay-off case: Kerala HC adjourns bail applications of three top CMRL officials",
+   "link": "https://www.thehindu.com/news/national/kerala/cmrl-exalogic-pay-off-case-kerala-hc-adjourns-bail-applications-of-three-top-cmrl-officials/article71845388.ece",
+   "published": "2026-12-22T20:01:01+05:30",
    "source": "The Hindu"
   }
  ]

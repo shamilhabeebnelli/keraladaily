@@ -1,96 +1,96 @@
 {
  "endpoint": "currency/inr",
  "description": "Indian Rupee exchange rates for 22 major currencies",
- "generated_at": "2026-12-23 04:52:16 IST",
+ "generated_at": "2026-12-23 11:49:02 IST",
  "source": "open.er-api.com (free tier, daily)",
  "count": 22,
  "data": {
   "base": "INR",
-  "source_date": "Tue, 22 Dec 2026 00:02:31 +0000",
+  "source_date": "Wed, 23 Dec 2026 00:02:31 +0000",
   "rates": {
    "USD": {
-    "one_inr_buys": 0.010811,
-    "one_unit_in_inr": 92.4984
+    "one_inr_buys": 0.010774,
+    "one_unit_in_inr": 92.816
    },
    "EUR": {
-    "one_inr_buys": 0.010117,
-    "one_unit_in_inr": 98.8435
+    "one_inr_buys": 0.01008,
+    "one_unit_in_inr": 99.2063
    },
    "GBP": {
-    "one_inr_buys": 0.008471,
-    "one_unit_in_inr": 118.0498
+    "one_inr_buys": 0.008433,
+    "one_unit_in_inr": 118.5818
    },
    "AED": {
-    "one_inr_buys": 0.039707,
-    "one_unit_in_inr": 25.1845
+    "one_inr_buys": 0.039564,
+    "one_unit_in_inr": 25.2755
    },
    "SAR": {
-    "one_inr_buys": 0.040545,
-    "one_unit_in_inr": 24.664
+    "one_inr_buys": 0.040399,
+    "one_unit_in_inr": 24.7531
    },
    "QAR": {
-    "one_inr_buys": 0.039355,
-    "one_unit_in_inr": 25.4097
+    "one_inr_buys": 0.039214,
+    "one_unit_in_inr": 25.5011
    },
    "KWD": {
-    "one_inr_buys": 0.003365,
-    "one_unit_in_inr": 297.1768
+    "one_inr_buys": 0.003362,
+    "one_unit_in_inr": 297.442
    },
    "BHD": {
-    "one_inr_buys": 0.004065,
-    "one_unit_in_inr": 246.0025
+    "one_inr_buys": 0.004051,
+    "one_unit_in_inr": 246.8526
    },
    "OMR": {
-    "one_inr_buys": 0.004157,
-    "one_unit_in_inr": 240.5581
+    "one_inr_buys": 0.004142,
+    "one_unit_in_inr": 241.4293
    },
    "JPY": {
-    "one_inr_buys": 1.750218,
-    "one_unit_in_inr": 0.5714
+    "one_inr_buys": 1.743065,
+    "one_unit_in_inr": 0.5737
    },
    "CNY": {
-    "one_inr_buys": 0.072643,
-    "one_unit_in_inr": 13.766
+    "one_inr_buys": 0.072613,
+    "one_unit_in_inr": 13.7716
    },
    "AUD": {
-    "one_inr_buys": 0.016667,
-    "one_unit_in_inr": 59.9988
+    "one_inr_buys": 0.016574,
+    "one_unit_in_inr": 60.3355
    },
    "CAD": {
-    "one_inr_buys": 0.015598,
-    "one_unit_in_inr": 64.1108
+    "one_inr_buys": 0.015478,
+    "one_unit_in_inr": 64.6078
    },
    "SGD": {
-    "one_inr_buys": 0.014088,
-    "one_unit_in_inr": 70.9824
+    "one_inr_buys": 0.014028,
+    "one_unit_in_inr": 71.286
    },
    "MYR": {
-    "one_inr_buys": 0.045328,
-    "one_unit_in_inr": 22.0614
+    "one_inr_buys": 0.04503,
+    "one_unit_in_inr": 22.2074
    },
    "THB": {
-    "one_inr_buys": 0.369956,
-    "one_unit_in_inr": 2.703
+    "one_inr_buys": 0.367536,
+    "one_unit_in_inr": 2.7208
    },
    "CHF": {
-    "one_inr_buys": 0.009382,
-    "one_unit_in_inr": 106.5871
+    "one_inr_buys": 0.009327,
+    "one_unit_in_inr": 107.2156
    },
    "ZAR": {
-    "one_inr_buys": 0.191871,
-    "one_unit_in_inr": 5.2118
+    "one_inr_buys": 0.192229,
+    "one_unit_in_inr": 5.2021
    },
    "PKR": {
-    "one_inr_buys": 2.993866,
-    "one_unit_in_inr": 0.334
+    "one_inr_buys": 2.983277,
+    "one_unit_in_inr": 0.3352
    },
    "BDT": {
-    "one_inr_buys": 1.353965,
-    "one_unit_in_inr": 0.7386
+    "one_inr_buys": 1.34951,
+    "one_unit_in_inr": 0.741
    },
    "LKR": {
-    "one_inr_buys": 3.606423,
-    "one_unit_in_inr": 0.2773
+    "one_inr_buys": 3.597205,
+    "one_unit_in_inr": 0.278
    },
    "NPR": {
     "one_inr_buys": 1.6,

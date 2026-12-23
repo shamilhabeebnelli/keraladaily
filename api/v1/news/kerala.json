@@ -1,14 +1,32 @@
 {
  "endpoint": "news/kerala",
  "description": "Latest 20 Kerala headlines from The Hindu RSS, with links back to the source",
- "generated_at": "2026-12-23 04:52:16 IST",
+ "generated_at": "2026-12-23 11:49:02 IST",
  "source": "The Hindu Kerala RSS (thehindu.com), headlines and links only",
  "count": 20,
  "data": [
   {
+   "title": "Actor Sreenath Bhasi faces NDPS charges after positive drug test following Kochi car accident",
+   "link": "https://www.thehindu.com/news/national/kerala/actor-sreenath-bhasi-faces-ndps-charges-after-positive-drug-test-following-kochi-car-accident/article71847694.ece",
+   "published": "2026-12-23T10:19:00+05:30",
+   "source": "The Hindu"
+  },
+  {
+   "title": "Messi visit row: Kerala High Court grants interim protection to former Minister’s personal staff",
+   "link": "https://www.thehindu.com/news/national/kerala/messi-visit-row-kerala-high-court-grants-interim-protection-to-former-ministers-personal-staff/article71846008.ece",
+   "published": "2026-12-23T01:29:23+05:30",
+   "source": "The Hindu"
+  },
+  {
    "title": "Kerala High Court asks government to report whether car involved in Mangalapuram rape case used unauthorised sun control film",
    "link": "https://www.thehindu.com/news/national/kerala/kerala-high-court-asks-government-to-report-whether-car-involved-in-mangalapuram-rape-case-used-unauthorised-sun-control-film/article71845832.ece",
    "published": "2026-12-23T01:19:21+05:30",
+   "source": "The Hindu"
+  },
+  {
+   "title": "Stolen, lost phones worth over ₹25 lakh recovered in Keralam’s Kozhikode",
+   "link": "https://www.thehindu.com/news/national/kerala/stolen-lost-phones-worth-over-25-lakh-recovered-in-keralams-kozhikode/article71846641.ece",
+   "published": "2026-12-23T00:45:08+05:30",
    "source": "The Hindu"
   },
   {
@@ -90,39 +108,21 @@
    "source": "The Hindu"
   },
   {
-   "title": "M.K. Raghavan flags ₹450-crore Kozhikode railway station redevelopment delay in Lok Sabha",
-   "link": "https://www.thehindu.com/news/national/kerala/mk-raghavan-flags-450-crore-kozhikode-railway-station-redevelopment-delay-in-lok-sabha/article71845308.ece",
-   "published": "2026-12-22T20:32:42+05:30",
+   "title": "Women entrepreneurs from 25 States gather at Kooriyad Saras fair",
+   "link": "https://www.thehindu.com/news/national/kerala/women-entrepreneurs-from-25-states-gather-at-kooriyad-saras-fair/article71845725.ece",
+   "published": "2026-12-22T20:46:17+05:30",
    "source": "The Hindu"
   },
   {
-   "title": "UDF’s liquor policy caters to liquor lobby, including other State distilleries, by disallowing liquor manufacturing units in Keralam: CPI(M)",
-   "link": "https://www.thehindu.com/news/national/kerala/udfs-liquor-policy-caters-to-liquor-lobby-including-other-state-distilleries-by-disallowing-liquor-manufacturing-units-in-keralam-cpim/article71845658.ece",
-   "published": "2026-12-22T20:25:35+05:30",
+   "title": "Keralam liquor policy fails to lift tourism industry’s spirit",
+   "link": "https://www.thehindu.com/news/national/kerala/keralam-liquor-policy-fails-to-lift-tourism-industrys-spirit/article71845740.ece",
+   "published": "2026-12-22T20:46:14+05:30",
    "source": "The Hindu"
   },
   {
-   "title": "Special unreserved MEMU between Ernakulam Junction and Thiruvananthapuram North on December 30, 31",
-   "link": "https://www.thehindu.com/news/national/kerala/special-unreserved-memu-between-ernakulam-junction-and-thiruvananthapuram-north-on-december-30-31/article71845776.ece",
-   "published": "2026-12-22T20:14:33+05:30",
-   "source": "The Hindu"
-  },
-  {
-   "title": "Centre must not starve the people of Lakshadweep: Chennithala",
-   "link": "https://www.thehindu.com/news/national/kerala/centre-must-not-starvethe-people-oflakshadweep-chennithala/article71845695.ece",
-   "published": "2026-12-22T20:12:10+05:30",
-   "source": "The Hindu"
-  },
-  {
-   "title": "Cardamom auctions resume after 3-day boycott",
-   "link": "https://www.thehindu.com/news/national/kerala/cardamom-auctions-resume-after-3-day-boycott/article71845302.ece",
-   "published": "2026-12-22T20:01:09+05:30",
-   "source": "The Hindu"
-  },
-  {
-   "title": "CMRL-Exalogic pay-off case: Kerala HC adjourns bail applications of three top CMRL officials",
-   "link": "https://www.thehindu.com/news/national/kerala/cmrl-exalogic-pay-off-case-kerala-hc-adjourns-bail-applications-of-three-top-cmrl-officials/article71845388.ece",
-   "published": "2026-12-22T20:01:01+05:30",
+   "title": "Displaced Broadway vendors in Kochi rue loss of business during festive season",
+   "link": "https://www.thehindu.com/news/national/kerala/displaced-broadway-vendors-in-kochi-rue-loss-of-business-during-festive-season/article71845514.ece",
+   "published": "2026-12-22T20:42:16+05:30",
    "source": "The Hindu"
   }
  ]

@@ -1,112 +1,112 @@
 {
  "endpoint": "prayer-times/kerala",
  "description": "Daily prayer times for 8 Kerala towns",
- "generated_at": "2026-12-23 19:36:55 IST",
+ "generated_at": "2026-12-24 04:48:22 IST",
  "source": "Aladhan (aladhan.com), method: Univ. of Islamic Sciences, Karachi",
  "count": 8,
  "data": [
   {
    "town": "Kozhikode",
-   "date": "23 Dec 2026",
-   "hijri": "14-07-1448",
+   "date": "24 Dec 2026",
+   "hijri": "15-07-1448",
    "timings": {
-    "Fajr": "05:26",
+    "Fajr": "05:27",
     "Sunrise": "06:42",
     "Dhuhr": "12:26",
-    "Asr": "15:43",
-    "Maghrib": "18:10",
-    "Isha": "19:26"
-   }
-  },
-  {
-   "town": "Malappuram",
-   "date": "23 Dec 2026",
-   "hijri": "14-07-1448",
-   "timings": {
-    "Fajr": "05:24",
-    "Sunrise": "06:40",
-    "Dhuhr": "12:24",
-    "Asr": "15:42",
-    "Maghrib": "18:09",
-    "Isha": "19:24"
-   }
-  },
-  {
-   "town": "Kochi",
-   "date": "23 Dec 2026",
-   "hijri": "14-07-1448",
-   "timings": {
-    "Fajr": "05:22",
-    "Sunrise": "06:38",
-    "Dhuhr": "12:24",
-    "Asr": "15:43",
-    "Maghrib": "18:10",
-    "Isha": "19:26"
-   }
-  },
-  {
-   "town": "Thiruvananthapuram",
-   "date": "23 Dec 2026",
-   "hijri": "14-07-1448",
-   "timings": {
-    "Fajr": "05:17",
-    "Sunrise": "06:32",
-    "Dhuhr": "12:21",
-    "Asr": "15:41",
-    "Maghrib": "18:10",
-    "Isha": "19:25"
-   }
-  },
-  {
-   "town": "Thrissur",
-   "date": "23 Dec 2026",
-   "hijri": "14-07-1448",
-   "timings": {
-    "Fajr": "05:23",
-    "Sunrise": "06:39",
-    "Dhuhr": "12:24",
-    "Asr": "15:42",
-    "Maghrib": "18:09",
-    "Isha": "19:25"
-   }
-  },
-  {
-   "town": "Kannur",
-   "date": "23 Dec 2026",
-   "hijri": "14-07-1448",
-   "timings": {
-    "Fajr": "05:29",
-    "Sunrise": "06:45",
-    "Dhuhr": "12:27",
     "Asr": "15:44",
     "Maghrib": "18:10",
     "Isha": "19:26"
    }
   },
   {
+   "town": "Malappuram",
+   "date": "24 Dec 2026",
+   "hijri": "15-07-1448",
+   "timings": {
+    "Fajr": "05:25",
+    "Sunrise": "06:41",
+    "Dhuhr": "12:25",
+    "Asr": "15:42",
+    "Maghrib": "18:09",
+    "Isha": "19:25"
+   }
+  },
+  {
+   "town": "Kochi",
+   "date": "24 Dec 2026",
+   "hijri": "15-07-1448",
+   "timings": {
+    "Fajr": "05:23",
+    "Sunrise": "06:38",
+    "Dhuhr": "12:24",
+    "Asr": "15:43",
+    "Maghrib": "18:11",
+    "Isha": "19:26"
+   }
+  },
+  {
+   "town": "Thiruvananthapuram",
+   "date": "24 Dec 2026",
+   "hijri": "15-07-1448",
+   "timings": {
+    "Fajr": "05:17",
+    "Sunrise": "06:33",
+    "Dhuhr": "12:22",
+    "Asr": "15:42",
+    "Maghrib": "18:11",
+    "Isha": "19:26"
+   }
+  },
+  {
+   "town": "Thrissur",
+   "date": "24 Dec 2026",
+   "hijri": "15-07-1448",
+   "timings": {
+    "Fajr": "05:24",
+    "Sunrise": "06:39",
+    "Dhuhr": "12:25",
+    "Asr": "15:43",
+    "Maghrib": "18:10",
+    "Isha": "19:26"
+   }
+  },
+  {
+   "town": "Kannur",
+   "date": "24 Dec 2026",
+   "hijri": "15-07-1448",
+   "timings": {
+    "Fajr": "05:29",
+    "Sunrise": "06:45",
+    "Dhuhr": "12:28",
+    "Asr": "15:45",
+    "Maghrib": "18:11",
+    "Isha": "19:27"
+   }
+  },
+  {
    "town": "Palakkad",
-   "date": "23 Dec 2026",
-   "hijri": "14-07-1448",
+   "date": "24 Dec 2026",
+   "hijri": "15-07-1448",
    "timings": {
     "Fajr": "05:22",
-    "Sunrise": "06:37",
-    "Dhuhr": "12:22",
-    "Asr": "15:40",
-    "Maghrib": "18:07",
+    "Sunrise": "06:38",
+    "Dhuhr": "12:23",
+    "Asr": "15:41",
+    "Maghrib": "18:08",
     "Isha": "19:23"
    }
   },
   {
    "town": "Kollam",
-   "date": "23 Dec 2026",
-   "hijri": "14-07-1448",
+   "date": "24 Dec 2026",
+   "hijri": "15-07-1448",
    "timings": {
-    "Fajr": "05:19",
-    "Sunrise": "06:34",
+    "Fajr": "05:20",
+    "Sunrise": "06:35",
     "Dhuhr": "12:23",
-    "Asr": "15:42",
+    "Asr": "15:43",
     "Maghrib": "18:11",
-    "Isha": "19:26"
+    "Isha": "19:27"
    }
   }
  ]

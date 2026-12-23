@@ -1,128 +1,128 @@
 {
  "endpoint": "news/kerala",
  "description": "Latest 20 Kerala headlines from The Hindu RSS, with links back to the source",
- "generated_at": "2026-12-23 19:36:55 IST",
+ "generated_at": "2026-12-24 04:48:22 IST",
  "source": "The Hindu Kerala RSS (thehindu.com), headlines and links only",
  "count": 20,
  "data": [
   {
-   "title": "Kallada Irrigation Project canals to be opened for summer distribution from December 24",
-   "link": "https://www.thehindu.com/news/national/kerala/kallada-irrigation-project-canals-to-be-opened-for-summer-distribution-from-december-24/article71848963.ece",
-   "published": "2026-12-23T19:21:34+05:30",
+   "title": "Study by Centre for Development Studies (CDS) recommends creation of Kerala Student Migration Observatory",
+   "link": "https://www.thehindu.com/news/national/kerala/study-by-centre-for-development-studies-cds-recommends-creation-of-kerala-student-migration-observatory/article71849544.ece",
+   "published": "2026-12-23T23:28:45+05:30",
    "source": "The Hindu"
   },
   {
-   "title": "FCI allocates 25,000 metric tonnes of rice to Keralam",
-   "link": "https://www.thehindu.com/news/national/kerala/fci-allocates-25000-metric-tonnes-of-rice-to-keralam/article71849140.ece",
-   "published": "2026-12-23T19:16:21+05:30",
+   "title": "Saras mela showcases women’s talent, enterprise and traditions",
+   "link": "https://www.thehindu.com/news/national/kerala/saras-mela-showcases-womens-talent-enterprise-and-traditions/article71849621.ece",
+   "published": "2026-12-23T23:21:35+05:30",
    "source": "The Hindu"
   },
   {
-   "title": "Poringalkuthu phase II development wins environment nod",
-   "link": "https://www.thehindu.com/news/national/kerala/poringalkuthu-phase-ii-development-wins-environment-nod/article71849245.ece",
-   "published": "2026-12-23T19:14:31+05:30",
+   "title": "SIT formed to probe transwoman’s death in Kozhikode",
+   "link": "https://www.thehindu.com/news/national/kerala/sit-formed-to-probe-transwomans-death-in-kozhikode/article71848722.ece",
+   "published": "2026-12-23T23:12:27+05:30",
    "source": "The Hindu"
   },
   {
-   "title": "Man held for killing migrant worker over alleged abuse of daughter",
-   "link": "https://www.thehindu.com/news/national/kerala/man-held-for-killing-migrant-worker-over-alleged-abuse-of-daughter/article71849131.ece",
-   "published": "2026-12-23T19:13:12+05:30",
+   "title": "MP seeks evening train service on Shoranur-Mangaluru route",
+   "link": "https://www.thehindu.com/news/national/kerala/mp-seeks-evening-train-service-on-shoranur-mangaluru-route/article71848907.ece",
+   "published": "2026-12-23T23:09:07+05:30",
    "source": "The Hindu"
   },
   {
-   "title": "Keralam Chief Minister V.D. Satheesan stresses need for scientific approach on adoption of AI in governance",
-   "link": "https://www.thehindu.com/news/national/kerala/keralam-chief-minister-vd-satheesan-stresses-need-for-scientific-approach-on-adoption-of-ai-in-governance/article71848617.ece",
-   "published": "2026-12-23T19:10:30+05:30",
+   "title": "Proposed purchase of luxury vehicle for Thiruvananthapuram Mayor kicks up row",
+   "link": "https://www.thehindu.com/news/national/kerala/proposed-purchase-of-luxury-vehicle-for-thiruvananthapuram-mayor-kicks-up-row/article71850083.ece",
+   "published": "2026-12-23T22:59:58+05:30",
    "source": "The Hindu"
   },
   {
-   "title": "Kollam port gets Customs nod for custodianship",
-   "link": "https://www.thehindu.com/news/national/kerala/kollam-port-gets-customs-nod-for-custodianship/article71849027.ece",
-   "published": "2026-12-23T19:07:35+05:30",
+   "title": "12-day fest Varnolsavam to celebrate Xmas, New Year begins",
+   "link": "https://www.thehindu.com/news/national/kerala/12-day-fest-varnolsavam-to-celebrate-xmas-new-year-begins/article71849887.ece",
+   "published": "2026-12-23T22:51:56+05:30",
    "source": "The Hindu"
   },
   {
-   "title": "Supplyco gets ₹42 crore for Christmas market intervention",
-   "link": "https://www.thehindu.com/news/national/kerala/supplyco-gets-42-crore-for-christmas-market-intervention/article71849083.ece",
-   "published": "2026-12-23T18:55:27+05:30",
+   "title": "‘Lakshadweep island residents should not be left to starve’",
+   "link": "https://www.thehindu.com/news/national/kerala/lakshadweep-island-residents-should-not-be-left-to-starve/article71849456.ece",
+   "published": "2026-12-23T22:38:37+05:30",
    "source": "The Hindu"
   },
   {
-   "title": "Retired Kerala State Cooperative Bank employees entitled to higher gratuity: Kerala High Court",
-   "link": "https://www.thehindu.com/news/national/kerala/retired-kerala-state-cooperative-bank-employees-entitled-to-higher-gratuity-kerala-high-court/article71848391.ece",
-   "published": "2026-12-23T17:21:42+05:30",
+   "title": "IIM-K welcomes 575 professionals to 19th EPGP batch",
+   "link": "https://www.thehindu.com/news/national/kerala/iim-k-welcomes-575-professionals-to-19th-epgp-batch/article71849633.ece",
+   "published": "2026-12-23T22:34:35+05:30",
    "source": "The Hindu"
   },
   {
-   "title": "Hold UDF government accountable if there is power cut next year: Keralam Chief Minister V.D. Satheesan",
-   "link": "https://www.thehindu.com/news/national/kerala/hold-udf-government-accountable-if-there-is-power-cut-next-year-keralam-chief-minister-vd-satheesan/article71848578.ece",
-   "published": "2026-12-23T16:56:01+05:30",
+   "title": "Tiger attack suspected in death of elderly man at  Nelliampathy",
+   "link": "https://www.thehindu.com/news/national/kerala/tiger-attack-suspected-in-death-of-elderly-man-at-nelliampathy/article71849916.ece",
+   "published": "2026-12-23T22:00:43+05:30",
    "source": "The Hindu"
   },
   {
-   "title": "Kerala HC flags overcrowding, waste accumulation and fake passes at Sabarimala",
-   "link": "https://www.thehindu.com/news/national/kerala/kerala-hc-flags-overcrowding-waste-accumulation-and-fake-passes-at-sabarimala/article71848488.ece",
-   "published": "2026-12-23T16:18:04+05:30",
-   "source": "The Hindu"
-  },
-  {
-   "title": "SNDP microfinance scam: Final report filed in Chittur instance, State informs Kerala High  Court",
-   "link": "https://www.thehindu.com/news/national/kerala/sndp-microfinance-scam-final-report-filed-in-chittur-instance-state-informs-kerala-high-court/article71848432.ece",
-   "published": "2026-12-23T16:13:38+05:30",
-   "source": "The Hindu"
-  },
-  {
-   "title": "Sabarimala pilgrim rush ‘unprecedented’, Tirupati model may be adopted to manage future influx, says Keralam CM",
-   "link": "https://www.thehindu.com/news/national/kerala/sabarimala-pilgrim-rush-unprecedented-tirupati-model-may-be-adopted-to-manage-future-influx-says-keralam-cm/article71847998.ece",
-   "published": "2026-12-23T16:11:54+05:30",
-   "source": "The Hindu"
-  },
-  {
-   "title": "Kerala HC suspends sentence, grants bail to one accused in Ariyil Shukkoor murder case",
-   "link": "https://www.thehindu.com/news/national/kerala/kerala-hc-suspends-sentence-grants-bail-to-one-accused-in-ariyil-shukkoor-murder-case/article71846326.ece",
-   "published": "2026-12-23T15:50:29+05:30",
-   "source": "The Hindu"
-  },
-  {
-   "title": "SNGOU in Keralam to approach Chancellor, CM, UGC against denial of equivalency certificates to courses",
+   "title": "SGOU in Keralam to approach Chancellor, CM, UGC against denial of equivalency certificates to courses",
    "link": "https://www.thehindu.com/news/national/kerala/sngou-in-keralam-to-approach-chancellor-cm-ugc-against-denial-of-equivalency-certificates-to-courses/article71848038.ece",
-   "published": "2026-12-23T15:35:43+05:30",
+   "published": "2026-12-23T21:36:42+05:30",
    "source": "The Hindu"
   },
   {
-   "title": "Keralam Cabinet reinstates M.R. Ajith Kumar, but probe into ‘interference’ in Youth Congress workers’ assault case to continue",
-   "link": "https://www.thehindu.com/news/national/kerala/keralam-cabinet-reinstates-mr-ajith-kumar-but-probe-into-interference-in-youth-congress-workers-assault-case-to-continue/article71848286.ece",
-   "published": "2026-12-23T14:52:44+05:30",
+   "title": "Three held in separate drug seizures in Kochi",
+   "link": "https://www.thehindu.com/news/national/kerala/three-held-in-separate-drug-seizures-in-kochi/article71848807.ece",
+   "published": "2026-12-23T21:26:42+05:30",
    "source": "The Hindu"
   },
   {
-   "title": "UDF govt has failed in handling pilgrim rush in Sabarimala: CPI(M) leader P. Rajeeve",
-   "link": "https://www.thehindu.com/news/national/kerala/udf-govt-has-failed-in-handling-pilgrim-rush-in-sabarimala-cpim-leader-p-rajeeve/article71848183.ece",
-   "published": "2026-12-23T14:49:11+05:30",
+   "title": "Thrissur City police destroy drugs estimated at ₹1 crore",
+   "link": "https://www.thehindu.com/news/national/kerala/thrissur-city-police-destroy-drugs-estimated-at-1-crore/article71849550.ece",
+   "published": "2026-12-23T21:24:22+05:30",
    "source": "The Hindu"
   },
   {
-   "title": "VDS in spotlight amid UDF’s decisive win, Congress’ internal strife",
-   "link": "https://www.thehindu.com/news/national/kerala/vds-in-spotlight-amid-udfs-decisive-win-congress-internal-strife/article71826336.ece",
-   "published": "2026-12-23T13:59:17+05:30",
+   "title": "Sabarimala: Last minute shift of spot-booking centre from Vandiperiyar resulted in massive pilgrim rush to Sathram",
+   "link": "https://www.thehindu.com/news/national/kerala/sabarimala-last-minute-shift-of-spot-booking-centre-from-vandiperiyar-resulted-in-massive-pilgrim-rush-to-sathram/article71849404.ece",
+   "published": "2026-12-23T21:20:08+05:30",
    "source": "The Hindu"
   },
   {
-   "title": "Keralam CM defends UDF’s new liquor policy, says State needs more five-star hotels to boost tourism",
-   "link": "https://www.thehindu.com/news/national/kerala/keralam-cm-defends-udfs-new-liquor-policy-says-state-needs-more-five-star-hotels-to-boost-tourism/article71848182.ece",
-   "published": "2026-12-23T13:58:35+05:30",
+   "title": "KSRTC, India Post join hands to expand courier services",
+   "link": "https://www.thehindu.com/news/national/kerala/ksrtc-india-post-join-hands-to-expand-courier-services/article71849675.ece",
+   "published": "2026-12-23T21:15:55+05:30",
    "source": "The Hindu"
   },
   {
-   "title": "Keralam Cabinet sanctions ₹43.03 crore for payment of ‘pravasi pension’",
-   "link": "https://www.thehindu.com/news/national/kerala/keralam-cabinet-sanctions-4303-crore-for-payment-of-pravasi-pension/article71848133.ece",
-   "published": "2026-12-23T13:37:09+05:30",
+   "title": "Tribal girls take the lead in fight against malnutrition in Keralam’s Attappady",
+   "link": "https://www.thehindu.com/news/national/kerala/tribal-girls-take-the-lead-in-fight-against-malnutrition-in-keralams-attappady/article71849333.ece",
+   "published": "2026-12-23T21:12:35+05:30",
    "source": "The Hindu"
   },
   {
-   "title": "Kerala HC quashes case against Rahul Easwar over ‘offensive remarks’ on Sabarimala women entry",
-   "link": "https://www.thehindu.com/news/national/kerala/kerala-hc-quashes-case-against-rahul-easwar-over-offensive-remarks-on-sabarimala-women-entry/article71846387.ece",
-   "published": "2026-12-23T13:02:30+05:30",
+   "title": "MVD finds violation of sun control film norms in around 80 vehicles",
+   "link": "https://www.thehindu.com/news/national/kerala/mvd-finds-violation-of-sun-control-film-norms-in-around-80-vehicles/article71849705.ece",
+   "published": "2026-12-23T21:12:14+05:30",
+   "source": "The Hindu"
+  },
+  {
+   "title": "Ernakulam Rural police recover suspected murder weapon at Pulluvazhy",
+   "link": "https://www.thehindu.com/news/national/kerala/ernakulam-rural-police-recover-suspected-murder-weapon-at-pulluvazhy/article71849540.ece",
+   "published": "2026-12-23T21:07:51+05:30",
+   "source": "The Hindu"
+  },
+  {
+   "title": "Ruckus mars police housing cooperative society’s annual general body meeting in Kochi",
+   "link": "https://www.thehindu.com/news/national/kerala/ruckus-mars-police-housing-cooperative-societys-annual-general-body-meeting-in-kochi/article71848798.ece",
+   "published": "2026-12-23T21:03:17+05:30",
+   "source": "The Hindu"
+  },
+  {
+   "title": "Woman, girl killed in road accident in Palakkad",
+   "link": "https://www.thehindu.com/news/national/kerala/woman-girl-killed-in-road-accident-in-palakkad/article71849480.ece",
+   "published": "2026-12-23T21:02:53+05:30",
+   "source": "The Hindu"
+  },
+  {
+   "title": "Kozhikode Rural police office gets ISO certification for improved services",
+   "link": "https://www.thehindu.com/news/national/kerala/kozhikode-rural-police-office-gets-iso-certification-for-improved-services/article71848567.ece",
+   "published": "2026-12-23T21:00:10+05:30",
    "source": "The Hindu"
   }
  ]

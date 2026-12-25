@@ -1,20 +1,56 @@
 {
  "endpoint": "news/kerala",
  "description": "Latest 20 Kerala headlines from The Hindu RSS, with links back to the source",
- "generated_at": "2026-12-25 00:29:42 IST",
+ "generated_at": "2026-12-25 12:04:15 IST",
  "source": "The Hindu Kerala RSS (thehindu.com), headlines and links only",
  "count": 20,
  "data": [
   {
-   "title": "Paris Viswanadhan passes away",
-   "link": "https://www.thehindu.com/news/national/kerala/paris-viswanadhan-passes-away/article71854028.ece",
-   "published": "2026-12-24T23:59:27+05:30",
+   "title": "NIA chargesheets two more in PFI case",
+   "link": "https://www.thehindu.com/news/national/kerala/nia-chargesheets-two-more-in-pfi-case/article71853787.ece",
+   "published": "2026-12-25T02:29:50+05:30",
+   "source": "The Hindu"
+  },
+  {
+   "title": "Kerala High Court allows Kathakali contestant to perform in State school arts fest",
+   "link": "https://www.thehindu.com/news/national/kerala/kerala-high-court-allows-kathakali-contestant-to-perform-in-state-school-arts-fest/article71853694.ece",
+   "published": "2026-12-25T02:25:49+05:30",
+   "source": "The Hindu"
+  },
+  {
+   "title": "Bus driver’s licence suspended for six months over Infopark employee’s death in Keralam’s Kochi",
+   "link": "https://www.thehindu.com/news/national/kerala/bus-drivers-licence-suspended-for-six-months-over-infopark-employees-death-in-keralams-kochi/article71853865.ece",
+   "published": "2026-12-25T02:24:27+05:30",
+   "source": "The Hindu"
+  },
+  {
+   "title": "Kanthapuram’s centenary plans revive old Samastha fault lines",
+   "link": "https://www.thehindu.com/news/national/kerala/kanthapurams-centenary-plans-revive-old-samastha-fault-lines/article71853156.ece",
+   "published": "2026-12-25T01:48:34+05:30",
+   "source": "The Hindu"
+  },
+  {
+   "title": "Kochi Corporation to seek govt. nod for ro-ro SPV after addressing Opposition concerns",
+   "link": "https://www.thehindu.com/news/national/kerala/kochi-corporation-to-seek-govt-nod-for-ro-ro-spv-after-addressing-opposition-concerns/article71852382.ece",
+   "published": "2026-12-25T01:47:56+05:30",
+   "source": "The Hindu"
+  },
+  {
+   "title": "City decked up for Christmas as festive celebrations spread beyond Fort Kochi",
+   "link": "https://www.thehindu.com/news/national/kerala/city-decked-up-for-christmas-as-festive-celebrations-spread-beyond-fort-kochi/article71852113.ece",
+   "published": "2026-12-25T01:46:28+05:30",
    "source": "The Hindu"
   },
   {
    "title": "Absurdist, archival and retrospective: Three art exhibitions to visit in Kochi",
    "link": "https://www.thehindu.com/entertainment/art/absurdist-archival-and-retrospective-three-art-exhibitions-to-visit-in-kochi/article71852733.ece",
-   "published": "2026-12-24T23:32:46+05:30",
+   "published": "2026-12-25T00:07:11+05:30",
+   "source": "The Hindu"
+  },
+  {
+   "title": "Paris Viswanadhan passes away",
+   "link": "https://www.thehindu.com/news/national/kerala/paris-viswanadhan-passes-away/article71854028.ece",
+   "published": "2026-12-24T23:59:27+05:30",
    "source": "The Hindu"
   },
   {
@@ -27,6 +63,18 @@
    "title": "Keralam’s urban local bodies make considerable improvement in Swachh Survekshan rankings for 2025-26",
    "link": "https://www.thehindu.com/news/national/kerala/keralams-urban-local-bodies-make-considerable-improvement-in-swachh-survekshan-rankings-for-2025-26/article71853576.ece",
    "published": "2026-12-24T22:03:39+05:30",
+   "source": "The Hindu"
+  },
+  {
+   "title": "After 18 years of protests, a Christmas of hope for Moolamppilly evictees",
+   "link": "https://www.thehindu.com/news/national/kerala/after-18-years-of-protests-a-christmas-of-hope-for-moolamppilly-evictees/article71852304.ece",
+   "published": "2026-12-24T21:57:01+05:30",
+   "source": "The Hindu"
+  },
+  {
+   "title": "CMFRI claims to have bred red starfish in captivity",
+   "link": "https://www.thehindu.com/news/national/kerala/cmfri-claims-to-have-bred-red-starfish-in-captivity/article71853483.ece",
+   "published": "2026-12-24T21:52:41+05:30",
    "source": "The Hindu"
   },
   {
@@ -75,54 +123,6 @@
    "title": "Railways finalise schedule for Kollam–Ernakulam 16-coach MEMU service",
    "link": "https://www.thehindu.com/news/national/kerala/railways-finalise-schedule-for-kollamernakulam-16-coach-memu-service/article71852886.ece",
    "published": "2026-12-24T19:57:21+05:30",
-   "source": "The Hindu"
-  },
-  {
-   "title": "Three Maharaja’s College professors suspended over alleged harassment of colleagues",
-   "link": "https://www.thehindu.com/news/national/kerala/three-maharajas-college-professors-suspended-over-alleged-harassment-of-colleagues/article71852993.ece",
-   "published": "2026-12-24T19:55:51+05:30",
-   "source": "The Hindu"
-  },
-  {
-   "title": "Meet proposes more pilgrim facilities at Sabarimala,  TDB chief rules out blame game",
-   "link": "https://www.thehindu.com/news/national/kerala/meet-proposes-more-pilgrim-facilities-at-sabarimala-tdb-chief-rules-out-blame-game/article71853088.ece",
-   "published": "2026-12-24T19:51:33+05:30",
-   "source": "The Hindu"
-  },
-  {
-   "title": "Law to hold celebrities liable for misleading ads under consideration: Keralam Minister Bindhu Krishna",
-   "link": "https://www.thehindu.com/news/national/kerala/law-to-hold-celebrities-liable-for-misleading-ads-under-consideration-keralam-minister-bindhu-krishna/article71852675.ece",
-   "published": "2026-12-24T19:30:24+05:30",
-   "source": "The Hindu"
-  },
-  {
-   "title": "Ayurvedic drug manufacturers seek MPs’ intervention to bring national institute to Keralam",
-   "link": "https://www.thehindu.com/news/national/kerala/ayurvedic-drug-manufacturers-seek-mps-intervention-to-bring-national-institute-to-keralam/article71852985.ece",
-   "published": "2026-12-24T19:26:02+05:30",
-   "source": "The Hindu"
-  },
-  {
-   "title": "CET Principal rebuts B. Ashok’s criticism, defends campus environment",
-   "link": "https://www.thehindu.com/news/national/kerala/cet-principal-rebuts-b-ashoks-criticism-defends-campus-environment/article71853135.ece",
-   "published": "2026-12-24T19:25:49+05:30",
-   "source": "The Hindu"
-  },
-  {
-   "title": "Lakshadweep simmers as protests against cargo curbs spread across islands",
-   "link": "https://www.thehindu.com/news/national/kerala/lakshadweep-simmers-as-protests-against-cargo-curbs-spread-across-islands/article71852805.ece",
-   "published": "2026-12-24T19:24:39+05:30",
-   "source": "The Hindu"
-  },
-  {
-   "title": "Avian flu containment continues, disinfection drive on December 26",
-   "link": "https://www.thehindu.com/news/national/kerala/avian-flu-containment-continues-disinfection-drive-on-december-26/article71852696.ece",
-   "published": "2026-12-24T19:19:20+05:30",
-   "source": "The Hindu"
-  },
-  {
-   "title": "‘Athimanoharam’ movie review: Mohanlal shines in a lacklustre film that banks too much on his acting prowess",
-   "link": "https://www.thehindu.com/entertainment/movies/athimanoharam-movie-review-mohanlal-tharun-moorthy-meera-jasmine-ashiq-usman-jakes-bejoy/article71852646.ece",
-   "published": "2026-12-24T17:56:41+05:30",
    "source": "The Hindu"
   }
  ]

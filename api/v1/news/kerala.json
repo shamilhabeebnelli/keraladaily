@@ -1,10 +1,34 @@
 {
  "endpoint": "news/kerala",
  "description": "Latest 20 Kerala headlines from The Hindu RSS, with links back to the source",
- "generated_at": "2026-12-25 12:04:15 IST",
+ "generated_at": "2026-12-26 00:22:16 IST",
  "source": "The Hindu Kerala RSS (thehindu.com), headlines and links only",
  "count": 20,
  "data": [
+  {
+   "title": "Devaswom Minister visits Sabarimala amid BJP protests, pilgrim woes draws flak",
+   "link": "https://www.thehindu.com/news/national/kerala/devaswom-minister-visits-sabarimala-amid-bjp-protests-pilgrim-woes-draws-flak/article71857401.ece",
+   "published": "2026-12-26T00:03:55+05:30",
+   "source": "The Hindu"
+  },
+  {
+   "title": "Keralam bureaucrat expresses regret over controversial CET remarks",
+   "link": "https://www.thehindu.com/news/national/kerala/keralam-bureaucrat-expresses-regret-over-controversial-cet-remarks/article71856780.ece",
+   "published": "2026-12-25T20:07:31+05:30",
+   "source": "The Hindu"
+  },
+  {
+   "title": "19 Sabarimala pilgrims injured as minibus falls into gorge in Idukki",
+   "link": "https://www.thehindu.com/news/national/kerala/19-sabarimala-pilgrims-injured-as-minibus-falls-into-gorge-in-idukki/article71856787.ece",
+   "published": "2026-12-25T20:01:44+05:30",
+   "source": "The Hindu"
+  },
+  {
+   "title": "City decked up for Christmas as festive celebrations spread beyond Fort Kochi",
+   "link": "https://www.thehindu.com/news/national/kerala/city-decked-up-for-christmas-as-festive-celebrations-spread-beyond-fort-kochi/article71852113.ece",
+   "published": "2026-12-25T12:02:14+05:30",
+   "source": "The Hindu"
+  },
   {
    "title": "NIA chargesheets two more in PFI case",
    "link": "https://www.thehindu.com/news/national/kerala/nia-chargesheets-two-more-in-pfi-case/article71853787.ece",
@@ -33,12 +57,6 @@
    "title": "Kochi Corporation to seek govt. nod for ro-ro SPV after addressing Opposition concerns",
    "link": "https://www.thehindu.com/news/national/kerala/kochi-corporation-to-seek-govt-nod-for-ro-ro-spv-after-addressing-opposition-concerns/article71852382.ece",
    "published": "2026-12-25T01:47:56+05:30",
-   "source": "The Hindu"
-  },
-  {
-   "title": "City decked up for Christmas as festive celebrations spread beyond Fort Kochi",
-   "link": "https://www.thehindu.com/news/national/kerala/city-decked-up-for-christmas-as-festive-celebrations-spread-beyond-fort-kochi/article71852113.ece",
-   "published": "2026-12-25T01:46:28+05:30",
    "source": "The Hindu"
   },
   {
@@ -105,24 +123,6 @@
    "title": "Captain of MSC Elsa 3 allowed to return home",
    "link": "https://www.thehindu.com/news/national/kerala/captain-of-msc-elsa-3-allowed-to-return-home/article71852102.ece",
    "published": "2026-12-24T20:15:25+05:30",
-   "source": "The Hindu"
-  },
-  {
-   "title": "Kerala HC directs State to clear medical college teachers’ salary and pension arrears",
-   "link": "https://www.thehindu.com/news/national/kerala/kerala-hc-directs-state-to-clear-medical-college-teachers-salary-and-pension-arrears/article71853200.ece",
-   "published": "2026-12-24T20:13:12+05:30",
-   "source": "The Hindu"
-  },
-  {
-   "title": "BJP-UDF clash rocks Palakkad council meeting; woman councillor’s hand fractured",
-   "link": "https://www.thehindu.com/news/national/kerala/bjp-udf-clash-rocks-palakkad-council-meeting-woman-councillors-hand-fractured/article71853396.ece",
-   "published": "2026-12-24T19:59:49+05:30",
-   "source": "The Hindu"
-  },
-  {
-   "title": "Railways finalise schedule for Kollam–Ernakulam 16-coach MEMU service",
-   "link": "https://www.thehindu.com/news/national/kerala/railways-finalise-schedule-for-kollamernakulam-16-coach-memu-service/article71852886.ece",
-   "published": "2026-12-24T19:57:21+05:30",
    "source": "The Hindu"
   }
  ]

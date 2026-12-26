@@ -1,10 +1,82 @@
 {
  "endpoint": "news/kerala",
  "description": "Latest 20 Kerala headlines from The Hindu RSS, with links back to the source",
- "generated_at": "2026-12-26 11:49:11 IST",
+ "generated_at": "2026-12-26 19:00:12 IST",
  "source": "The Hindu Kerala RSS (thehindu.com), headlines and links only",
  "count": 20,
  "data": [
+  {
+   "title": "Kanakakunnu comes alive as crowds flock to Varnolsavam",
+   "link": "https://www.thehindu.com/news/national/kerala/kanakakunnu-comes-alive-as-crowds-flock-to-varnolsavam/article71859027.ece",
+   "published": "2026-12-26T18:53:18+05:30",
+   "source": "The Hindu"
+  },
+  {
+   "title": "KSRTC enhances operational efficiency for Sabarimala pilgrimage",
+   "link": "https://www.thehindu.com/news/national/kerala/ksrtc-enhances-operational-efficiency-for-sabarimala-pilgrimage/article71858774.ece",
+   "published": "2026-12-26T18:33:04+05:30",
+   "source": "The Hindu"
+  },
+  {
+   "title": "₹955-crore revival package proposed to revive Keralam’s cashew sector",
+   "link": "https://www.thehindu.com/news/national/kerala/955-crore-revival-package-proposed-to-revive-keralams-cashew-sector/article71858756.ece",
+   "published": "2026-12-26T18:24:07+05:30",
+   "source": "The Hindu"
+  },
+  {
+   "title": "Keralam Maritime Board invites applications for bunkering services at non-major ports",
+   "link": "https://www.thehindu.com/news/national/kerala/keralam-maritime-board-invites-applications-for-bunkering-services-at-non-major-ports/article71858761.ece",
+   "published": "2026-12-26T18:19:58+05:30",
+   "source": "The Hindu"
+  },
+  {
+   "title": "Tirupati model system required in Sabarimala, says K.C. Venugopal",
+   "link": "https://www.thehindu.com/news/national/kerala/tirupati-model-system-required-in-sabarimala-says-kc-venugopal/article71858745.ece",
+   "published": "2026-12-26T17:52:00+05:30",
+   "source": "The Hindu"
+  },
+  {
+   "title": "Keralam govt. extends darshan hours in Sabarimala; announces steps to provide relief to stranded pilgrims",
+   "link": "https://www.thehindu.com/news/national/kerala/keralam-govt-extends-darshan-hours-in-sabarimala-announces-steps-to-provide-relief-to-stranded-pilgrims/article71858727.ece",
+   "published": "2026-12-26T17:42:53+05:30",
+   "source": "The Hindu"
+  },
+  {
+   "title": "Don’t dismantle Kerala Infrastructure Investment Fund Board, redesign it, says independent study",
+   "link": "https://www.thehindu.com/news/national/kerala/dont-dismantle-kerala-infrastructure-investment-fund-board-redesign-it-says-independent-study/article71858778.ece",
+   "published": "2026-12-26T17:29:00+05:30",
+   "source": "The Hindu"
+  },
+  {
+   "title": "Kumbh Mela viral star's partner arrested in Keralam; jumps from apartment window to evade arrest",
+   "link": "https://www.thehindu.com/news/national/kerala/kumbh-mela-viral-stars-partner-arrested-in-keralam-jumps-from-apartment-window-to-evade-arrest/article71858976.ece",
+   "published": "2026-12-26T17:00:46+05:30",
+   "source": "The Hindu"
+  },
+  {
+   "title": "Uncertainty over Nimisha Priya’s fate resurfaces as Yemeni family rejects reports of blood money deal",
+   "link": "https://www.thehindu.com/news/national/kerala/uncertainty-over-nimisha-priyas-fate-resurfaces-with-yemeni-family-rejects-reports-of-blood-money-deal/article71858456.ece",
+   "published": "2026-12-26T16:20:14+05:30",
+   "source": "The Hindu"
+  },
+  {
+   "title": "Cochin Carnival faces crowd-control challenge as venues shrink capacity",
+   "link": "https://www.thehindu.com/news/national/kerala/cochin-carnival-faces-crowd-control-challenge-as-venues-shrink-capacity/article71858693.ece",
+   "published": "2026-12-26T15:32:59+05:30",
+   "source": "The Hindu"
+  },
+  {
+   "title": "Four Coimbatore youth drown in Bhavani river near Keralam’s Attappadi",
+   "link": "https://www.thehindu.com/news/national/tamil-nadu/four-coimbatore-youth-drown-in-bhavani-river-near-keralams-attappadi/article71858564.ece",
+   "published": "2026-12-26T12:53:44+05:30",
+   "source": "The Hindu"
+  },
+  {
+   "title": "Four Tamil Nadu youths drown in Bhavani River in Attappady",
+   "link": "https://www.thehindu.com/news/national/kerala/four-youths-from-tamil-nadu-drown-in-bhavani-river-in-attappady/article71858574.ece",
+   "published": "2026-12-26T12:37:37+05:30",
+   "source": "The Hindu"
+  },
   {
    "title": "Havoc on holy hillock: Sabarimala pilgrimage hit by rush, gaps in coordination",
    "link": "https://www.thehindu.com/news/national/kerala/havoc-at-hillock-sabarimala-pilgrimage-hit-by-rush-gaps-in-coordination/article71852683.ece",
@@ -51,78 +123,6 @@
    "title": "Bus driver’s licence suspended for six months over Infopark employee’s death in Keralam’s Kochi",
    "link": "https://www.thehindu.com/news/national/kerala/bus-drivers-licence-suspended-for-six-months-over-infopark-employees-death-in-keralams-kochi/article71853865.ece",
    "published": "2026-12-25T02:24:27+05:30",
-   "source": "The Hindu"
-  },
-  {
-   "title": "Kanthapuram’s centenary plans revive old Samastha fault lines",
-   "link": "https://www.thehindu.com/news/national/kerala/kanthapurams-centenary-plans-revive-old-samastha-fault-lines/article71853156.ece",
-   "published": "2026-12-25T01:48:34+05:30",
-   "source": "The Hindu"
-  },
-  {
-   "title": "Kochi Corporation to seek govt. nod for ro-ro SPV after addressing Opposition concerns",
-   "link": "https://www.thehindu.com/news/national/kerala/kochi-corporation-to-seek-govt-nod-for-ro-ro-spv-after-addressing-opposition-concerns/article71852382.ece",
-   "published": "2026-12-25T01:47:56+05:30",
-   "source": "The Hindu"
-  },
-  {
-   "title": "Absurdist, archival and retrospective: Three art exhibitions to visit in Kochi",
-   "link": "https://www.thehindu.com/entertainment/art/absurdist-archival-and-retrospective-three-art-exhibitions-to-visit-in-kochi/article71852733.ece",
-   "published": "2026-12-25T00:07:11+05:30",
-   "source": "The Hindu"
-  },
-  {
-   "title": "Paris Viswanadhan passes away",
-   "link": "https://www.thehindu.com/news/national/kerala/paris-viswanadhan-passes-away/article71854028.ece",
-   "published": "2026-12-24T23:59:27+05:30",
-   "source": "The Hindu"
-  },
-  {
-   "title": "CSIR-NIIST in Keralam bags honours in national-level assessment",
-   "link": "https://www.thehindu.com/news/national/kerala/csir-niist-in-keralam-bags-honours-in-national-level-assessment/article71854041.ece",
-   "published": "2026-12-24T22:12:01+05:30",
-   "source": "The Hindu"
-  },
-  {
-   "title": "Keralam’s urban local bodies make considerable improvement in Swachh Survekshan rankings for 2025-26",
-   "link": "https://www.thehindu.com/news/national/kerala/keralams-urban-local-bodies-make-considerable-improvement-in-swachh-survekshan-rankings-for-2025-26/article71853576.ece",
-   "published": "2026-12-24T22:03:39+05:30",
-   "source": "The Hindu"
-  },
-  {
-   "title": "After 18 years of protests, a Christmas of hope for Moolamppilly evictees",
-   "link": "https://www.thehindu.com/news/national/kerala/after-18-years-of-protests-a-christmas-of-hope-for-moolamppilly-evictees/article71852304.ece",
-   "published": "2026-12-24T21:57:01+05:30",
-   "source": "The Hindu"
-  },
-  {
-   "title": "CMFRI claims to have bred red starfish in captivity",
-   "link": "https://www.thehindu.com/news/national/kerala/cmfri-claims-to-have-bred-red-starfish-in-captivity/article71853483.ece",
-   "published": "2026-12-24T21:52:41+05:30",
-   "source": "The Hindu"
-  },
-  {
-   "title": "From Chavittunatakam to mat weaving, Saras Mela celebrates diversity",
-   "link": "https://www.thehindu.com/news/national/kerala/from-chavittunatakam-to-mat-weaving-saras-mela-celebrates-diversity/article71853577.ece",
-   "published": "2026-12-24T21:30:42+05:30",
-   "source": "The Hindu"
-  },
-  {
-   "title": "Huge boulder falls on  vehicle in Idukki, tourists escape unhurt",
-   "link": "https://www.thehindu.com/news/national/kerala/huge-boulder-falls-on-vehicle-in-idukki-tourists-escape-unhurt/article71853773.ece",
-   "published": "2026-12-24T21:02:12+05:30",
-   "source": "The Hindu"
-  },
-  {
-   "title": "Special educators want more attention for inclusive education in CM Kaaval Mission",
-   "link": "https://www.thehindu.com/news/national/kerala/special-educators-want-more-attention-for-inclusive-education-in-cm-kaaval-mission/article71853261.ece",
-   "published": "2026-12-24T20:47:39+05:30",
-   "source": "The Hindu"
-  },
-  {
-   "title": "BJP leader booked for posting ‘bomb-making video’ on Facebook",
-   "link": "https://www.thehindu.com/news/national/kerala/bjp-leader-booked-for-posting-bomb-making-video-on-facebook/article71853606.ece",
-   "published": "2026-12-24T20:21:02+05:30",
    "source": "The Hindu"
   }
  ]

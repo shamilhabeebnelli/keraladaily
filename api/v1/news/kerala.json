@@ -1,10 +1,16 @@
 {
  "endpoint": "news/kerala",
  "description": "Latest 20 Kerala headlines from The Hindu RSS, with links back to the source",
- "generated_at": "2026-12-26 00:22:16 IST",
+ "generated_at": "2026-12-26 11:49:11 IST",
  "source": "The Hindu Kerala RSS (thehindu.com), headlines and links only",
  "count": 20,
  "data": [
+  {
+   "title": "Havoc on holy hillock: Sabarimala pilgrimage hit by rush, gaps in coordination",
+   "link": "https://www.thehindu.com/news/national/kerala/havoc-at-hillock-sabarimala-pilgrimage-hit-by-rush-gaps-in-coordination/article71852683.ece",
+   "published": "2026-12-26T08:52:35+05:30",
+   "source": "The Hindu"
+  },
   {
    "title": "Devaswom Minister visits Sabarimala amid BJP protests, pilgrim woes draws flak",
    "link": "https://www.thehindu.com/news/national/kerala/devaswom-minister-visits-sabarimala-amid-bjp-protests-pilgrim-woes-draws-flak/article71857401.ece",
@@ -117,12 +123,6 @@
    "title": "BJP leader booked for posting ‘bomb-making video’ on Facebook",
    "link": "https://www.thehindu.com/news/national/kerala/bjp-leader-booked-for-posting-bomb-making-video-on-facebook/article71853606.ece",
    "published": "2026-12-24T20:21:02+05:30",
-   "source": "The Hindu"
-  },
-  {
-   "title": "Captain of MSC Elsa 3 allowed to return home",
-   "link": "https://www.thehindu.com/news/national/kerala/captain-of-msc-elsa-3-allowed-to-return-home/article71852102.ece",
-   "published": "2026-12-24T20:15:25+05:30",
    "source": "The Hindu"
   }
  ]

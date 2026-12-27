@@ -1,10 +1,16 @@
 {
  "endpoint": "news/kerala",
  "description": "Latest 20 Kerala headlines from The Hindu RSS, with links back to the source",
- "generated_at": "2026-12-27 03:38:54 IST",
+ "generated_at": "2026-12-27 11:36:28 IST",
  "source": "The Hindu Kerala RSS (thehindu.com), headlines and links only",
  "count": 20,
  "data": [
+  {
+   "title": "Cochin Carnival: curbs on traffic to Fort Kochi",
+   "link": "https://www.thehindu.com/news/national/kerala/cochin-carnival-curbs-on-traffic-to-fort-kochi/article71860142.ece",
+   "published": "2026-12-27T02:21:47+05:30",
+   "source": "The Hindu"
+  },
   {
    "title": "Man, daughter drown in Wayanad river",
    "link": "https://www.thehindu.com/news/national/kerala/man-daughter-drown-in-wayanad-river/article71860105.ece",
@@ -18,6 +24,24 @@
    "source": "The Hindu"
   },
   {
+   "title": "Kochi Mayor alleges political bias in cleanliness rankings; Opposition blames UDF council for city’s slide",
+   "link": "https://www.thehindu.com/news/national/kerala/kochi-mayor-alleges-political-bias-in-cleanliness-rankings-opposition-blames-udf-council-for-citys-slide/article71859182.ece",
+   "published": "2026-12-27T01:23:13+05:30",
+   "source": "The Hindu"
+  },
+  {
+   "title": "A year into its tenure, UDF council claims gains in civic services, financial management",
+   "link": "https://www.thehindu.com/news/national/kerala/a-year-into-its-tenure-udf-council-claims-gains-in-civic-services-financial-management/article71859046.ece",
+   "published": "2026-12-27T01:20:11+05:30",
+   "source": "The Hindu"
+  },
+  {
+   "title": "LDF, BJP give Kochi Corpn.’s UDF council zero marks for first year in office",
+   "link": "https://www.thehindu.com/news/national/kerala/ldf-bjp-give-kochi-corpns-udf-council-zero-marks-for-first-year-in-office/article71859041.ece",
+   "published": "2026-12-27T01:18:02+05:30",
+   "source": "The Hindu"
+  },
+  {
    "title": "Veteran Congress leader V.S. Vijayaraghavan passes away",
    "link": "https://www.thehindu.com/news/national/kerala/veteran-congress-leader-vs-vijayaraghavan-passes-away/article71860141.ece",
    "published": "2026-12-26T23:55:45+05:30",
@@ -27,6 +51,12 @@
    "title": "Customs seize gold worth ₹65.59 lakh from two passengers at Thiruvananthapuram airport",
    "link": "https://www.thehindu.com/news/national/kerala/customs-seize-gold-worth-6559-lakh-from-two-passengers-at-thiruvananthapuram-airport/article71860175.ece",
    "published": "2026-12-26T23:50:54+05:30",
+   "source": "The Hindu"
+  },
+  {
+   "title": "Food, craft, culture, enterprise take centre stage at Saras mela",
+   "link": "https://www.thehindu.com/news/national/kerala/food-craft-culture-enterprise-take-centre-stage-at-saras-mela/article71859436.ece",
+   "published": "2026-12-26T23:21:54+05:30",
    "source": "The Hindu"
   },
   {
@@ -93,36 +123,6 @@
    "title": "Local body representatives’ honoraria to go up by 60% from Jan. 1 in Keralam",
    "link": "https://www.thehindu.com/news/national/kerala/local-body-representatives-honoraria-to-go-up-by-60-from-jan-1-in-keralam/article71859684.ece",
    "published": "2026-12-26T20:29:13+05:30",
-   "source": "The Hindu"
-  },
-  {
-   "title": "Two Sabarimala pilgrims rescued after falling into gorge in forest",
-   "link": "https://www.thehindu.com/news/national/kerala/two-sabarimala-pilgrims-rescued-after-falling-into-gorge-in-forest/article71859523.ece",
-   "published": "2026-12-26T20:28:38+05:30",
-   "source": "The Hindu"
-  },
-  {
-   "title": "Keralam’s Congress leaders express displeasure over ADGP Ajithkumar’s reinstatement",
-   "link": "https://www.thehindu.com/news/national/kerala/keralams-congress-leaders-express-displeasure-over-adgp-ajithkumars-reinstatement/article71859365.ece",
-   "published": "2026-12-26T20:22:30+05:30",
-   "source": "The Hindu"
-  },
-  {
-   "title": "One more held in Peringottukurissi robbery case",
-   "link": "https://www.thehindu.com/news/national/kerala/one-more-held-in-peringottukurissi-robbery-case/article71859536.ece",
-   "published": "2026-12-26T20:19:12+05:30",
-   "source": "The Hindu"
-  },
-  {
-   "title": "Tribal art centre to be set up in Attappady",
-   "link": "https://www.thehindu.com/news/national/kerala/tribal-art-centre-to-be-set-up-in-attappady/article71859533.ece",
-   "published": "2026-12-26T19:58:21+05:30",
-   "source": "The Hindu"
-  },
-  {
-   "title": "IISER Thiruvananthapuram emerges joint winner at Inter-INCI Cultural Meet",
-   "link": "https://www.thehindu.com/news/national/kerala/iiser-thiruvananthapuram-emerges-joint-winner-at-inter-inci-cultural-meet/article71859423.ece",
-   "published": "2026-12-26T19:53:16+05:30",
    "source": "The Hindu"
   }
  ]

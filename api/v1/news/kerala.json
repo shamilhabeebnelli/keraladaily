@@ -1,10 +1,46 @@
 {
  "endpoint": "news/kerala",
  "description": "Latest 20 Kerala headlines from The Hindu RSS, with links back to the source",
- "generated_at": "2026-12-27 11:36:28 IST",
+ "generated_at": "2026-12-27 19:12:43 IST",
  "source": "The Hindu Kerala RSS (thehindu.com), headlines and links only",
  "count": 20,
  "data": [
+  {
+   "title": "Keralam Devaswom Minister suggests widening Sabarimala’s holy steps; retracts criticism of police",
+   "link": "https://www.thehindu.com/news/national/kerala/keralam-devaswom-minister-suggests-widening-sabarimalas-holy-steps-retracts-criticism-of-police/article71861699.ece",
+   "published": "2026-12-27T18:36:51+05:30",
+   "source": "The Hindu"
+  },
+  {
+   "title": "CPI(M) slams Centre for denying Keralam MPs permission to visit Lakshadweep",
+   "link": "https://www.thehindu.com/news/national/kerala/cpim-slams-centre-for-denying-keralam-mps-permission-to-visit-lakshadweep/article71861774.ece",
+   "published": "2026-12-27T18:25:19+05:30",
+   "source": "The Hindu"
+  },
+  {
+   "title": "Keralam CM V.D. Satheesan under fire from Congress workers for attending family wedding of lawyer accused of hatemongering",
+   "link": "https://www.thehindu.com/news/national/kerala/keralam-cm-vd-satheesan-under-fire-from-congress-workers-for-attending-family-wedding-of-lawyer-accused-of-hatemongering/article71861612.ece",
+   "published": "2026-12-27T17:42:27+05:30",
+   "source": "The Hindu"
+  },
+  {
+   "title": "Congress divided over Keralam government’s decision to reinstate ADGP M.R. Ajith Kumar; Sudheeran demands rollback",
+   "link": "https://www.thehindu.com/news/national/kerala/congress-divided-over-keralam-governments-decision-to-reinstate-adgp-mr-ajith-kumar-sudheeran-demands-rollback/article71861576.ece",
+   "published": "2026-12-27T14:51:15+05:30",
+   "source": "The Hindu"
+  },
+  {
+   "title": "Four men arrested after police raid alleged swingers’ party in Aluva in Keralam’s Ernakulam dist.",
+   "link": "https://www.thehindu.com/news/national/kerala/four-men-arrested-in-aluva-after-police-raid-alleged-sex-party/article71861427.ece",
+   "published": "2026-12-27T12:18:49+05:30",
+   "source": "The Hindu"
+  },
+  {
+   "title": "Nearly 3 kg MDMA seized from Kottakkal in Keralam; Chennai native held",
+   "link": "https://www.thehindu.com/news/national/kerala/nearly-3-kg-mdma-seized-from-kottakkal-in-keralam-chennai-native-held/article71861360.ece",
+   "published": "2026-12-27T11:40:09+05:30",
+   "source": "The Hindu"
+  },
   {
    "title": "Cochin Carnival: curbs on traffic to Fort Kochi",
    "link": "https://www.thehindu.com/news/national/kerala/cochin-carnival-curbs-on-traffic-to-fort-kochi/article71860142.ece",
@@ -87,42 +123,6 @@
    "title": "Case against temple functionaries at Puthiyappa in Kozhikode as 10 people injured during fireworks",
    "link": "https://www.thehindu.com/news/national/kerala/case-against-temple-functionaries-at-puthiyappa-in-kozhikode-as-10-people-injured-during-fireworks/article71859643.ece",
    "published": "2026-12-26T21:03:11+05:30",
-   "source": "The Hindu"
-  },
-  {
-   "title": "Havoc on holy hillock: Sabarimala pilgrimage hit by rush, gaps in coordination",
-   "link": "https://www.thehindu.com/news/national/kerala/havoc-at-hillock-sabarimala-pilgrimage-hit-by-rush-gaps-in-coordination/article71852683.ece",
-   "published": "2026-12-26T20:59:50+05:30",
-   "source": "The Hindu"
-  },
-  {
-   "title": "Foreign medical graduates in Keralam claim denial of stipend despite High Court order",
-   "link": "https://www.thehindu.com/news/national/kerala/foreign-medical-graduates-in-keralam-claim-denial-of-stipend-despite-high-court-order/article71859392.ece",
-   "published": "2026-12-26T20:55:17+05:30",
-   "source": "The Hindu"
-  },
-  {
-   "title": "Chintha Jerome demands probe into errors in B. Ashok’s thesis",
-   "link": "https://www.thehindu.com/news/national/kerala/chintha-jerome-demands-probe-into-errors-in-b-ashoks-thesis/article71859590.ece",
-   "published": "2026-12-26T20:45:10+05:30",
-   "source": "The Hindu"
-  },
-  {
-   "title": "Uncertainty over Nimisha Priya’s fate resurfaces as Yemeni family rejects reports of blood money deal",
-   "link": "https://www.thehindu.com/news/national/kerala/uncertainty-over-nimisha-priyas-fate-resurfaces-with-yemeni-family-rejects-reports-of-blood-money-deal/article71858456.ece",
-   "published": "2026-12-26T20:29:54+05:30",
-   "source": "The Hindu"
-  },
-  {
-   "title": "Two Kochi youths arrested after video of alleged drinking while riding goes viral",
-   "link": "https://www.thehindu.com/news/national/kerala/two-kochi-youths-arrested-after-video-of-alleged-drinking-while-riding-goes-viral/article71859375.ece",
-   "published": "2026-12-26T20:29:27+05:30",
-   "source": "The Hindu"
-  },
-  {
-   "title": "Local body representatives’ honoraria to go up by 60% from Jan. 1 in Keralam",
-   "link": "https://www.thehindu.com/news/national/kerala/local-body-representatives-honoraria-to-go-up-by-60-from-jan-1-in-keralam/article71859684.ece",
-   "published": "2026-12-26T20:29:13+05:30",
    "source": "The Hindu"
   }
  ]

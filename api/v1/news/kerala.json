@@ -1,10 +1,58 @@
 {
  "endpoint": "news/kerala",
  "description": "Latest 20 Kerala headlines from The Hindu RSS, with links back to the source",
- "generated_at": "2026-12-28 04:00:36 IST",
+ "generated_at": "2026-12-28 12:32:15 IST",
  "source": "The Hindu Kerala RSS (thehindu.com), headlines and links only",
  "count": 20,
  "data": [
+  {
+   "title": "Tremors reported in southern parts of Keralam’s Kasaragod; no damage",
+   "link": "https://www.thehindu.com/news/national/kerala/tremors-reported-in-southern-parts-of-keralamss-kasaragod-no-damage/article71864211.ece",
+   "published": "2026-12-28T12:22:13+05:30",
+   "source": "The Hindu"
+  },
+  {
+   "title": "Youth Congress, DYFI file complaints against BJP leader over defamatory post allegedly celebrating death of TDB chief K. Jayakumar",
+   "link": "https://www.thehindu.com/news/national/kerala/youth-congress-dyfi-file-complaints-against-bjp-leader-over-defamatory-post-allegedly-celebrating-death-of-tdb-chief-k-jayakumar/article71864167.ece",
+   "published": "2026-12-28T11:48:40+05:30",
+   "source": "The Hindu"
+  },
+  {
+   "title": "A mixed bag for Keralam’s coastal people, but Mission Samudra unites them in unease",
+   "link": "https://www.thehindu.com/news/national/kerala/a-mixed-bag-for-keralams-coastal-people-but-mission-samudra-unites-them-in-unease/article71861708.ece",
+   "published": "2026-12-28T11:31:36+05:30",
+   "source": "The Hindu"
+  },
+  {
+   "title": "Veteran Malayalam film producer Siyad Koker dies",
+   "link": "https://www.thehindu.com/news/national/kerala/veteran-malayalam-film-producer-siyad-koker-dies/article71863837.ece",
+   "published": "2026-12-28T11:00:34+05:30",
+   "source": "The Hindu"
+  },
+  {
+   "title": "Two arrested for allegedly sexually harassing UK tourist in Keralam",
+   "link": "https://www.thehindu.com/news/national/kerala/two-arrested-for-allegedly-sexually-harassing-uk-tourist-in-keralam/article71863984.ece",
+   "published": "2026-12-28T10:28:09+05:30",
+   "source": "The Hindu"
+  },
+  {
+   "title": "Organ donation in Keralam gives five patients a new lease of life",
+   "link": "https://www.thehindu.com/news/national/kerala/organ-donation-gives-five-patients-a-new-lease-of-life/article71862360.ece",
+   "published": "2026-12-28T10:08:50+05:30",
+   "source": "The Hindu"
+  },
+  {
+   "title": "TDB president K. Jayakumar dies following collapse at Sabarimala",
+   "link": "https://www.thehindu.com/news/national/kerala/tdb-president-k-jayakumar-dies-update-collapsing-at-sabarimala-hills/article71862695.ece",
+   "published": "2026-12-28T09:15:43+05:30",
+   "source": "The Hindu"
+  },
+  {
+   "title": "K. Jayakumar (1952-2026) — a devotee until the last breath and a lyricist of soul-stirring melodies",
+   "link": "https://www.thehindu.com/news/national/kerala/k-jayakumar-a-devotee-until-the-last-breath-and-a-lyricist-of-soul-stirring-melodies/article71862987.ece",
+   "published": "2026-12-28T09:14:24+05:30",
+   "source": "The Hindu"
+  },
   {
    "title": "K. Jayakumar wore many hats with elan",
    "link": "https://www.thehindu.com/news/national/kerala/k-jayakumar-wore-many-hats-with-elan/article71862924.ece",
@@ -24,21 +72,33 @@
    "source": "The Hindu"
   },
   {
-   "title": "K. Jayakumar, a devotee until the last breath and a lyricist of soul-stirring melodies",
-   "link": "https://www.thehindu.com/news/national/kerala/k-jayakumar-a-devotee-until-the-last-breath-and-a-lyricist-of-soul-stirring-melodies/article71862987.ece",
-   "published": "2026-12-28T01:32:11+05:30",
+   "title": "Fresh dog attacks spur local bodies in Ernakulam to step up population control efforts",
+   "link": "https://www.thehindu.com/news/national/kerala/local-bodies-in-ernakulam-step-up-efforts-to-curb-street-dog-population-amid-fresh-attacks/article71861552.ece",
+   "published": "2026-12-28T01:15:47+05:30",
    "source": "The Hindu"
   },
   {
-   "title": "TDB president K. Jayakumar dies following collapse at Sabarimala",
-   "link": "https://www.thehindu.com/news/national/kerala/tdb-president-k-jayakumar-dies-update-collapsing-at-sabarimala-hills/article71862695.ece",
-   "published": "2026-12-28T01:00:46+05:30",
+   "title": "Poonoor river in Kozhikode set for new lease of life",
+   "link": "https://www.thehindu.com/news/national/kerala/poonoor-river-in-kozhikode-set-for-new-lease-of-life/article71861822.ece",
+   "published": "2026-12-28T00:21:55+05:30",
    "source": "The Hindu"
   },
   {
    "title": "Girl dies after falling into uncovered well in Kasaragod",
    "link": "https://www.thehindu.com/news/national/kerala/girl-dies-after-falling-into-uncovered-well-in-kasaragod/article71861899.ece",
    "published": "2026-12-28T00:19:35+05:30",
+   "source": "The Hindu"
+  },
+  {
+   "title": "Wisdom Islamic Organisation accuses Satheesan of taking soft stand on communalism",
+   "link": "https://www.thehindu.com/news/national/kerala/wisdom-islamic-organisation-accuses-satheesan-of-taking-soft-stand-on-communalism/article71861982.ece",
+   "published": "2026-12-28T00:18:48+05:30",
+   "source": "The Hindu"
+  },
+  {
+   "title": "Women-led enterprises, tribal art draw crowds to Kudumbashree Saras Mela",
+   "link": "https://www.thehindu.com/news/national/kerala/women-led-enterprises-tribal-art-draw-crowds-to-kudumbashree-saras-mela/article71862436.ece",
+   "published": "2026-12-28T00:17:05+05:30",
    "source": "The Hindu"
   },
   {
@@ -63,66 +123,6 @@
    "title": "Congress divided over Keralam government’s decision to reinstate ADGP M.R. Ajith Kumar; Sudheeran demands rollback",
    "link": "https://www.thehindu.com/news/national/kerala/congress-divided-over-keralam-governments-decision-to-reinstate-adgp-mr-ajith-kumar-sudheeran-demands-rollback/article71861576.ece",
    "published": "2026-12-27T21:04:32+05:30",
-   "source": "The Hindu"
-  },
-  {
-   "title": "Thousands bid farewell to veteran Congress leader V.S. Vijayaraghavan",
-   "link": "https://www.thehindu.com/news/national/kerala/thousands-bid-farewell-to-veteran-congress-leader-vs-vijayaraghavan/article71862144.ece",
-   "published": "2026-12-27T20:55:35+05:30",
-   "source": "The Hindu"
-  },
-  {
-   "title": "Swaralaya festival draws crowds to Rapadi, honours the Dhananjayans",
-   "link": "https://www.thehindu.com/news/national/kerala/swaralaya-festival-draws-crowds-to-rapadi-honours-the-dhananjayans/article71862264.ece",
-   "published": "2026-12-27T20:42:38+05:30",
-   "source": "The Hindu"
-  },
-  {
-   "title": "Eight students injured as speeding car rams into group in Kasaragod",
-   "link": "https://www.thehindu.com/news/national/kerala/eight-students-injured-as-speeding-car-rams-into-group-in-kasaragod/article71861586.ece",
-   "published": "2026-12-27T20:41:15+05:30",
-   "source": "The Hindu"
-  },
-  {
-   "title": "Organ donation gives five patients a new lease of life",
-   "link": "https://www.thehindu.com/news/national/kerala/organ-donation-gives-five-patients-a-new-lease-of-life/article71862360.ece",
-   "published": "2026-12-27T20:37:04+05:30",
-   "source": "The Hindu"
-  },
-  {
-   "title": "‘Poopoli 2027’ to bloom at Ambalavayal from December 29",
-   "link": "https://www.thehindu.com/news/national/kerala/poopoli-2027-to-bloom-at-ambalavayal-from-december-29/article71862430.ece",
-   "published": "2026-12-27T20:34:07+05:30",
-   "source": "The Hindu"
-  },
-  {
-   "title": "Wayanad in Keralam gears up for 20-day floral extravaganza",
-   "link": "https://www.thehindu.com/news/national/kerala/wayanad-in-keralam-gears-up-for-20-day-floral-extravaganza/article71862082.ece",
-   "published": "2026-12-27T20:21:29+05:30",
-   "source": "The Hindu"
-  },
-  {
-   "title": "Modified scooters for 156 persons with disabilities in Malappuram",
-   "link": "https://www.thehindu.com/news/national/kerala/modified-scooters-for-156-persons-with-disabilities-in-malappuram/article71862042.ece",
-   "published": "2026-12-27T20:18:02+05:30",
-   "source": "The Hindu"
-  },
-  {
-   "title": "More than 15,000 Santas paint Thrissur red in a spectacular Buon Natale celebration",
-   "link": "https://www.thehindu.com/news/national/kerala/more-than-15000-santas-paint-thrissur-red-in-a-spectacular-buon-natale-celebration/article71862226.ece",
-   "published": "2026-12-27T20:16:51+05:30",
-   "source": "The Hindu"
-  },
-  {
-   "title": "NIT-C proposes weekly meditation sessions for police officers",
-   "link": "https://www.thehindu.com/news/national/kerala/nit-c-proposes-weekly-meditation-sessions-for-police-officers/article71861860.ece",
-   "published": "2026-12-27T19:42:33+05:30",
-   "source": "The Hindu"
-  },
-  {
-   "title": "Fresh application for fireworks display rejected after accident at Kozhikode temple",
-   "link": "https://www.thehindu.com/news/national/kerala/fresh-application-for-fireworks-display-rejected-after-accident-at-kozhikode-temple/article71861748.ece",
-   "published": "2026-12-27T19:36:40+05:30",
    "source": "The Hindu"
   }
  ]

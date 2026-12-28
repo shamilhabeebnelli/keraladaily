@@ -1,128 +1,128 @@
 {
  "endpoint": "news/kerala",
  "description": "Latest 20 Kerala headlines from The Hindu RSS, with links back to the source",
- "generated_at": "2026-12-28 12:32:15 IST",
+ "generated_at": "2026-12-29 04:16:49 IST",
  "source": "The Hindu Kerala RSS (thehindu.com), headlines and links only",
  "count": 20,
  "data": [
   {
-   "title": "Tremors reported in southern parts of Keralam’s Kasaragod; no damage",
-   "link": "https://www.thehindu.com/news/national/kerala/tremors-reported-in-southern-parts-of-keralamss-kasaragod-no-damage/article71864211.ece",
-   "published": "2026-12-28T12:22:13+05:30",
+   "title": "Forest dept. steps up vigil after leopard sighting report at Panunda in Kannur",
+   "link": "https://www.thehindu.com/news/national/kerala/forest-dept-steps-up-vigil-after-leopard-sighting-report-at-panunda-in-kannur/article71865920.ece",
+   "published": "2026-12-29T01:46:24+05:30",
    "source": "The Hindu"
   },
   {
-   "title": "Youth Congress, DYFI file complaints against BJP leader over defamatory post allegedly celebrating death of TDB chief K. Jayakumar",
-   "link": "https://www.thehindu.com/news/national/kerala/youth-congress-dyfi-file-complaints-against-bjp-leader-over-defamatory-post-allegedly-celebrating-death-of-tdb-chief-k-jayakumar/article71864167.ece",
-   "published": "2026-12-28T11:48:40+05:30",
+   "title": "Bar hotels in Kochi asked to arrange drivers to prevent drunk driving during New Year celebrations",
+   "link": "https://www.thehindu.com/news/national/kerala/bar-hotels-in-kochi-asked-to-arrange-drivers-to-prevent-drunk-driving-during-new-year-celebrations/article71866403.ece",
+   "published": "2026-12-29T01:43:37+05:30",
    "source": "The Hindu"
   },
   {
-   "title": "A mixed bag for Keralam’s coastal people, but Mission Samudra unites them in unease",
-   "link": "https://www.thehindu.com/news/national/kerala/a-mixed-bag-for-keralams-coastal-people-but-mission-samudra-unites-them-in-unease/article71861708.ece",
-   "published": "2026-12-28T11:31:36+05:30",
+   "title": "Side-wheel scooters to give persons with disabilities greater mobility",
+   "link": "https://www.thehindu.com/news/national/kerala/side-wheel-scooters-to-give-persons-with-disabilities-greater-mobility/article71864788.ece",
+   "published": "2026-12-29T01:37:56+05:30",
    "source": "The Hindu"
   },
   {
-   "title": "Veteran Malayalam film producer Siyad Koker dies",
-   "link": "https://www.thehindu.com/news/national/kerala/veteran-malayalam-film-producer-siyad-koker-dies/article71863837.ece",
-   "published": "2026-12-28T11:00:34+05:30",
+   "title": "Political blame game erupts over ‘fatal duress’ faced by K. Jayakumar",
+   "link": "https://www.thehindu.com/news/national/kerala/political-blame-game-erupts-over-fatal-duress-faced-by-k-jayakumar/article71865698.ece",
+   "published": "2026-12-29T01:35:20+05:30",
    "source": "The Hindu"
   },
   {
-   "title": "Two arrested for allegedly sexually harassing UK tourist in Keralam",
-   "link": "https://www.thehindu.com/news/national/kerala/two-arrested-for-allegedly-sexually-harassing-uk-tourist-in-keralam/article71863984.ece",
-   "published": "2026-12-28T10:28:09+05:30",
+   "title": "Demand to ease traffic congestion, augment ferry services to West Kochi amid festive rush",
+   "link": "https://www.thehindu.com/news/national/kerala/demand-to-clear-road-bottlenecks-deploy-more-ferries-to-west-kochi-amid-festive-rush/article71864970.ece",
+   "published": "2026-12-29T01:33:17+05:30",
    "source": "The Hindu"
   },
   {
-   "title": "Organ donation in Keralam gives five patients a new lease of life",
-   "link": "https://www.thehindu.com/news/national/kerala/organ-donation-gives-five-patients-a-new-lease-of-life/article71862360.ece",
-   "published": "2026-12-28T10:08:50+05:30",
+   "title": "45 deaths, 243 heart attacks this season: Why Sabarimala’s steep climbs and long queues are raising cardiac risks",
+   "link": "https://www.thehindu.com/news/national/kerala/45-deaths-243-heart-attacks-this-season-why-sabarimalas-steep-climbs-and-long-queues-are-raising-cardiac-risks/article71864493.ece",
+   "published": "2026-12-29T00:53:36+05:30",
    "source": "The Hindu"
   },
   {
-   "title": "TDB president K. Jayakumar dies following collapse at Sabarimala",
-   "link": "https://www.thehindu.com/news/national/kerala/tdb-president-k-jayakumar-dies-update-collapsing-at-sabarimala-hills/article71862695.ece",
-   "published": "2026-12-28T09:15:43+05:30",
+   "title": "Dedicated land acquisition unit sanctioned for Vizhinjam port",
+   "link": "https://www.thehindu.com/news/national/kerala/dedicated-land-acquisition-unit-sanctioned-for-vizhinjam-port/article71865159.ece",
+   "published": "2026-12-29T00:52:21+05:30",
    "source": "The Hindu"
   },
   {
-   "title": "K. Jayakumar (1952-2026) — a devotee until the last breath and a lyricist of soul-stirring melodies",
-   "link": "https://www.thehindu.com/news/national/kerala/k-jayakumar-a-devotee-until-the-last-breath-and-a-lyricist-of-soul-stirring-melodies/article71862987.ece",
-   "published": "2026-12-28T09:14:24+05:30",
+   "title": "Dengue cases remain high in Ernakulam beyond peak season as weather patterns shift",
+   "link": "https://www.thehindu.com/news/national/kerala/ernakulam-continues-to-grapple-with-high-number-of-dengue-cases/article71864966.ece",
+   "published": "2026-12-29T00:47:36+05:30",
    "source": "The Hindu"
   },
   {
-   "title": "K. Jayakumar wore many hats with elan",
-   "link": "https://www.thehindu.com/news/national/kerala/k-jayakumar-wore-many-hats-with-elan/article71862924.ece",
-   "published": "2026-12-28T02:23:26+05:30",
+   "title": "Keralam government appoints ADGP Ajith Kumar as head of PSC internal Vigilance wing",
+   "link": "https://www.thehindu.com/news/national/kerala/keralam-government-appoints-adgp-ajith-kumar-as-head-of-psc-internal-vigilance-wing/article71866125.ece",
+   "published": "2026-12-29T00:11:36+05:30",
    "source": "The Hindu"
   },
   {
-   "title": "Police, child protection unit told to step up vigil against children seeking alms in Kozhikode",
-   "link": "https://www.thehindu.com/news/national/kerala/police-child-protection-unit-told-to-step-up-vigil-against-children-seeking-alms-in-kozhikode/article71862303.ece",
-   "published": "2026-12-28T01:42:31+05:30",
+   "title": "Toofan play to combat drug abuse",
+   "link": "https://www.thehindu.com/news/national/kerala/toofan-play-to-combat-drug-abuse/article71866429.ece",
+   "published": "2026-12-28T23:34:49+05:30",
    "source": "The Hindu"
   },
   {
-   "title": "Worsening traffic woes revive demand for four-lane road linking NH Bypass with Infopark",
-   "link": "https://www.thehindu.com/news/national/kerala/demand-for-four-lane-road-linking-nh-66-bypass-with-infopark-in-kochi-gathers-momentum/article71862367.ece",
-   "published": "2026-12-28T01:39:43+05:30",
+   "title": "Evergreen melodies, Shiva’s cosmic dance enthral audience at Rapadi",
+   "link": "https://www.thehindu.com/news/national/kerala/evergreen-melodies-shivas-cosmic-dance-enthral-audience-at-rapadi/article71864793.ece",
+   "published": "2026-12-28T22:31:59+05:30",
    "source": "The Hindu"
   },
   {
-   "title": "Fresh dog attacks spur local bodies in Ernakulam to step up population control efforts",
-   "link": "https://www.thehindu.com/news/national/kerala/local-bodies-in-ernakulam-step-up-efforts-to-curb-street-dog-population-amid-fresh-attacks/article71861552.ece",
-   "published": "2026-12-28T01:15:47+05:30",
+   "title": "Fault lines in UDF grow sharper after ADGP Ajith Kumar’s reinstatement",
+   "link": "https://www.thehindu.com/news/national/kerala/fault-lines-in-udf-grow-sharper-after-adgp-ajith-kumars-reinstatement/article71866031.ece",
+   "published": "2026-12-28T22:08:38+05:30",
    "source": "The Hindu"
   },
   {
-   "title": "Poonoor river in Kozhikode set for new lease of life",
-   "link": "https://www.thehindu.com/news/national/kerala/poonoor-river-in-kozhikode-set-for-new-lease-of-life/article71861822.ece",
-   "published": "2026-12-28T00:21:55+05:30",
+   "title": "Tributes pour in for K. Jayakumar",
+   "link": "https://www.thehindu.com/news/national/kerala/tributes-pour-in-for-k-jayakumar/article71865792.ece",
+   "published": "2026-12-28T21:20:49+05:30",
    "source": "The Hindu"
   },
   {
-   "title": "Girl dies after falling into uncovered well in Kasaragod",
-   "link": "https://www.thehindu.com/news/national/kerala/girl-dies-after-falling-into-uncovered-well-in-kasaragod/article71861899.ece",
-   "published": "2026-12-28T00:19:35+05:30",
+   "title": "Congress supporters protest against M.R. Ajith Kumar’s reinstatement at party event in Alappuzha",
+   "link": "https://www.thehindu.com/news/national/kerala/congress-supporters-protest-against-mr-ajith-kumars-reinstatement-at-party-event-in-alappuzha/article71866001.ece",
+   "published": "2026-12-28T21:19:32+05:30",
    "source": "The Hindu"
   },
   {
-   "title": "Wisdom Islamic Organisation accuses Satheesan of taking soft stand on communalism",
-   "link": "https://www.thehindu.com/news/national/kerala/wisdom-islamic-organisation-accuses-satheesan-of-taking-soft-stand-on-communalism/article71861982.ece",
-   "published": "2026-12-28T00:18:48+05:30",
+   "title": "Police step up surveillance at Kozhikode beaches over alleged use of children for beggary",
+   "link": "https://www.thehindu.com/news/national/kerala/police-step-up-surveillance-at-kozhikode-beaches-over-alleged-use-of-children-for-beggary/article71864994.ece",
+   "published": "2026-12-28T21:02:42+05:30",
    "source": "The Hindu"
   },
   {
-   "title": "Women-led enterprises, tribal art draw crowds to Kudumbashree Saras Mela",
-   "link": "https://www.thehindu.com/news/national/kerala/women-led-enterprises-tribal-art-draw-crowds-to-kudumbashree-saras-mela/article71862436.ece",
-   "published": "2026-12-28T00:17:05+05:30",
+   "title": "Girish Kasaravalli to head Kerala State Film Award Jury",
+   "link": "https://www.thehindu.com/news/national/kerala/girish-kasaravalli-to-head-kerala-state-film-award-jury/article71865865.ece",
+   "published": "2026-12-28T20:55:22+05:30",
    "source": "The Hindu"
   },
   {
-   "title": "Magistrate denies transit warrant to MP police for Kumbh Mela viral star’s partner",
-   "link": "https://www.thehindu.com/news/national/kerala/magistrate-denies-transit-warrant-to-mp-police-for-kumbh-mela-viral-stars-partner/article71862780.ece",
-   "published": "2026-12-27T22:19:44+05:30",
+   "title": "Centre should not destroy Lakshadweep to protect corporate interests, says Sadikali Shihab Thangal",
+   "link": "https://www.thehindu.com/news/national/kerala/centre-should-not-destroy-lakshadweep-to-protect-corporate-interests-says-sadikali-shihab-thangal/article71865670.ece",
+   "published": "2026-12-28T20:36:23+05:30",
    "source": "The Hindu"
   },
   {
-   "title": "Autorickshaw, taxi fares set to go up in Keralam",
-   "link": "https://www.thehindu.com/news/national/kerala/autorickshaw-taxi-fares-to-go-up-in-keralam-from-january-1/article71862547.ece",
-   "published": "2026-12-27T21:37:14+05:30",
+   "title": "Kumbh Mela woman yet to respond to police notice after partner’s arrest",
+   "link": "https://www.thehindu.com/news/national/kerala/kumbh-mela-woman-yet-to-respond-to-police-notice-after-partners-arrest/article71864952.ece",
+   "published": "2026-12-28T20:33:29+05:30",
    "source": "The Hindu"
   },
   {
-   "title": "Sabarimala Mandalam pilgrimage season concludes, temple to reopen on December  30 for Makaravilakku",
-   "link": "https://www.thehindu.com/news/national/kerala/sabarimala-mandalam-pilgrimage-season-concludes-temple-to-reopen-on-december-30-for-makaravilakku/article71862501.ece",
-   "published": "2026-12-27T21:18:37+05:30",
+   "title": "Family seeks comprehensive probe into death of 19-year-old youth",
+   "link": "https://www.thehindu.com/news/national/kerala/family-seeks-comprehensive-probe-into-death-of-19-year-old-youth/article71864903.ece",
+   "published": "2026-12-28T20:29:52+05:30",
    "source": "The Hindu"
   },
   {
-   "title": "Congress divided over Keralam government’s decision to reinstate ADGP M.R. Ajith Kumar; Sudheeran demands rollback",
-   "link": "https://www.thehindu.com/news/national/kerala/congress-divided-over-keralam-governments-decision-to-reinstate-adgp-mr-ajith-kumar-sudheeran-demands-rollback/article71861576.ece",
-   "published": "2026-12-27T21:04:32+05:30",
+   "title": "‘Kai-Olam’ fest to showcase Kaippurathupalam’s tourism potential",
+   "link": "https://www.thehindu.com/news/national/kerala/kai-olam-fest-to-showcase-kaippurathupalams-tourism-potential/article71864844.ece",
+   "published": "2026-12-28T20:15:30+05:30",
    "source": "The Hindu"
   }
  ]

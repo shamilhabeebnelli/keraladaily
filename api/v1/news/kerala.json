@@ -1,128 +1,128 @@
 {
  "endpoint": "news/kerala",
  "description": "Latest 20 Kerala headlines from The Hindu RSS, with links back to the source",
- "generated_at": "2026-12-30 12:24:02 IST",
+ "generated_at": "2026-12-31 01:15:35 IST",
  "source": "The Hindu Kerala RSS (thehindu.com), headlines and links only",
  "count": 20,
  "data": [
   {
-   "title": "When Fort Kochi’s viral Christmas tree glows blue with more than 200,000 lights",
-   "link": "https://www.thehindu.com/life-and-style/when-fort-kochis-viral-christmas-tree-glows-blue-with-more-than-200000-lights/article71868357.ece",
-   "published": "2026-12-30T12:11:03+05:30",
+   "title": "CPI(M) leader Madhusoodanan arrested over controversial speech, released on bail",
+   "link": "https://www.thehindu.com/news/national/kerala/cpim-leader-madhusoodanan-arrested-over-controversial-speech-released-on-bail/article71873989.ece",
+   "published": "2026-12-31T00:55:16+05:30",
    "source": "The Hindu"
   },
   {
-   "title": "Keralam 2026, the year in review",
-   "link": "https://www.thehindu.com/news/national/kerala/keralam-2026-a-year-in-review/article71871510.ece",
-   "published": "2026-12-30T12:07:59+05:30",
+   "title": "Bird flu: Health department issues alert in Kozhikode",
+   "link": "https://www.thehindu.com/news/national/kerala/bird-flu-health-department-issues-alert-in-kozhikode/article71873112.ece",
+   "published": "2026-12-31T00:47:00+05:30",
    "source": "The Hindu"
   },
   {
-   "title": "How 2026 reshaped Keralam’s Gen Z: protests, AI and migration anxieties",
-   "link": "https://www.thehindu.com/news/national/kerala/how-2026-reshaped-keralams-gen-z-protests-ai-and-migration-anxieties/article71871116.ece",
-   "published": "2026-12-30T11:22:15+05:30",
+   "title": "After 20 years, Rajashree Warrier returns to a waiting audience in Keralam’s Palakkad",
+   "link": "https://www.thehindu.com/news/national/kerala/after-20-years-rajashree-warrier-returns-to-a-waiting-audience-in-keralams-palakkad/article71873256.ece",
+   "published": "2026-12-31T00:37:09+05:30",
    "source": "The Hindu"
   },
   {
-   "title": "Bird flu confirmed in Kozhikode; officials begin containment steps",
-   "link": "https://www.thehindu.com/news/national/kerala/bird-flu-keralam-kozhikode-containment-steps-on-december-30-2026/article71871170.ece",
-   "published": "2026-12-30T10:12:19+05:30",
+   "title": "When an orphanage shaped Mohammed Kassim’s journey through life",
+   "link": "https://www.thehindu.com/news/national/kerala/when-an-orphanage-shaped-mohammed-kassims-journey-through-life/article71872370.ece",
+   "published": "2026-12-30T23:14:46+05:30",
    "source": "The Hindu"
   },
   {
-   "title": "Actor Swasika: ‘My priority has been doing performance-oriented movies’",
-   "link": "https://www.thehindu.com/entertainment/movies/actor-swasika-interview-nooru-saami-karuppu-aakasamlo-oka-tara-irumudi-nikitha-makaali/article71867503.ece",
-   "published": "2026-12-30T09:52:06+05:30",
+   "title": "Muslim Youth League protests in solidarity with Lakshadweep residents",
+   "link": "https://www.thehindu.com/news/national/kerala/muslim-youth-league-protests-in-solidarity-with-lakshadweep-residents/article71873487.ece",
+   "published": "2026-12-30T22:47:21+05:30",
    "source": "The Hindu"
   },
   {
-   "title": "Beach protection measures at Keralam’s Fort Kochi hanging fire",
-   "link": "https://www.thehindu.com/news/national/kerala/beach-protection-measures-at-keralams-fort-kochi-hanging-fire/article71869903.ece",
-   "published": "2026-12-30T01:26:10+05:30",
+   "title": "Govt. pledges support to make Sivagiri Keralam’s largest pilgrimage centre",
+   "link": "https://www.thehindu.com/news/national/kerala/govt-pledges-support-to-make-sivagiri-keralams-largest-pilgrimage-centre/article71873457.ece",
+   "published": "2026-12-30T22:08:47+05:30",
    "source": "The Hindu"
   },
   {
-   "title": "LDF alleges disruption in Kochi Corporation’s bulk waste collection",
-   "link": "https://www.thehindu.com/news/national/kerala/ldf-alleges-disruption-in-kochi-corporations-bulk-waste-collection/article71868728.ece",
-   "published": "2026-12-30T00:57:04+05:30",
+   "title": "Sudheeran could have aired criticisms within party forums, says Sunny Joseph",
+   "link": "https://www.thehindu.com/news/national/kerala/sudheeran-could-have-aired-criticisms-within-party-forums-says-sunny-joseph/article71871771.ece",
+   "published": "2026-12-30T22:01:39+05:30",
    "source": "The Hindu"
   },
   {
-   "title": "Kerala High Court concludes 90-year-old woman’s legal battle to reclaim encroached land in Kannur",
-   "link": "https://www.thehindu.com/news/national/kerala/kerala-high-court-concludes-90-year-old-womans-legal-battle-to-reclaim-encroached-land-in-kannur/article71869506.ece",
-   "published": "2026-12-30T00:50:32+05:30",
+   "title": "Police tighten security, impose traffic curbs in Kozhikode ahead of New Year celebrations",
+   "link": "https://www.thehindu.com/news/national/kerala/police-tighten-security-impose-traffic-curbs-in-kozhikode-ahead-of-new-year-celebrations/article71872270.ece",
+   "published": "2026-12-30T21:55:32+05:30",
    "source": "The Hindu"
   },
   {
-   "title": "Innovation, enterprise and tradition come together at Saras mela",
-   "link": "https://www.thehindu.com/news/national/kerala/innovation-enterprise-and-tradition-come-together-at-saras-mela/article71869326.ece",
-   "published": "2026-12-30T00:15:12+05:30",
+   "title": "Preventive measures stepped up after bird flu hits Kozhikode again",
+   "link": "https://www.thehindu.com/news/national/kerala/preventive-measures-stepped-up-after-bird-flu-hits-kozhikode-again/article71872719.ece",
+   "published": "2026-12-30T21:49:44+05:30",
    "source": "The Hindu"
   },
   {
-   "title": "22 patients sans family support shifted from Medical College to care home in Keralam",
-   "link": "https://www.thehindu.com/news/national/kerala/22-patients-sans-family-support-shifted-from-medical-college-to-care-home-in-keralam/article71870189.ece",
-   "published": "2026-12-30T00:15:11+05:30",
+   "title": "BSNL pensioners’ body holds protest in Thiruvananthapuram",
+   "link": "https://www.thehindu.com/news/national/kerala/bsnl-pensioners-body-holds-protest-in-thiruvananthapuram/article71873509.ece",
+   "published": "2026-12-30T21:42:32+05:30",
    "source": "The Hindu"
   },
   {
-   "title": "‘Poopoli’ flower show opens in Wayanad",
-   "link": "https://www.thehindu.com/news/national/kerala/poopoli-flower-show-opens-in-wayanad/article71869381.ece",
-   "published": "2026-12-30T00:10:56+05:30",
+   "title": "Calicut varsity Syndicate approves ‘Mission ASCENT’ project",
+   "link": "https://www.thehindu.com/news/national/kerala/calicut-varsity-syndicate-approves-mission-ascent-project/article71873381.ece",
+   "published": "2026-12-30T21:37:37+05:30",
    "source": "The Hindu"
   },
   {
-   "title": "Settlement between accused, survivor in POCSO case no ground to quash criminal proceedings: Kerala High Court",
-   "link": "https://www.thehindu.com/news/national/kerala/settlement-between-accused-survivor-in-pocso-case-no-ground-to-quash-criminal-proceedings-kerala-high-court/article71869269.ece",
-   "published": "2026-12-29T23:19:03+05:30",
+   "title": "Online Green Pass for tourists visiting Nelliyampathy from Jan. 1",
+   "link": "https://www.thehindu.com/news/national/kerala/online-green-pass-for-tourists-visiting-nelliyampathy-from-jan-1/article71873282.ece",
+   "published": "2026-12-30T21:36:30+05:30",
    "source": "The Hindu"
   },
   {
-   "title": "Plea in Supreme Court for Sabarimala master plan to contain pilgrim surge",
-   "link": "https://www.thehindu.com/news/national/kerala/plea-in-supreme-court-for-sabarimala-master-plan-to-contain-pilgrim-surge/article71869868.ece",
-   "published": "2026-12-29T23:14:48+05:30",
+   "title": "Ernakulam gears up to host 65th State school arts fest",
+   "link": "https://www.thehindu.com/news/national/kerala/ernakulam-gears-up-to-host-65th-state-school-arts-fest/article71872977.ece",
+   "published": "2026-12-30T21:21:52+05:30",
    "source": "The Hindu"
   },
   {
-   "title": "Keralam govt. approves new Compressed Biogas policy",
-   "link": "https://www.thehindu.com/news/national/kerala/keralam-govt-approves-new-compressed-biogas-policy/article71869079.ece",
-   "published": "2026-12-29T22:50:38+05:30",
+   "title": "Ernakulam MLA urges CM to permit loudspeaker use until midnight on New Year’s eve",
+   "link": "https://www.thehindu.com/news/national/kerala/ernakulam-mla-urges-cm-to-permit-loudspeaker-use-until-midnight-on-new-years-eve/article71873269.ece",
+   "published": "2026-12-30T21:13:16+05:30",
    "source": "The Hindu"
   },
   {
-   "title": "Turning 80, Institution of Engineers (India) -Kerala State Centre seeks to rejuvenate Amayizhanjan canal, end waterlogging in Thiruvananthapuram city",
-   "link": "https://www.thehindu.com/news/cities/Thiruvananthapuram/turning-80-institution-of-engineers-india-kerala-state-centre-seeks-to-rejuvenate-amayizhanjan-canal-end-waterlogging-in-thiruvananthapuram-city/article71869399.ece",
-   "published": "2026-12-29T22:00:08+05:30",
+   "title": "Keralam CM reviews measures for Makaravilakku festival",
+   "link": "https://www.thehindu.com/news/national/kerala/keralam-cm-reviews-measures-for-makaravilakku-festival/article71873377.ece",
+   "published": "2026-12-30T20:59:12+05:30",
    "source": "The Hindu"
   },
   {
-   "title": "AICC sets up eight-member committee led by Deepa Dasmunshi for party-Keralam govt. coordination",
-   "link": "https://www.thehindu.com/news/national/kerala/aicc-sets-up-eight-member-committee-led-by-deepa-dasmunshi-for-party-keralam-govt-coordination/article71869912.ece",
-   "published": "2026-12-29T21:40:34+05:30",
+   "title": "Keralam promotes police officers to ADGP, IG grades",
+   "link": "https://www.thehindu.com/news/national/kerala/keralam-promotes-police-officers-to-adgp-ig-grades/article71873425.ece",
+   "published": "2026-12-30T20:59:08+05:30",
    "source": "The Hindu"
   },
   {
-   "title": "Cardamom market shows positive trend as auctions resume amid El Niño threat",
-   "link": "https://www.thehindu.com/news/national/kerala/cardamom-market-shows-positive-trend-as-auctions-resume-amid-el-nino-threat/article71869699.ece",
-   "published": "2026-12-29T21:27:07+05:30",
+   "title": "Man convicted in Keralam’s Palakkad for killing wife, 2 children; sentence on Thursday",
+   "link": "https://www.thehindu.com/news/national/kerala/man-convicted-in-keralams-palakkad-for-killing-wife-2-children-sentence-on-thursday/article71873331.ece",
+   "published": "2026-12-30T20:51:05+05:30",
    "source": "The Hindu"
   },
   {
-   "title": "Keralam faces double whammy of failed monsoons, harsher summer as it heads into 2027",
-   "link": "https://www.thehindu.com/news/national/kerala/keralam-faces-double-whammy-of-failed-monsoons-harsher-summer-as-it-heads-into-2027/article71869594.ece",
-   "published": "2026-12-29T21:20:01+05:30",
+   "title": "Keralam CM defends attending wedding of son of lawyer accused of hate-mongering",
+   "link": "https://www.thehindu.com/news/national/kerala/keralam-cm-defends-attending-wedding-of-son-of-lawyer-accused-of-hate-mongering/article71873198.ece",
+   "published": "2026-12-30T20:35:16+05:30",
    "source": "The Hindu"
   },
   {
-   "title": "Kannur airport plans expansion with new flights, aviation complex",
-   "link": "https://www.thehindu.com/news/national/kerala/kannur-airport-plans-expansion-with-new-flights-aviation-complex/article71868748.ece",
-   "published": "2026-12-29T21:16:48+05:30",
+   "title": "Sivagiri pilgrimage: Holiday declared on Dec. 31 and January 1 in 6 districts in Keralam",
+   "link": "https://www.thehindu.com/news/national/kerala/sivagiri-pilgrimage-holiday-declared-on-dec-31-and-january-1-in-6-districts-in-keralam/article71873208.ece",
+   "published": "2026-12-30T20:21:46+05:30",
    "source": "The Hindu"
   },
   {
-   "title": "Ensure mobile network for students in Gavi: Kerala State Commission for Protection of Child Rights",
-   "link": "https://www.thehindu.com/news/national/kerala/ensure-mobile-network-for-students-in-gavi-kerala-state-commission-for-protection-of-child-rights/article71869611.ece",
-   "published": "2026-12-29T21:09:33+05:30",
+   "title": "Two held with 24 grams of MDMA in Keralam’s Thiruvananthapuram",
+   "link": "https://www.thehindu.com/news/national/kerala/two-held-with-24-grams-of-mdma/article71873158.ece",
+   "published": "2026-12-30T20:16:00+05:30",
    "source": "The Hindu"
   }
  ]

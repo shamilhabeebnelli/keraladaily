@@ -1,10 +1,52 @@
 {
  "endpoint": "news/kerala",
  "description": "Latest 20 Kerala headlines from The Hindu RSS, with links back to the source",
- "generated_at": "2026-12-30 01:42:54 IST",
+ "generated_at": "2026-12-30 12:24:02 IST",
  "source": "The Hindu Kerala RSS (thehindu.com), headlines and links only",
  "count": 20,
  "data": [
+  {
+   "title": "When Fort Kochi’s viral Christmas tree glows blue with more than 200,000 lights",
+   "link": "https://www.thehindu.com/life-and-style/when-fort-kochis-viral-christmas-tree-glows-blue-with-more-than-200000-lights/article71868357.ece",
+   "published": "2026-12-30T12:11:03+05:30",
+   "source": "The Hindu"
+  },
+  {
+   "title": "Keralam 2026, the year in review",
+   "link": "https://www.thehindu.com/news/national/kerala/keralam-2026-a-year-in-review/article71871510.ece",
+   "published": "2026-12-30T12:07:59+05:30",
+   "source": "The Hindu"
+  },
+  {
+   "title": "How 2026 reshaped Keralam’s Gen Z: protests, AI and migration anxieties",
+   "link": "https://www.thehindu.com/news/national/kerala/how-2026-reshaped-keralams-gen-z-protests-ai-and-migration-anxieties/article71871116.ece",
+   "published": "2026-12-30T11:22:15+05:30",
+   "source": "The Hindu"
+  },
+  {
+   "title": "Bird flu confirmed in Kozhikode; officials begin containment steps",
+   "link": "https://www.thehindu.com/news/national/kerala/bird-flu-keralam-kozhikode-containment-steps-on-december-30-2026/article71871170.ece",
+   "published": "2026-12-30T10:12:19+05:30",
+   "source": "The Hindu"
+  },
+  {
+   "title": "Actor Swasika: ‘My priority has been doing performance-oriented movies’",
+   "link": "https://www.thehindu.com/entertainment/movies/actor-swasika-interview-nooru-saami-karuppu-aakasamlo-oka-tara-irumudi-nikitha-makaali/article71867503.ece",
+   "published": "2026-12-30T09:52:06+05:30",
+   "source": "The Hindu"
+  },
+  {
+   "title": "Beach protection measures at Keralam’s Fort Kochi hanging fire",
+   "link": "https://www.thehindu.com/news/national/kerala/beach-protection-measures-at-keralams-fort-kochi-hanging-fire/article71869903.ece",
+   "published": "2026-12-30T01:26:10+05:30",
+   "source": "The Hindu"
+  },
+  {
+   "title": "LDF alleges disruption in Kochi Corporation’s bulk waste collection",
+   "link": "https://www.thehindu.com/news/national/kerala/ldf-alleges-disruption-in-kochi-corporations-bulk-waste-collection/article71868728.ece",
+   "published": "2026-12-30T00:57:04+05:30",
+   "source": "The Hindu"
+  },
   {
    "title": "Kerala High Court concludes 90-year-old woman’s legal battle to reclaim encroached land in Kannur",
    "link": "https://www.thehindu.com/news/national/kerala/kerala-high-court-concludes-90-year-old-womans-legal-battle-to-reclaim-encroached-land-in-kannur/article71869506.ece",
@@ -54,12 +96,6 @@
    "source": "The Hindu"
   },
   {
-   "title": "LDF alleges disruption in Kochi Corporation’s bulk waste collection",
-   "link": "https://www.thehindu.com/news/national/kerala/ldf-alleges-disruption-in-kochi-corporations-bulk-waste-collection/article71868728.ece",
-   "published": "2026-12-29T21:59:40+05:30",
-   "source": "The Hindu"
-  },
-  {
    "title": "AICC sets up eight-member committee led by Deepa Dasmunshi for party-Keralam govt. coordination",
    "link": "https://www.thehindu.com/news/national/kerala/aicc-sets-up-eight-member-committee-led-by-deepa-dasmunshi-for-party-keralam-govt-coordination/article71869912.ece",
    "published": "2026-12-29T21:40:34+05:30",
@@ -87,42 +123,6 @@
    "title": "Ensure mobile network for students in Gavi: Kerala State Commission for Protection of Child Rights",
    "link": "https://www.thehindu.com/news/national/kerala/ensure-mobile-network-for-students-in-gavi-kerala-state-commission-for-protection-of-child-rights/article71869611.ece",
    "published": "2026-12-29T21:09:33+05:30",
-   "source": "The Hindu"
-  },
-  {
-   "title": "Two held for posting derogatory comments about K. Jayakumar",
-   "link": "https://www.thehindu.com/news/national/kerala/two-held-for-posting-derogatory-comments-about-k-jayakumar/article71869733.ece",
-   "published": "2026-12-29T21:06:58+05:30",
-   "source": "The Hindu"
-  },
-  {
-   "title": "Keralam’s 7th State Finance Commission submits its fourth report",
-   "link": "https://www.thehindu.com/news/national/kerala/7th-state-finance-commission-submits-its-fourth-report/article71868778.ece",
-   "published": "2026-12-29T21:00:24+05:30",
-   "source": "The Hindu"
-  },
-  {
-   "title": "Theft case registered against KSU Thrissur district president",
-   "link": "https://www.thehindu.com/news/national/kerala/theft-case-registered-against-ksu-thrissur-district-president/article71869467.ece",
-   "published": "2026-12-29T20:57:08+05:30",
-   "source": "The Hindu"
-  },
-  {
-   "title": "Congress leader P. Mohan Raj assumes charge as TDB president",
-   "link": "https://www.thehindu.com/news/national/kerala/congress-leader-p-mohan-raj-assumes-charge-as-tdb-president/article71869344.ece",
-   "published": "2026-12-29T20:47:26+05:30",
-   "source": "The Hindu"
-  },
-  {
-   "title": "Nirmalam Sabarimala 2.0 cleaning drive launched ahead of Makaravilakku pilgrimage",
-   "link": "https://www.thehindu.com/news/national/kerala/nirmalam-20-cleaning-drive-launched-ahead-of-sabarimala-makaravilakku-pilgrimage/article71867866.ece",
-   "published": "2026-12-29T20:34:57+05:30",
-   "source": "The Hindu"
-  },
-  {
-   "title": "Pudukad flyover piling triggers massive traffic snarl on NH 544",
-   "link": "https://www.thehindu.com/news/national/kerala/nh-544-grinds-to-a-halt-as-pudukad-flyover-piling-triggers-massive-traffic-snarl/article71869297.ece",
-   "published": "2026-12-29T20:32:40+05:30",
    "source": "The Hindu"
   }
  ]

@@ -1,128 +1,128 @@
 {
  "endpoint": "news/kerala",
  "description": "Latest 20 Kerala headlines from The Hindu RSS, with links back to the source",
- "generated_at": "2026-12-31 12:26:07 IST",
+ "generated_at": "2027-01-01 01:30:15 IST",
  "source": "The Hindu Kerala RSS (thehindu.com), headlines and links only",
  "count": 20,
  "data": [
   {
-   "title": "Sabarimala witnesses heavy rush as Makaravilakku season begins; pilgrim dies of cardiac arrest",
-   "link": "https://www.thehindu.com/news/national/kerala/sabarimala-witnesses-heavy-rush-as-makaravilakku-season-begins-pilgrim-dies-of-cardiac-arrest/article71875617.ece",
-   "published": "2026-12-31T12:09:39+05:30",
+   "title": "Carnival spirit grips Kochi as city welcomes 2027",
+   "link": "https://www.thehindu.com/children/carnival-spirit-grips-kochi-as-city-welcomes-2027/article71876642.ece",
+   "published": "2027-01-01T00:30:35+05:30",
    "source": "The Hindu"
   },
   {
-   "title": "After 20 years, Rajashree Warrier returns to a waiting audience in Keralam’s Palakkad",
-   "link": "https://www.thehindu.com/news/national/kerala/after-20-years-rajashree-warrier-returns-to-a-waiting-audience-in-keralams-palakkad/article71873256.ece",
-   "published": "2026-12-31T11:33:26+05:30",
+   "title": "Ministry of Information and Broadcasting revokes broadcasting licence of Reporter TV",
+   "link": "https://www.thehindu.com/news/national/kerala/ministry-of-information-and-broadcasting-revokes-broadcasting-licence-of-reporter-tv/article71877651.ece",
+   "published": "2026-12-31T23:53:12+05:30",
    "source": "The Hindu"
   },
   {
-   "title": "Top 5 Malayalam films of 2026: ‘Bethlehem Kudumba Unit,’ ‘Balan The Boy’, and more",
-   "link": "https://www.thehindu.com/entertainment/movies/top-5-best-malayalam-movies-of-2026-bethlehem-kudumba-unit-balan-the-boy/article71867981.ece",
-   "published": "2026-12-31T11:18:30+05:30",
+   "title": "11-year-old girl killed, nine injured after vehicle overturns in Idukki",
+   "link": "https://www.thehindu.com/news/national/kerala/11-year-old-girl-killed-nine-injured-after-vehicle-overturns-in-idukki/article71877447.ece",
+   "published": "2026-12-31T21:55:15+05:30",
    "source": "The Hindu"
   },
   {
-   "title": "A mixed bag for Malayalam cinema",
-   "link": "https://www.thehindu.com/news/national/kerala/a-mixed-bag-for-malayalam-cinema/article71872903.ece",
-   "published": "2026-12-31T11:17:09+05:30",
+   "title": "‘Haste’ shown by Centre in notifying Delimitation Commission dangerous, says Pinarayi",
+   "link": "https://www.thehindu.com/news/national/kerala/haste-shown-by-centre-in-notifying-delimitation-commission-dangerous-says-pinarayi/article71876920.ece",
+   "published": "2026-12-31T21:37:47+05:30",
    "source": "The Hindu"
   },
   {
-   "title": "When lives slip through the cracks in Keralam’s health-care system",
-   "link": "https://www.thehindu.com/news/national/kerala/when-lives-slip-through-the-cracks-in-keralams-health-care-system/article71872004.ece",
-   "published": "2026-12-31T10:46:11+05:30",
+   "title": "Former Principal of Keralam school gets 11 years of jail for sexual assault of student",
+   "link": "https://www.thehindu.com/news/national/kerala/former-principal-of-keralam-school-gets-11-years-of-jail-for-sexual-assault-of-student/article71877346.ece",
+   "published": "2026-12-31T21:32:21+05:30",
    "source": "The Hindu"
   },
   {
-   "title": "Ahead of New Year celebrations, two arrested with 100 kg of ganja, 5 kg of hash oil in Keralam’s Kozhikode",
-   "link": "https://www.thehindu.com/news/national/kerala/ahead-of-new-year-celebrations-two-arrested-with-100-kg-of-ganja-5-kg-of-hash-oil-in-keralams-kozhikode/article71875339.ece",
-   "published": "2026-12-31T10:38:23+05:30",
+   "title": "AICC-appointed government-party coordination committee faces strong headwinds in Keralam",
+   "link": "https://www.thehindu.com/news/national/kerala/aicc-appointed-government-party-coordination-committee-faces-strong-headwinds-in-keralam/article71876254.ece",
+   "published": "2026-12-31T21:25:55+05:30",
    "source": "The Hindu"
   },
   {
-   "title": "Caution urged on spread of food- and water-borne diseases in Kochi",
-   "link": "https://www.thehindu.com/news/national/kerala/caution-urged-on-spread-of-food-and-water-borne-diseases-in-kochi/article71873442.ece",
-   "published": "2026-12-31T10:27:37+05:30",
+   "title": "Wild birds not solely to blame for recurring avian influenza outbreaks in Keralam",
+   "link": "https://www.thehindu.com/news/national/kerala/wild-birds-not-solely-to-blame-for-recurring-avian-influenza-outbreaks-in-keralam/article71876626.ece",
+   "published": "2026-12-31T21:05:04+05:30",
    "source": "The Hindu"
   },
   {
-   "title": "Prohibitory orders imposed in parts of Keralam’s Kozhikode after political clashes",
-   "link": "https://www.thehindu.com/news/national/kerala/prohibitory-orders-imposed-in-parts-of-keralams-kozhikode-after-political-clashes/article71875284.ece",
-   "published": "2026-12-31T10:10:12+05:30",
+   "title": "Authorities step up safety, pilgrim facilities on Sabarimala forest paths for Makaravilakku fete",
+   "link": "https://www.thehindu.com/news/national/kerala/authorities-step-up-safety-pilgrim-facilities-on-sabarimala-forest-paths-for-makaravilakku-fete/article71877124.ece",
+   "published": "2026-12-31T21:04:22+05:30",
    "source": "The Hindu"
   },
   {
-   "title": "Pappanjis and pop-up carnivals: How Kochi bids goodbye to 2026",
-   "link": "https://www.thehindu.com/life-and-style/pappanjis-and-pop-up-carnivals-how-kochi-bids-goodbye-to-2026/article71873999.ece",
-   "published": "2026-12-31T07:33:29+05:30",
+   "title": "Kerala school arts festival to get a green makeover with novel waste management initiatives",
+   "link": "https://www.thehindu.com/news/national/kerala/kerala-school-arts-festival-to-get-a-green-makeover-with-novel-waste-management-initiatives/article71876250.ece",
+   "published": "2026-12-31T20:59:09+05:30",
    "source": "The Hindu"
   },
   {
-   "title": "Modi writes to Jayakumar’s wife offering condolence",
-   "link": "https://www.thehindu.com/news/national/kerala/modi-writes-to-jayakumars-wife-offering-condolence/article71873475.ece",
-   "published": "2026-12-31T04:12:37+05:30",
+   "title": "Keralam CM V.D. Satheesan faces criticism from Congress, CPI(M) leaders for alleged ties with right wing lawyer",
+   "link": "https://www.thehindu.com/news/national/kerala/keralam-cm-vd-satheesan-faces-criticism-from-congress-cpim-leaders-for-alleged-ties-with-right-wing-lawyer/article71876883.ece",
+   "published": "2026-12-31T20:51:49+05:30",
    "source": "The Hindu"
   },
   {
-   "title": "Kannur Mayor questions delay in action against CPI(M) office functioning without occupancy certificate",
-   "link": "https://www.thehindu.com/news/national/kerala/kannur-mayor-questions-delay-in-action-against-cpim-office-functioning-without-occupancy-certificate/article71873599.ece",
-   "published": "2026-12-31T01:57:05+05:30",
+   "title": "At 70, Palakkad’s history unfolds through the lives of its people",
+   "link": "https://www.thehindu.com/news/national/kerala/at-70-palakkads-history-unfolds-through-the-lives-of-its-people/article71877142.ece",
+   "published": "2026-12-31T20:41:35+05:30",
    "source": "The Hindu"
   },
   {
-   "title": "CPI(M) leader Madhusoodanan arrested over controversial speech, released on bail",
-   "link": "https://www.thehindu.com/news/national/kerala/cpim-leader-madhusoodanan-arrested-over-controversial-speech-released-on-bail/article71873989.ece",
-   "published": "2026-12-31T00:55:16+05:30",
+   "title": "Judicial officers in Keralam seek restoration of fast track special courts",
+   "link": "https://www.thehindu.com/news/national/kerala/judicial-officers-in-keralam-seek-restoration-of-fast-track-special-courts/article71876541.ece",
+   "published": "2026-12-31T20:34:15+05:30",
    "source": "The Hindu"
   },
   {
-   "title": "Bird flu: Health department issues alert in Kozhikode",
-   "link": "https://www.thehindu.com/news/national/kerala/bird-flu-health-department-issues-alert-in-kozhikode/article71873112.ece",
-   "published": "2026-12-31T00:47:00+05:30",
+   "title": "Three youths arrested in Kochi during drug crackdown using saliva-based detection kits",
+   "link": "https://www.thehindu.com/news/national/kerala/three-youths-arrested-in-kochi-during-drug-crackdown-using-saliva-based-detection-kits/article71876460.ece",
+   "published": "2026-12-31T20:33:58+05:30",
    "source": "The Hindu"
   },
   {
-   "title": "Police seize 22,000 litres of illegally transported diesel at Chokli in Keralam’s Kannur; three held",
-   "link": "https://www.thehindu.com/news/national/kerala/police-seize-22000-litres-of-illegally-transported-diesel-at-chokli-in-keralams-kannur-three-held/article71873384.ece",
-   "published": "2026-12-31T00:32:58+05:30",
+   "title": "New Vallakkadavu bridge to be completed within a year under new contract",
+   "link": "https://www.thehindu.com/news/national/kerala/new-vallakkadavu-bridge-to-be-completed-within-a-year-under-new-contract/article71877097.ece",
+   "published": "2026-12-31T20:30:31+05:30",
    "source": "The Hindu"
   },
   {
-   "title": "When an orphanage shaped Mohammed Kassim’s journey through life",
-   "link": "https://www.thehindu.com/news/national/kerala/when-an-orphanage-shaped-mohammed-kassims-journey-through-life/article71872370.ece",
-   "published": "2026-12-30T23:14:46+05:30",
+   "title": "Access pass mandatory for mechanised boats fishing in EEZ off Kozhikode coast from January 10",
+   "link": "https://www.thehindu.com/news/national/kerala/access-pass-mandatory-for-mechanised-boats-fishing-in-eez-off-kozhikode-coast-from-january-10/article71875947.ece",
+   "published": "2026-12-31T20:21:02+05:30",
    "source": "The Hindu"
   },
   {
-   "title": "Muslim Youth League protests in solidarity with Lakshadweep residents",
-   "link": "https://www.thehindu.com/news/national/kerala/muslim-youth-league-protests-in-solidarity-with-lakshadweep-residents/article71873487.ece",
-   "published": "2026-12-30T22:47:21+05:30",
+   "title": "KSEB to levy thermal fuel surcharge on electricity bills",
+   "link": "https://www.thehindu.com/news/national/kerala/kseb-to-levy-thermal-fuel-surcharge-on-electricity-bills/article71877133.ece",
+   "published": "2026-12-31T20:19:25+05:30",
    "source": "The Hindu"
   },
   {
-   "title": "Govt. pledges support to make Sivagiri Keralam’s largest pilgrimage centre",
-   "link": "https://www.thehindu.com/news/national/kerala/govt-pledges-support-to-make-sivagiri-keralams-largest-pilgrimage-centre/article71873457.ece",
-   "published": "2026-12-30T22:08:47+05:30",
+   "title": "Keralam CM Satheesan strays into a political minefield over his utterances on Sree Narayana Guru’s message",
+   "link": "https://www.thehindu.com/news/national/kerala/keralam-cm-satheesan-strays-into-a-political-minefield-over-his-utterances-on-sree-narayana-gurus-message/article71876607.ece",
+   "published": "2026-12-31T20:13:08+05:30",
    "source": "The Hindu"
   },
   {
-   "title": "Sudheeran could have aired criticisms within party forums, says Sunny Joseph",
-   "link": "https://www.thehindu.com/news/national/kerala/sudheeran-could-have-aired-criticisms-within-party-forums-says-sunny-joseph/article71871771.ece",
-   "published": "2026-12-30T22:01:39+05:30",
+   "title": "Pattayam holders stuck in limbo at Arippa in Keralam",
+   "link": "https://www.thehindu.com/news/national/kerala/pattayam-holders-stuck-in-limbo-at-arippa-in-keralam/article71876524.ece",
+   "published": "2026-12-31T20:10:15+05:30",
    "source": "The Hindu"
   },
   {
-   "title": "Police tighten security, impose traffic curbs in Kozhikode ahead of New Year celebrations",
-   "link": "https://www.thehindu.com/news/national/kerala/police-tighten-security-impose-traffic-curbs-in-kozhikode-ahead-of-new-year-celebrations/article71872270.ece",
-   "published": "2026-12-30T21:55:32+05:30",
+   "title": "New Year’s eve: use of loudspeakers extended till midnight in Keralam",
+   "link": "https://www.thehindu.com/news/national/kerala/new-years-eve-use-of-loudspeakers-extended-till-midnight-in-keralam/article71877013.ece",
+   "published": "2026-12-31T20:08:43+05:30",
    "source": "The Hindu"
   },
   {
-   "title": "Preventive measures stepped up after bird flu hits Kozhikode again",
-   "link": "https://www.thehindu.com/news/national/kerala/preventive-measures-stepped-up-after-bird-flu-hits-kozhikode-again/article71872719.ece",
-   "published": "2026-12-30T21:49:44+05:30",
+   "title": "A decade after Puttingal tragedy, fireworks safety norms remain on paper",
+   "link": "https://www.thehindu.com/news/national/kerala/a-decade-after-puttingal-tragedy-fireworks-safety-norms-remain-on-paper/article71876569.ece",
+   "published": "2026-12-31T19:53:59+05:30",
    "source": "The Hindu"
   }
  ]

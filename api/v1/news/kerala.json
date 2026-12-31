@@ -1,10 +1,76 @@
 {
  "endpoint": "news/kerala",
  "description": "Latest 20 Kerala headlines from The Hindu RSS, with links back to the source",
- "generated_at": "2026-12-31 01:15:35 IST",
+ "generated_at": "2026-12-31 12:26:07 IST",
  "source": "The Hindu Kerala RSS (thehindu.com), headlines and links only",
  "count": 20,
  "data": [
+  {
+   "title": "Sabarimala witnesses heavy rush as Makaravilakku season begins; pilgrim dies of cardiac arrest",
+   "link": "https://www.thehindu.com/news/national/kerala/sabarimala-witnesses-heavy-rush-as-makaravilakku-season-begins-pilgrim-dies-of-cardiac-arrest/article71875617.ece",
+   "published": "2026-12-31T12:09:39+05:30",
+   "source": "The Hindu"
+  },
+  {
+   "title": "After 20 years, Rajashree Warrier returns to a waiting audience in Keralam’s Palakkad",
+   "link": "https://www.thehindu.com/news/national/kerala/after-20-years-rajashree-warrier-returns-to-a-waiting-audience-in-keralams-palakkad/article71873256.ece",
+   "published": "2026-12-31T11:33:26+05:30",
+   "source": "The Hindu"
+  },
+  {
+   "title": "Top 5 Malayalam films of 2026: ‘Bethlehem Kudumba Unit,’ ‘Balan The Boy’, and more",
+   "link": "https://www.thehindu.com/entertainment/movies/top-5-best-malayalam-movies-of-2026-bethlehem-kudumba-unit-balan-the-boy/article71867981.ece",
+   "published": "2026-12-31T11:18:30+05:30",
+   "source": "The Hindu"
+  },
+  {
+   "title": "A mixed bag for Malayalam cinema",
+   "link": "https://www.thehindu.com/news/national/kerala/a-mixed-bag-for-malayalam-cinema/article71872903.ece",
+   "published": "2026-12-31T11:17:09+05:30",
+   "source": "The Hindu"
+  },
+  {
+   "title": "When lives slip through the cracks in Keralam’s health-care system",
+   "link": "https://www.thehindu.com/news/national/kerala/when-lives-slip-through-the-cracks-in-keralams-health-care-system/article71872004.ece",
+   "published": "2026-12-31T10:46:11+05:30",
+   "source": "The Hindu"
+  },
+  {
+   "title": "Ahead of New Year celebrations, two arrested with 100 kg of ganja, 5 kg of hash oil in Keralam’s Kozhikode",
+   "link": "https://www.thehindu.com/news/national/kerala/ahead-of-new-year-celebrations-two-arrested-with-100-kg-of-ganja-5-kg-of-hash-oil-in-keralams-kozhikode/article71875339.ece",
+   "published": "2026-12-31T10:38:23+05:30",
+   "source": "The Hindu"
+  },
+  {
+   "title": "Caution urged on spread of food- and water-borne diseases in Kochi",
+   "link": "https://www.thehindu.com/news/national/kerala/caution-urged-on-spread-of-food-and-water-borne-diseases-in-kochi/article71873442.ece",
+   "published": "2026-12-31T10:27:37+05:30",
+   "source": "The Hindu"
+  },
+  {
+   "title": "Prohibitory orders imposed in parts of Keralam’s Kozhikode after political clashes",
+   "link": "https://www.thehindu.com/news/national/kerala/prohibitory-orders-imposed-in-parts-of-keralams-kozhikode-after-political-clashes/article71875284.ece",
+   "published": "2026-12-31T10:10:12+05:30",
+   "source": "The Hindu"
+  },
+  {
+   "title": "Pappanjis and pop-up carnivals: How Kochi bids goodbye to 2026",
+   "link": "https://www.thehindu.com/life-and-style/pappanjis-and-pop-up-carnivals-how-kochi-bids-goodbye-to-2026/article71873999.ece",
+   "published": "2026-12-31T07:33:29+05:30",
+   "source": "The Hindu"
+  },
+  {
+   "title": "Modi writes to Jayakumar’s wife offering condolence",
+   "link": "https://www.thehindu.com/news/national/kerala/modi-writes-to-jayakumars-wife-offering-condolence/article71873475.ece",
+   "published": "2026-12-31T04:12:37+05:30",
+   "source": "The Hindu"
+  },
+  {
+   "title": "Kannur Mayor questions delay in action against CPI(M) office functioning without occupancy certificate",
+   "link": "https://www.thehindu.com/news/national/kerala/kannur-mayor-questions-delay-in-action-against-cpim-office-functioning-without-occupancy-certificate/article71873599.ece",
+   "published": "2026-12-31T01:57:05+05:30",
+   "source": "The Hindu"
+  },
   {
    "title": "CPI(M) leader Madhusoodanan arrested over controversial speech, released on bail",
    "link": "https://www.thehindu.com/news/national/kerala/cpim-leader-madhusoodanan-arrested-over-controversial-speech-released-on-bail/article71873989.ece",
@@ -18,9 +84,9 @@
    "source": "The Hindu"
   },
   {
-   "title": "After 20 years, Rajashree Warrier returns to a waiting audience in Keralam’s Palakkad",
-   "link": "https://www.thehindu.com/news/national/kerala/after-20-years-rajashree-warrier-returns-to-a-waiting-audience-in-keralams-palakkad/article71873256.ece",
-   "published": "2026-12-31T00:37:09+05:30",
+   "title": "Police seize 22,000 litres of illegally transported diesel at Chokli in Keralam’s Kannur; three held",
+   "link": "https://www.thehindu.com/news/national/kerala/police-seize-22000-litres-of-illegally-transported-diesel-at-chokli-in-keralams-kannur-three-held/article71873384.ece",
+   "published": "2026-12-31T00:32:58+05:30",
    "source": "The Hindu"
   },
   {
@@ -57,72 +123,6 @@
    "title": "Preventive measures stepped up after bird flu hits Kozhikode again",
    "link": "https://www.thehindu.com/news/national/kerala/preventive-measures-stepped-up-after-bird-flu-hits-kozhikode-again/article71872719.ece",
    "published": "2026-12-30T21:49:44+05:30",
-   "source": "The Hindu"
-  },
-  {
-   "title": "BSNL pensioners’ body holds protest in Thiruvananthapuram",
-   "link": "https://www.thehindu.com/news/national/kerala/bsnl-pensioners-body-holds-protest-in-thiruvananthapuram/article71873509.ece",
-   "published": "2026-12-30T21:42:32+05:30",
-   "source": "The Hindu"
-  },
-  {
-   "title": "Calicut varsity Syndicate approves ‘Mission ASCENT’ project",
-   "link": "https://www.thehindu.com/news/national/kerala/calicut-varsity-syndicate-approves-mission-ascent-project/article71873381.ece",
-   "published": "2026-12-30T21:37:37+05:30",
-   "source": "The Hindu"
-  },
-  {
-   "title": "Online Green Pass for tourists visiting Nelliyampathy from Jan. 1",
-   "link": "https://www.thehindu.com/news/national/kerala/online-green-pass-for-tourists-visiting-nelliyampathy-from-jan-1/article71873282.ece",
-   "published": "2026-12-30T21:36:30+05:30",
-   "source": "The Hindu"
-  },
-  {
-   "title": "Ernakulam gears up to host 65th State school arts fest",
-   "link": "https://www.thehindu.com/news/national/kerala/ernakulam-gears-up-to-host-65th-state-school-arts-fest/article71872977.ece",
-   "published": "2026-12-30T21:21:52+05:30",
-   "source": "The Hindu"
-  },
-  {
-   "title": "Ernakulam MLA urges CM to permit loudspeaker use until midnight on New Year’s eve",
-   "link": "https://www.thehindu.com/news/national/kerala/ernakulam-mla-urges-cm-to-permit-loudspeaker-use-until-midnight-on-new-years-eve/article71873269.ece",
-   "published": "2026-12-30T21:13:16+05:30",
-   "source": "The Hindu"
-  },
-  {
-   "title": "Keralam CM reviews measures for Makaravilakku festival",
-   "link": "https://www.thehindu.com/news/national/kerala/keralam-cm-reviews-measures-for-makaravilakku-festival/article71873377.ece",
-   "published": "2026-12-30T20:59:12+05:30",
-   "source": "The Hindu"
-  },
-  {
-   "title": "Keralam promotes police officers to ADGP, IG grades",
-   "link": "https://www.thehindu.com/news/national/kerala/keralam-promotes-police-officers-to-adgp-ig-grades/article71873425.ece",
-   "published": "2026-12-30T20:59:08+05:30",
-   "source": "The Hindu"
-  },
-  {
-   "title": "Man convicted in Keralam’s Palakkad for killing wife, 2 children; sentence on Thursday",
-   "link": "https://www.thehindu.com/news/national/kerala/man-convicted-in-keralams-palakkad-for-killing-wife-2-children-sentence-on-thursday/article71873331.ece",
-   "published": "2026-12-30T20:51:05+05:30",
-   "source": "The Hindu"
-  },
-  {
-   "title": "Keralam CM defends attending wedding of son of lawyer accused of hate-mongering",
-   "link": "https://www.thehindu.com/news/national/kerala/keralam-cm-defends-attending-wedding-of-son-of-lawyer-accused-of-hate-mongering/article71873198.ece",
-   "published": "2026-12-30T20:35:16+05:30",
-   "source": "The Hindu"
-  },
-  {
-   "title": "Sivagiri pilgrimage: Holiday declared on Dec. 31 and January 1 in 6 districts in Keralam",
-   "link": "https://www.thehindu.com/news/national/kerala/sivagiri-pilgrimage-holiday-declared-on-dec-31-and-january-1-in-6-districts-in-keralam/article71873208.ece",
-   "published": "2026-12-30T20:21:46+05:30",
-   "source": "The Hindu"
-  },
-  {
-   "title": "Two held with 24 grams of MDMA in Keralam’s Thiruvananthapuram",
-   "link": "https://www.thehindu.com/news/national/kerala/two-held-with-24-grams-of-mdma/article71873158.ece",
-   "published": "2026-12-30T20:16:00+05:30",
    "source": "The Hindu"
   }
  ]

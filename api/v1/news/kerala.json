@@ -1,10 +1,52 @@
 {
  "endpoint": "news/kerala",
  "description": "Latest 20 Kerala headlines from The Hindu RSS, with links back to the source",
- "generated_at": "2027-01-01 01:30:15 IST",
+ "generated_at": "2027-01-01 12:49:37 IST",
  "source": "The Hindu Kerala RSS (thehindu.com), headlines and links only",
  "count": 20,
  "data": [
+  {
+   "title": "Vigilance summons CPI(M) leader P.P. Divya in corruption case",
+   "link": "https://www.thehindu.com/news/national/kerala/vigilance-summons-cpim-leader-pp-divya-in-corruption-case/article71879287.ece",
+   "published": "2027-01-01T12:18:10+05:30",
+   "source": "The Hindu"
+  },
+  {
+   "title": "How a Keralam priest’s grassroots housing mission is expanding to Chhattisgarh",
+   "link": "https://www.thehindu.com/news/national/kerala/how-a-keralam-priests-grassroots-housing-mission-is-expanding-to-chhattisgarh/article71879197.ece",
+   "published": "2027-01-01T11:41:32+05:30",
+   "source": "The Hindu"
+  },
+  {
+   "title": "Heat alert: Keralam disaster management authority cautions public as temperatures set to rise",
+   "link": "https://www.thehindu.com/news/national/kerala/heat-alert-keralam-disaster-management-authority-cautions-public-as-temperatures-set-to-rise/article71875807.ece",
+   "published": "2027-01-01T10:09:04+05:30",
+   "source": "The Hindu"
+  },
+  {
+   "title": "Tigress dies battling cancer at Thiruvananthapuram zoo, cremated with official honours",
+   "link": "https://www.thehindu.com/news/national/kerala/tigress-dies-battling-cancer-at-thiruvananthapuram-zoo-cremated-with-official-honours/article71876476.ece",
+   "published": "2027-01-01T09:59:33+05:30",
+   "source": "The Hindu"
+  },
+  {
+   "title": "Major fire breaks out at three-storey building in Kochi; firefighter injured",
+   "link": "https://www.thehindu.com/news/national/kerala/major-fire-breaks-out-at-three-storey-building-in-kochi-firefighter-injured/article71878990.ece",
+   "published": "2027-01-01T09:49:13+05:30",
+   "source": "The Hindu"
+  },
+  {
+   "title": "The worrying lifestyle: Keralam’s NCD challenges continue despite public health efforts",
+   "link": "https://www.thehindu.com/news/national/kerala/the-worrying-lifestyle/article71870252.ece",
+   "published": "2027-01-01T07:12:33+05:30",
+   "source": "The Hindu"
+  },
+  {
+   "title": "Twenty years on, Nattunanma takes its newspaper reading mission forward in Keralam’s Malappuram",
+   "link": "https://www.thehindu.com/news/national/kerala/twenty-years-on-nattunanma-takes-its-newspaper-reading-mission-forward-in-keralams-malappuram/article71877313.ece",
+   "published": "2027-01-01T00:49:14+05:30",
+   "source": "The Hindu"
+  },
   {
    "title": "Carnival spirit grips Kochi as city welcomes 2027",
    "link": "https://www.thehindu.com/children/carnival-spirit-grips-kochi-as-city-welcomes-2027/article71876642.ece",
@@ -15,6 +57,12 @@
    "title": "Ministry of Information and Broadcasting revokes broadcasting licence of Reporter TV",
    "link": "https://www.thehindu.com/news/national/kerala/ministry-of-information-and-broadcasting-revokes-broadcasting-licence-of-reporter-tv/article71877651.ece",
    "published": "2026-12-31T23:53:12+05:30",
+   "source": "The Hindu"
+  },
+  {
+   "title": "Perumkaliyattam at Payyanur temple in Keralam to draw thousands of devotees, Theyyam enthusiasts",
+   "link": "https://www.thehindu.com/news/national/kerala/perumkaliyattam-at-payyanur-temple-in-keralam-to-draw-thousands-of-devotees-theyyam-enthusiasts/article71877538.ece",
+   "published": "2026-12-31T23:49:48+05:30",
    "source": "The Hindu"
   },
   {
@@ -75,54 +123,6 @@
    "title": "Judicial officers in Keralam seek restoration of fast track special courts",
    "link": "https://www.thehindu.com/news/national/kerala/judicial-officers-in-keralam-seek-restoration-of-fast-track-special-courts/article71876541.ece",
    "published": "2026-12-31T20:34:15+05:30",
-   "source": "The Hindu"
-  },
-  {
-   "title": "Three youths arrested in Kochi during drug crackdown using saliva-based detection kits",
-   "link": "https://www.thehindu.com/news/national/kerala/three-youths-arrested-in-kochi-during-drug-crackdown-using-saliva-based-detection-kits/article71876460.ece",
-   "published": "2026-12-31T20:33:58+05:30",
-   "source": "The Hindu"
-  },
-  {
-   "title": "New Vallakkadavu bridge to be completed within a year under new contract",
-   "link": "https://www.thehindu.com/news/national/kerala/new-vallakkadavu-bridge-to-be-completed-within-a-year-under-new-contract/article71877097.ece",
-   "published": "2026-12-31T20:30:31+05:30",
-   "source": "The Hindu"
-  },
-  {
-   "title": "Access pass mandatory for mechanised boats fishing in EEZ off Kozhikode coast from January 10",
-   "link": "https://www.thehindu.com/news/national/kerala/access-pass-mandatory-for-mechanised-boats-fishing-in-eez-off-kozhikode-coast-from-january-10/article71875947.ece",
-   "published": "2026-12-31T20:21:02+05:30",
-   "source": "The Hindu"
-  },
-  {
-   "title": "KSEB to levy thermal fuel surcharge on electricity bills",
-   "link": "https://www.thehindu.com/news/national/kerala/kseb-to-levy-thermal-fuel-surcharge-on-electricity-bills/article71877133.ece",
-   "published": "2026-12-31T20:19:25+05:30",
-   "source": "The Hindu"
-  },
-  {
-   "title": "Keralam CM Satheesan strays into a political minefield over his utterances on Sree Narayana Guru’s message",
-   "link": "https://www.thehindu.com/news/national/kerala/keralam-cm-satheesan-strays-into-a-political-minefield-over-his-utterances-on-sree-narayana-gurus-message/article71876607.ece",
-   "published": "2026-12-31T20:13:08+05:30",
-   "source": "The Hindu"
-  },
-  {
-   "title": "Pattayam holders stuck in limbo at Arippa in Keralam",
-   "link": "https://www.thehindu.com/news/national/kerala/pattayam-holders-stuck-in-limbo-at-arippa-in-keralam/article71876524.ece",
-   "published": "2026-12-31T20:10:15+05:30",
-   "source": "The Hindu"
-  },
-  {
-   "title": "New Year’s eve: use of loudspeakers extended till midnight in Keralam",
-   "link": "https://www.thehindu.com/news/national/kerala/new-years-eve-use-of-loudspeakers-extended-till-midnight-in-keralam/article71877013.ece",
-   "published": "2026-12-31T20:08:43+05:30",
-   "source": "The Hindu"
-  },
-  {
-   "title": "A decade after Puttingal tragedy, fireworks safety norms remain on paper",
-   "link": "https://www.thehindu.com/news/national/kerala/a-decade-after-puttingal-tragedy-fireworks-safety-norms-remain-on-paper/article71876569.ece",
-   "published": "2026-12-31T19:53:59+05:30",
    "source": "The Hindu"
   }
  ]

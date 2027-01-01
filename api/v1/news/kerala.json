@@ -1,128 +1,128 @@
 {
  "endpoint": "news/kerala",
  "description": "Latest 20 Kerala headlines from The Hindu RSS, with links back to the source",
- "generated_at": "2027-01-01 12:49:37 IST",
+ "generated_at": "2027-01-02 01:39:15 IST",
  "source": "The Hindu Kerala RSS (thehindu.com), headlines and links only",
  "count": 20,
  "data": [
   {
-   "title": "Vigilance summons CPI(M) leader P.P. Divya in corruption case",
-   "link": "https://www.thehindu.com/news/national/kerala/vigilance-summons-cpim-leader-pp-divya-in-corruption-case/article71879287.ece",
-   "published": "2027-01-01T12:18:10+05:30",
+   "title": "1.69 lakh commute on Kochi Metro, Water Metro, electric feeder buses on New Year",
+   "link": "https://www.thehindu.com/news/national/kerala/169-lakh-commuteon-kochi-metro-water-metro-electric-feeder-buses-on-new-year/article71879623.ece",
+   "published": "2027-01-02T01:31:06+05:30",
    "source": "The Hindu"
   },
   {
-   "title": "How a Keralam priest’s grassroots housing mission is expanding to Chhattisgarh",
-   "link": "https://www.thehindu.com/news/national/kerala/how-a-keralam-priests-grassroots-housing-mission-is-expanding-to-chhattisgarh/article71879197.ece",
-   "published": "2027-01-01T11:41:32+05:30",
+   "title": "Opportunities to buy electricity at lower prices lost, says KSEB",
+   "link": "https://www.thehindu.com/news/national/kerala/opportunities-to-buy-electricity-at-lower-prices-lost-says-kseb/article71881248.ece",
+   "published": "2027-01-02T00:48:15+05:30",
    "source": "The Hindu"
   },
   {
-   "title": "Heat alert: Keralam disaster management authority cautions public as temperatures set to rise",
-   "link": "https://www.thehindu.com/news/national/kerala/heat-alert-keralam-disaster-management-authority-cautions-public-as-temperatures-set-to-rise/article71875807.ece",
-   "published": "2027-01-01T10:09:04+05:30",
+   "title": "Migrant worker escapes snakebite as viper emerges from waste sack in Keralam’s Kozhikode",
+   "link": "https://www.thehindu.com/news/national/kerala/migrant-worker-escapes-snakebite-as-viper-emerges-from-waste-sack-in-keralams-kozhikode/article71879893.ece",
+   "published": "2027-01-01T22:34:12+05:30",
    "source": "The Hindu"
   },
   {
-   "title": "Tigress dies battling cancer at Thiruvananthapuram zoo, cremated with official honours",
-   "link": "https://www.thehindu.com/news/national/kerala/tigress-dies-battling-cancer-at-thiruvananthapuram-zoo-cremated-with-official-honours/article71876476.ece",
-   "published": "2027-01-01T09:59:33+05:30",
+   "title": "Keralam govt. sparks controversy by marking Ayodhya temple consecration day on State calendar",
+   "link": "https://www.thehindu.com/news/national/kerala/keralam-govt-sparks-controversy-by-marking-ayodhya-temple-consecration-day-on-state-calendar/article71881122.ece",
+   "published": "2027-01-01T22:21:42+05:30",
    "source": "The Hindu"
   },
   {
-   "title": "Major fire breaks out at three-storey building in Kochi; firefighter injured",
-   "link": "https://www.thehindu.com/news/national/kerala/major-fire-breaks-out-at-three-storey-building-in-kochi-firefighter-injured/article71878990.ece",
-   "published": "2027-01-01T09:49:13+05:30",
+   "title": "CM to hand over 2,000 free metro travel passes for school arts fest students",
+   "link": "https://www.thehindu.com/news/national/kerala/cm-to-hand-over-2000-free-metro-travel-passes-for-school-arts-fest-students/article71881129.ece",
+   "published": "2027-01-01T21:34:45+05:30",
    "source": "The Hindu"
   },
   {
-   "title": "The worrying lifestyle: Keralam’s NCD challenges continue despite public health efforts",
-   "link": "https://www.thehindu.com/news/national/kerala/the-worrying-lifestyle/article71870252.ece",
-   "published": "2027-01-01T07:12:33+05:30",
+   "title": "Kerala HC refuses to stay I&B Ministry  order cancelling broadcasting permission of Reporter TV",
+   "link": "https://www.thehindu.com/news/national/kerala/kerala-hc-refuses-to-stay-ib-ministry-order-cancelling-broadcasting-permission-of-reporter-tv/article71880957.ece",
+   "published": "2027-01-01T21:34:25+05:30",
    "source": "The Hindu"
   },
   {
-   "title": "Twenty years on, Nattunanma takes its newspaper reading mission forward in Keralam’s Malappuram",
-   "link": "https://www.thehindu.com/news/national/kerala/twenty-years-on-nattunanma-takes-its-newspaper-reading-mission-forward-in-keralams-malappuram/article71877313.ece",
-   "published": "2027-01-01T00:49:14+05:30",
+   "title": "Drug haul prompts tighter checks on inter-State goods carriers",
+   "link": "https://www.thehindu.com/news/national/kerala/drug-haul-prompts-tighter-checks-on-inter-state-goods-carriers/article71879912.ece",
+   "published": "2027-01-01T21:27:19+05:30",
    "source": "The Hindu"
   },
   {
-   "title": "Carnival spirit grips Kochi as city welcomes 2027",
-   "link": "https://www.thehindu.com/children/carnival-spirit-grips-kochi-as-city-welcomes-2027/article71876642.ece",
-   "published": "2027-01-01T00:30:35+05:30",
+   "title": "Kerala HC directs ADM to consider Thiruvambady devaswom’s plea to conduct fireworks display",
+   "link": "https://www.thehindu.com/news/national/kerala/kerala-hc-directs-adm-to-consider-thiruvambady-devaswoms-plea-to-conduct-fireworks-display/article71880916.ece",
+   "published": "2027-01-01T21:22:34+05:30",
    "source": "The Hindu"
   },
   {
-   "title": "Ministry of Information and Broadcasting revokes broadcasting licence of Reporter TV",
-   "link": "https://www.thehindu.com/news/national/kerala/ministry-of-information-and-broadcasting-revokes-broadcasting-licence-of-reporter-tv/article71877651.ece",
-   "published": "2026-12-31T23:53:12+05:30",
+   "title": "Left leaders, KUWJ condemn Union govt.’s broadcast ban on Reporter TV",
+   "link": "https://www.thehindu.com/news/national/kerala/left-leaders-kuwj-condemn-union-govts-broadcast-ban-on-reporter-tv/article71879472.ece",
+   "published": "2027-01-01T21:17:59+05:30",
    "source": "The Hindu"
   },
   {
-   "title": "Perumkaliyattam at Payyanur temple in Keralam to draw thousands of devotees, Theyyam enthusiasts",
-   "link": "https://www.thehindu.com/news/national/kerala/perumkaliyattam-at-payyanur-temple-in-keralam-to-draw-thousands-of-devotees-theyyam-enthusiasts/article71877538.ece",
-   "published": "2026-12-31T23:49:48+05:30",
+   "title": "Satheesan aiding Sangh Parivar’s attempt to confine Sree Narayana Guru to one religion: Pinarayi",
+   "link": "https://www.thehindu.com/news/national/kerala/satheesan-aiding-sangh-parivars-attempt-to-confine-sree-narayana-guru-to-one-religion-pinarayi/article71880925.ece",
+   "published": "2027-01-01T21:12:06+05:30",
    "source": "The Hindu"
   },
   {
-   "title": "11-year-old girl killed, nine injured after vehicle overturns in Idukki",
-   "link": "https://www.thehindu.com/news/national/kerala/11-year-old-girl-killed-nine-injured-after-vehicle-overturns-in-idukki/article71877447.ece",
-   "published": "2026-12-31T21:55:15+05:30",
+   "title": "NSS chief accuses political parties of isolating forward communities to woo others",
+   "link": "https://www.thehindu.com/news/national/kerala/nss-chief-accuses-political-parties-of-isolating-forward-communities-to-woo-others/article71880966.ece",
+   "published": "2027-01-01T20:54:22+05:30",
    "source": "The Hindu"
   },
   {
-   "title": "‘Haste’ shown by Centre in notifying Delimitation Commission dangerous, says Pinarayi",
-   "link": "https://www.thehindu.com/news/national/kerala/haste-shown-by-centre-in-notifying-delimitation-commission-dangerous-says-pinarayi/article71876920.ece",
-   "published": "2026-12-31T21:37:47+05:30",
+   "title": "Regulations on forest route to Sabarimala during Makaravilakku season: Idukki Collector",
+   "link": "https://www.thehindu.com/news/national/kerala/regulations-on-forest-route-to-sabarimala-during-makaravilakku-season-idukki-collector/article71880989.ece",
+   "published": "2027-01-01T20:52:55+05:30",
    "source": "The Hindu"
   },
   {
-   "title": "Former Principal of Keralam school gets 11 years of jail for sexual assault of student",
-   "link": "https://www.thehindu.com/news/national/kerala/former-principal-of-keralam-school-gets-11-years-of-jail-for-sexual-assault-of-student/article71877346.ece",
-   "published": "2026-12-31T21:32:21+05:30",
+   "title": "T.M. Thomas Isaac slams alleged move to privatise K-FON",
+   "link": "https://www.thehindu.com/news/national/kerala/tm-thomas-isaac-slams-alleged-move-to-privatise-k-fon/article71880875.ece",
+   "published": "2027-01-01T20:49:49+05:30",
    "source": "The Hindu"
   },
   {
-   "title": "AICC-appointed government-party coordination committee faces strong headwinds in Keralam",
-   "link": "https://www.thehindu.com/news/national/kerala/aicc-appointed-government-party-coordination-committee-faces-strong-headwinds-in-keralam/article71876254.ece",
-   "published": "2026-12-31T21:25:55+05:30",
+   "title": "Two men killed after car plunges into canal in Kottayam",
+   "link": "https://www.thehindu.com/news/national/kerala/two-men-killed-after-car-plunges-into-canal-in-kottayam/article71881001.ece",
+   "published": "2027-01-01T20:43:26+05:30",
    "source": "The Hindu"
   },
   {
-   "title": "Wild birds not solely to blame for recurring avian influenza outbreaks in Keralam",
-   "link": "https://www.thehindu.com/news/national/kerala/wild-birds-not-solely-to-blame-for-recurring-avian-influenza-outbreaks-in-keralam/article71876626.ece",
-   "published": "2026-12-31T21:05:04+05:30",
+   "title": "Four students injured as car rams bus shelter in Keralam’s Kannur",
+   "link": "https://www.thehindu.com/news/national/kerala/four-students-injured-as-car-rams-bus-shelter-in-keralams-kannur/article71880007.ece",
+   "published": "2027-01-01T20:37:01+05:30",
    "source": "The Hindu"
   },
   {
-   "title": "Authorities step up safety, pilgrim facilities on Sabarimala forest paths for Makaravilakku fete",
-   "link": "https://www.thehindu.com/news/national/kerala/authorities-step-up-safety-pilgrim-facilities-on-sabarimala-forest-paths-for-makaravilakku-fete/article71877124.ece",
-   "published": "2026-12-31T21:04:22+05:30",
+   "title": "Special roadmap mooted to address electricity issues in Wayanad’s Adivasi settlements",
+   "link": "https://www.thehindu.com/news/national/kerala/special-roadmap-mooted-to-address-electricity-issues-in-wayanads-adivasi-settlements/article71880857.ece",
+   "published": "2027-01-01T20:32:13+05:30",
    "source": "The Hindu"
   },
   {
-   "title": "Kerala school arts festival to get a green makeover with novel waste management initiatives",
-   "link": "https://www.thehindu.com/news/national/kerala/kerala-school-arts-festival-to-get-a-green-makeover-with-novel-waste-management-initiatives/article71876250.ece",
-   "published": "2026-12-31T20:59:09+05:30",
+   "title": "Centre gives nod to renew land lease for Kerala Forest Development Corporation",
+   "link": "https://www.thehindu.com/news/national/kerala/centre-gives-nod-to-renew-land-lease-for-kerala-forest-development-corporation/article71880568.ece",
+   "published": "2027-01-01T20:31:05+05:30",
    "source": "The Hindu"
   },
   {
-   "title": "Keralam CM V.D. Satheesan faces criticism from Congress, CPI(M) leaders for alleged ties with right wing lawyer",
-   "link": "https://www.thehindu.com/news/national/kerala/keralam-cm-vd-satheesan-faces-criticism-from-congress-cpim-leaders-for-alleged-ties-with-right-wing-lawyer/article71876883.ece",
-   "published": "2026-12-31T20:51:49+05:30",
+   "title": "Water crisis threatens paddy cultivation across Thrissur as drought-like conditions intensify",
+   "link": "https://www.thehindu.com/news/national/kerala/water-crisis-threatens-paddy-cultivation-across-thrissur-as-drought-like-conditions-intensify/article71880684.ece",
+   "published": "2027-01-01T20:24:52+05:30",
    "source": "The Hindu"
   },
   {
-   "title": "At 70, Palakkad’s history unfolds through the lives of its people",
-   "link": "https://www.thehindu.com/news/national/kerala/at-70-palakkads-history-unfolds-through-the-lives-of-its-people/article71877142.ece",
-   "published": "2026-12-31T20:41:35+05:30",
+   "title": "Man sentenced to 10 years of rigorous imprisonment for sexually abusing daughter",
+   "link": "https://www.thehindu.com/news/national/kerala/man-sentenced-to-10-years-of-rigorous-imprisonment-for-sexually-abusing-daughter/article71880685.ece",
+   "published": "2027-01-01T20:24:33+05:30",
    "source": "The Hindu"
   },
   {
-   "title": "Judicial officers in Keralam seek restoration of fast track special courts",
-   "link": "https://www.thehindu.com/news/national/kerala/judicial-officers-in-keralam-seek-restoration-of-fast-track-special-courts/article71876541.ece",
-   "published": "2026-12-31T20:34:15+05:30",
+   "title": "K.K. Moideenkutty takes charge as District Police Chief (Kozhikode Rural)",
+   "link": "https://www.thehindu.com/news/national/kerala/kk-moideenkutty-takes-charge-as-district-police-chief-kozhikode-rural/article71880223.ece",
+   "published": "2027-01-01T20:21:31+05:30",
    "source": "The Hindu"
   }
  ]
